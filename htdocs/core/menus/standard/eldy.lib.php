@@ -510,7 +510,7 @@ function print_eldy_menu($db, $atarget, $type_user, &$tabMenu, &$menu, $noout = 
 	);
 
 	// Add menus previously had code declared
-	foreach ($menu_arr as $key => $smenu) {
+	foreach ($menu_arr as $smenu) {
 		$smenu = (object) $smenu;
 
 		if ($smenu->enabled) {

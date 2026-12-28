@@ -6415,7 +6415,7 @@ class Facture extends CommonInvoice
 					// $object->situation_final need validation to be done so this test is need for draft
 					$displayWarranty = true;
 
-					foreach ($this->lines as $i => $line) {
+					foreach ($this->lines as $line) {
 						if ($line->product_type < 2 && $line->situation_percent < 100) {
 							$displayWarranty = false;
 							break;
@@ -6447,7 +6447,7 @@ class Facture extends CommonInvoice
 			$displayWarranty = true;
 			// Check if this situation invoice is 100% for real
 			if (!empty($this->lines)) {
-				foreach ($this->lines as $i => $line) {
+				foreach ($this->lines as $line) {
 					if ($line->product_type < 2 && $line->situation_percent < 100) {
 						$displayWarranty = false;
 						break;

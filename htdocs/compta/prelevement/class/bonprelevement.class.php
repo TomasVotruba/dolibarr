@@ -703,7 +703,7 @@ class BonPrelevement extends CommonObject
 				}
 
 				// Make one payment per customer or employee
-				foreach ($amountsperthirdparty as $thirdpartyid => $cursoramounts) {
+				foreach ($amountsperthirdparty as $cursoramounts) {
 					if ($this->type == 'bank-transfer') {
 						if ($type == 'salary') {
 							$paiement = new PaymentSalary($this->db);

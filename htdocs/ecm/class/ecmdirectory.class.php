@@ -166,7 +166,7 @@ class EcmDirectory extends CommonObject
 		$cat = new EcmDirectory($this->db);
 		$cate_arbo = $cat->get_full_arbo(1);
 		$pathfound = 0;
-		foreach ($cate_arbo as $key => $categ) {
+		foreach ($cate_arbo as $categ) {
 			$path = str_replace($this->forbiddencharsdir, '_', $categ['fullrelativename']);
 			//print $relativepath.' - '.$path.'<br>';
 			if ($path == $relativepath) {
@@ -791,7 +791,7 @@ class EcmDirectory extends CommonObject
 			return; // We never go more than 20 levels
 		}
 		if (isset($this->cats[$id_categ]['id_children']) && is_array($this->cats[$id_categ]['id_children'])) {
-			foreach ($this->cats[$id_categ]['id_children'] as $key => $val) {
+			foreach ($this->cats[$id_categ]['id_children'] as $val) {
 				$this->buildPathFromId($val, $protection);
 			}
 		}

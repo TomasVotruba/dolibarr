@@ -340,7 +340,7 @@ class ActionsTicket extends CommonHookActions
 			print '</tr>';
 
 			$ticket_message_nr = 1;
-			foreach ($this->dao->cache_msgs_ticket as $id => $arraymsgs) {
+			foreach ($this->dao->cache_msgs_ticket as $arraymsgs) {
 				if (!$arraymsgs['private']
 					|| ($arraymsgs['private'] == "1" && $show_private)
 				) {
@@ -488,7 +488,7 @@ class ActionsTicket extends CommonHookActions
 		if (is_array($object->cache_msgs_ticket) && count($object->cache_msgs_ticket) > 0) {
 			print '<section id="cd-timeline">';
 
-			foreach ($object->cache_msgs_ticket as $id => $arraymsgs) {
+			foreach ($object->cache_msgs_ticket as $arraymsgs) {
 				if (!$arraymsgs['private']
 					|| ($arraymsgs['private'] == "1" && $show_private)
 				) {

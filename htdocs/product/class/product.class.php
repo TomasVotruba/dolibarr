@@ -5894,7 +5894,7 @@ class Product extends CommonObject
 			$multiply = 1;
 		}
 
-		foreach ($prod as $id_product => $desc_pere) {    // $id_product is 0 (first call starting with root top) or an id of a sub_product
+		foreach ($prod as $desc_pere) {    // $id_product is 0 (first call starting with root top) or an id of a sub_product
 			if (is_array($desc_pere)) {    // If desc_pere is an array, this means it's a child
 				$id = (!empty($desc_pere[0]) ? $desc_pere[0] : '');
 				$nb = (!empty($desc_pere[1]) ? $desc_pere[1] : '');
@@ -5956,7 +5956,7 @@ class Product extends CommonObject
 		// phpcs:enable
 		$this->res = array();
 		if (isset($this->sousprods) && is_array($this->sousprods)) {
-			foreach ($this->sousprods as $prod_name => $desc_product) {
+			foreach ($this->sousprods as $desc_product) {
 				if (is_array($desc_product)) {
 					$this->fetch_prod_arbo($desc_product, "", $multiply, 1, $this->id, $ignore_stock_load);	// This set $this->res
 				}

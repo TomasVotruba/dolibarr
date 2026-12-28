@@ -5909,7 +5909,7 @@ abstract class CommonObject
 	{
 		$nb = 0;
 
-		foreach ($this->lines as $key => $val) {
+		foreach ($this->lines as $val) {
 			$qualified = 0;
 			if ($predefined == -1) {
 				$qualified = 1;

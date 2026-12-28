@@ -1579,7 +1579,7 @@ abstract class CommonDocGenerator
 			return -1;
 		}
 
-		foreach ($this->cols as $colKey => & $colDef) {
+		foreach ($this->cols as & $colDef) {
 			if ($rank <= $colDef['rank']) {
 				$colDef['rank'] += 1;
 			}

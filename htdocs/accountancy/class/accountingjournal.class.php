@@ -1621,7 +1621,7 @@ class AccountingJournal extends CommonObject
 			if (!empty($header)) {
 				$out .= '"' . implode('"' . $sep . '"', $header) . '"' . "\n";
 			}
-			foreach ($journal_data as $element_id => $element) {
+			foreach ($journal_data as $element) {
 				foreach ($element['blocks'] as $lines) {
 					foreach ($lines as $line) {
 						$out .= '"' . implode('"' . $sep . '"', $line) . '"' . "\n";

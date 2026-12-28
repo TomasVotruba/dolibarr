@@ -2082,7 +2082,7 @@ function sortElementsByClientName($elementarray)
 	'@phan-var-force CommonObject $element';
 
 	$clientname = array();
-	foreach ($elementarray as $key => $id) {	// id = id of object
+	foreach ($elementarray as $id) {	// id = id of object
 		if (empty($clientname[$id])) {
 			$element->fetch($id);
 			$element->fetch_thirdparty();

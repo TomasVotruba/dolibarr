@@ -3601,7 +3601,7 @@ function migrate_clean_association($db, $langs, $conf)
 					$resqld = $db->query($sql);
 					if ($resqld) {
 						// And we insert only each record once
-						foreach ($couples as $key => $val) {
+						foreach ($couples as $val) {
 							$sql = "INSERT INTO ".MAIN_DB_PREFIX."categorie_association(fk_categorie_mere,fk_categorie_fille)";
 							$sql .= " VALUES(".((int) $val['mere']).", ".((int) $val['fille']).")";
 							dolibarr_install_syslog("upgrade: insert association");

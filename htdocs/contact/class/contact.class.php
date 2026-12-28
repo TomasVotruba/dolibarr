@@ -2801,7 +2801,7 @@ class Contact extends CommonObject
 			$error++;
 		} else {
 			if (count($this->roles) > 0) {
-				foreach ($this->roles as $keyRoles => $valRoles) {
+				foreach ($this->roles as $valRoles) {
 					if (empty($valRoles)) {
 						continue;
 					}

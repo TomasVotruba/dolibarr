@@ -1131,12 +1131,12 @@ class Website extends CommonObject
 
 		// Assign ->newid and ->newfk_page starting at 1.
 		$i = 1;
-		foreach ($listofpages as $pageid => $objectpageold) {
+		foreach ($listofpages as $objectpageold) {
 			$objectpageold->newid = $i;
 			$i++;
 		}
 		$i = 1;
-		foreach ($listofpages as $pageid => $objectpageold) {
+		foreach ($listofpages as $objectpageold) {
 			// Search newid
 			$newfk_page = 0;
 			foreach ($listofpages as $pageid2 => $objectpageold2) {
@@ -1153,7 +1153,7 @@ class Website extends CommonObject
 		$line .= "\n";
 		fwrite($fp, $line);
 
-		foreach ($listofpages as $pageid => $objectpageold) {
+		foreach ($listofpages as $objectpageold) {
 			$oldpageid = $objectpageold->id;
 
 			$allaliases = $objectpageold->pageurl;

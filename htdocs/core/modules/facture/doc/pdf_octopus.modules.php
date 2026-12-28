@@ -3069,7 +3069,7 @@ class pdf_octopus extends ModelePDFFactures
 				// 1. recalculate total_ht for each VAT rate
 				// 2. recalculate the VAT associated with this net amount
 				// 3. If applicable, store this information as "travaux_sup" (additional work) if this line is not linked to a line from the previous situation.
-				foreach ($previousInvoice->lines as $k => $l) {
+				foreach ($previousInvoice->lines as $l) {
 					$total_ht = (float) $l->total_ht;
 					if (empty($total_ht)) {
 						continue;
@@ -3210,7 +3210,7 @@ class pdf_octopus extends ModelePDFFactures
 						// $object->situation_final need validation to be done so this test is need for draft
 						$displayWarranty = true;
 
-						foreach ($object->lines as $i => $line) {
+						foreach ($object->lines as $line) {
 							if ($line->product_type < 2 && $line->situation_percent < 100) {
 								$displayWarranty = false;
 								break;
@@ -3354,7 +3354,7 @@ class pdf_octopus extends ModelePDFFactures
 		}
 
 		// Scroll through the lines of the current invoice to retrieve all data
-		foreach ($object->lines as $k => $l) {
+		foreach ($object->lines as $l) {
 			$total_ht = (float) $l->total_ht;
 			if (empty($total_ht)) {
 				continue;

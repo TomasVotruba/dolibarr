@@ -2459,7 +2459,7 @@ function show_day_events2($username, $day, $month, $year, $monthshown, $style, &
 
 			$peruserbusyadded = 0;
 			$perusernotbusyadded = 0;
-			foreach ($cases1[$h] as $id => $ev) {
+			foreach ($cases1[$h] as $ev) {
 				if (!empty($ev['busy']) && !getDolGlobalString('AGENDA_NO_TRANSPARENT_ON_NOT_BUSY')) {
 					$style1 .= $peruserbusyadded ? '' : ' peruser_busy';
 					$peruserbusyadded++;
@@ -2480,7 +2480,7 @@ function show_day_events2($username, $day, $month, $year, $monthshown, $style, &
 
 			$peruserbusyadded = 0;
 			$perusernotbusyadded = 0;
-			foreach ($cases2[$h] as $id => $ev) {
+			foreach ($cases2[$h] as $ev) {
 				if (!empty($ev['busy']) && !getDolGlobalString('AGENDA_NO_TRANSPARENT_ON_NOT_BUSY')) {
 					$style2 .= $peruserbusyadded ? '' : ' peruser_busy';
 					$peruserbusyadded++;
@@ -2501,7 +2501,7 @@ function show_day_events2($username, $day, $month, $year, $monthshown, $style, &
 
 			$peruserbusyadded = 0;
 			$perusernotbusyadded = 0;
-			foreach ($cases3[$h] as $id => $ev) {
+			foreach ($cases3[$h] as $ev) {
 				if (!empty($ev['busy']) && !getDolGlobalString('AGENDA_NO_TRANSPARENT_ON_NOT_BUSY')) {
 					$style3 .= $peruserbusyadded ? '' : ' peruser_busy';
 					$peruserbusyadded++;
@@ -2522,7 +2522,7 @@ function show_day_events2($username, $day, $month, $year, $monthshown, $style, &
 
 			$peruserbusyadded = 0;
 			$perusernotbusyadded = 0;
-			foreach ($cases4[$h] as $id => $ev) {
+			foreach ($cases4[$h] as $ev) {
 				if (!empty($ev['busy']) && !getDolGlobalString('AGENDA_NO_TRANSPARENT_ON_NOT_BUSY')) {
 					$style4 .= $peruserbusyadded ? '' : ' peruser_busy';
 					$peruserbusyadded++;

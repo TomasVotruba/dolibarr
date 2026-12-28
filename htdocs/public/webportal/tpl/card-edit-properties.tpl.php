@@ -25,7 +25,7 @@ $fieldShowList = $formCard->fieldsmanager->getAllFieldsInfos($formCard->object, 
 ?>
 
 <div id="properties">
-<?php foreach ($fieldShowList['columns'] as $idxColumn => $fields) {
+<?php foreach ($fieldShowList['columns'] as $fields) {
 	// Display fields for this column
 	foreach ($fields as $fieldKey => $fieldInfos) {
 		// TODO make support of separator in web portal

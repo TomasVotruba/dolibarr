@@ -1416,7 +1416,7 @@ function dol_move_dir($srcdir, $destdir, $overwriteifexists = 1, $indexdatabase 
 				$destbasename = basename($newpathofdestdir);
 				$files = dol_dir_list($newpathofdestdir);
 				if (!empty($files) && is_array($files)) {
-					foreach ($files as $key => $file) {
+					foreach ($files as $file) {
 						if (!file_exists($file["fullname"])) {
 							continue;
 						}
@@ -2156,7 +2156,7 @@ function dol_init_file_process($pathtoscan = '', $trackid = '')
 
 	if ($pathtoscan) {
 		$listoffiles = dol_dir_list($pathtoscan, 'files');
-		foreach ($listoffiles as $key => $val) {
+		foreach ($listoffiles as $val) {
 			$listofpaths[] = $val['fullname'];
 			$listofnames[] = $val['name'];
 			$listofmimes[] = dol_mimetype($val['name']);
@@ -3067,7 +3067,7 @@ function dol_compress_dir($inputdir, $outputfile, $mode = "zip", $excludefiles =
 				'@phan-var-force SplFileInfo[] $files';
 
 				//var_dump($inputdir);
-				foreach ($files as $name => $file) {
+				foreach ($files as $file) {
 					// Skip directories (they would be added automatically)
 					if (!$file->isDir()) {
 						// Get real and relative path for current file

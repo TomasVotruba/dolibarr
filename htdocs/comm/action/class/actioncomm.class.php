@@ -1470,7 +1470,7 @@ class ActionComm extends CommonObject
 				$resql = $this->db->query($sql);
 
 				$already_inserted = array();
-				foreach ($this->userassigned as $key => $val) {
+				foreach ($this->userassigned as $val) {
 					if (!is_array($val)) {	// For backward compatibility when val=id
 						$val = array('id' => $val);
 					}

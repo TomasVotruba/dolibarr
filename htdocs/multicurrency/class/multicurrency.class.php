@@ -650,7 +650,7 @@ class MultiCurrency extends CommonObject
 			$alternate_source = 'USD'.getDolCurrency();
 			if (!empty($TRate->$alternate_source)) {
 				$coef = 1 / $TRate->$alternate_source;
-				foreach ($TRate as $attr => &$rate) {
+				foreach ($TRate as &$rate) {
 					$rate *= $coef;
 				}
 				$TRate->USDUSD = $coef;

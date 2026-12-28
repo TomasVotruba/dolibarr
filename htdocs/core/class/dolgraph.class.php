@@ -1162,7 +1162,7 @@ class DolGraph
 			// Xaxis
 			$this->stringtoshow .= ', xaxis: { ticks: [' . "\n";
 			$x = 0;
-			foreach ($this->data as $key => $valarray) {
+			foreach ($this->data as $valarray) {
 				if ($x > 0) {
 					$this->stringtoshow .= ', ' . "\n";
 				}

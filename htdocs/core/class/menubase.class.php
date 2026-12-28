@@ -569,7 +569,7 @@ class Menubase
 
 		// Detect what is top mainmenu id
 		$menutopid = '';
-		foreach ($tabMenu as $key => $val) {
+		foreach ($tabMenu as $val) {
 			// Define menutopid of mainmenu
 			if (empty($menutopid) && $val['type'] == 'top' && $val['mainmenu'] == $mainmenu) {
 				$menutopid = (int) $val['rowid'];
@@ -584,7 +584,7 @@ class Menubase
 		$this->recur($tabMenu, $menutopid, 1);
 
 		// Now complete $this->newmenu->list when fk_menu value is -1 (left menu added by modules with no top menu)
-		foreach ($tabMenu as $key => $val) {
+		foreach ($tabMenu as $val) {
 			if ($val['fk_menu'] == -1 && $val['fk_mainmenu'] == $mainmenu) {    // We found a menu entry not linked to parent with good mainmenu
 				//print 'Try to add menu (current is mainmenu='.$mainmenu.' leftmenu='.$leftmenu.') for '.join(',',$val).' fk_mainmenu='.$val['fk_mainmenu'].' fk_leftmenu='.$val['fk_leftmenu'].'<br>';
 				//var_dump($this->newmenu->liste);exit;

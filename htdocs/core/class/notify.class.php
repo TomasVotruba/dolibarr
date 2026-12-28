@@ -598,7 +598,7 @@ class Notify
 					}
 
 					$tmpemail = explode(',', $val);
-					foreach ($tmpemail as $key2 => $val2) {
+					foreach ($tmpemail as $val2) {
 						$newval2 = trim($val2);
 						if ($newval2 == '__SUPERVISOREMAIL__') {
 							$newval2 = $this->getSupervisorEmail();

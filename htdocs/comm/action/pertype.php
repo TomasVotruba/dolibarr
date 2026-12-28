@@ -1267,7 +1267,7 @@ function show_day_events_pertype($typeofeventcode, $day, $month, $year, $monthsh
 			} else {
 				$style1 = 'peruser_busy';
 			}
-			foreach ($cases1[$h] as $id => $ev) {
+			foreach ($cases1[$h] as $ev) {
 				if ($ev['busy']) {
 					$style1 = 'peruser_busy';
 				}
@@ -1284,7 +1284,7 @@ function show_day_events_pertype($typeofeventcode, $day, $month, $year, $monthsh
 			} else {
 				$style2 = 'peruser_busy';
 			}
-			foreach ($cases2[$h] as $id => $ev) {
+			foreach ($cases2[$h] as $ev) {
 				if ($ev['busy']) {
 					$style2 = 'peruser_busy';
 				}

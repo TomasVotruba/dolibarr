@@ -1563,7 +1563,7 @@ class Task extends CommonObjectLine
 		//Get list of origin contacts
 		$arraycontactorigin = array_merge($origintask->liste_contact(-1, 'internal'), $origintask->liste_contact(-1, 'external'));
 		if (is_array($arraycontactorigin)) {
-			foreach ($arraycontactorigin as $key => $contact) {
+			foreach ($arraycontactorigin as $contact) {
 				$result = $this->add_contact($contact["id"], $contact["fk_c_type_contact"], $contact["source"]);
 				if ($result < 0) {
 					return false;

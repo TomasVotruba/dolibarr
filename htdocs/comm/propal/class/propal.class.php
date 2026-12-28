@@ -3173,7 +3173,7 @@ class Propal extends CommonObject
 		foreach ($this->linkedObjectsIds as $objecttype => $objectid) {
 			// New system of common object return rowids and no linear id from 1 to n
 			// We are therefore traversing a list of objects as a single object
-			foreach ($objectid as $key => $object) {
+			foreach ($objectid as $object) {
 				// Case of invoices directly linked
 				if ($objecttype == 'facture') {
 					$linkedInvoices[] = $object;
@@ -3181,7 +3181,7 @@ class Propal extends CommonObject
 					// Case of invoices linked by another object (e.g., order)
 					$this->fetchObjectLinked($object, $objecttype);
 					foreach ($this->linkedObjectsIds as $subobjecttype => $subobjectid) {
-						foreach ($subobjectid as $subkey => $subobject) {
+						foreach ($subobjectid as $subobject) {
 							if ($subobjecttype == 'facture') {
 								$linkedInvoices[] = $subobject;
 							}

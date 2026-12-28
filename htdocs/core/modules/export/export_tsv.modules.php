@@ -244,7 +244,7 @@ class ExportTsv extends ModeleExports
 				$selectlabel[$code."_label"] = $newvalue."_label";
 			}
 		}
-		foreach ($selectlabel as $key => $value) {
+		foreach ($selectlabel as $value) {
 			fwrite($this->handle, $value.$this->separator);
 		}
 		fwrite($this->handle, "\n");
@@ -306,7 +306,7 @@ class ExportTsv extends ModeleExports
 			fwrite($this->handle, $newvalue.$this->separator);
 			$this->col++;
 		}
-		foreach ($selectlabelvalues as $key => $value) {
+		foreach ($selectlabelvalues as $value) {
 			fwrite($this->handle, $value.$this->separator);
 			$this->col++;
 		}

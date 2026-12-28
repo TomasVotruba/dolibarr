@@ -51,7 +51,7 @@ $langs->load("donations");
 $total = 0;
 $ilink = 0;
 $lastObjectLink = null;
-foreach ($linkedObjectBlock as $key => $objectlink) {
+foreach ($linkedObjectBlock as $objectlink) {
 	'@phan-var-force Don $objectlink';
 	$ilink++;
 

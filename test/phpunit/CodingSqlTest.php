@@ -145,7 +145,7 @@ class CodingSqlTest extends CommonClassTest
 			print 'Process dir '.$dir."\n";
 			$filesarray = scandir($dir);
 
-			foreach ($filesarray as $key => $file) {
+			foreach ($filesarray as $file) {
 				if (! preg_match('/\.sql$/', $file)) {
 					continue;
 				}
@@ -238,7 +238,7 @@ class CodingSqlTest extends CommonClassTest
 		$db = $this->savdb;
 
 		$filesarray = scandir(DOL_DOCUMENT_ROOT.'/../dev/initdemo');
-		foreach ($filesarray as $key => $file) {
+		foreach ($filesarray as $file) {
 			if (! preg_match('/\.sql$/', $file)) {
 				continue;
 			}

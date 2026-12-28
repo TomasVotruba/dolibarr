@@ -1220,7 +1220,7 @@ class Tickets extends DolibarrApi
 
 		// If object has linked objects, remove $db property
 		if (isset($object->linkedObjects) && count($object->linkedObjects) > 0) {
-			foreach ($object->linkedObjects as $type_object => $linked_object) {
+			foreach ($object->linkedObjects as $linked_object) {
 				foreach ($linked_object as $object2clean) {
 					$this->_cleanObjectDatas($object2clean);
 				}

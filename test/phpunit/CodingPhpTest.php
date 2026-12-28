@@ -521,7 +521,7 @@ class CodingPhpTest extends CommonClassTest
 			foreach ($matches as $key => $val) {
 				$matches2 = array();
 				preg_match_all('/,\s*\'?"\s*\.\s*\$([a-z\-\>]+)/', $val[0], $matches2, PREG_SET_ORDER);
-				foreach ($matches2 as $key2 => $val2) {
+				foreach ($matches2 as $val2) {
 					if ($val2[1] == 'mydb->escape') {		// exclude ".$mydb->escape(
 						continue;
 					}
@@ -936,7 +936,7 @@ class CodingPhpTest extends CommonClassTest
 		//    - Any * not preceded with /
 		preg_match_all('{^(?:^|^(?:[ \t]*|(?:(?:[^*/]|(?<![^/])/(?![*/])|(?!/)\*)(\S))))\bvar_dump\(}m', $filecontent, $matches, PREG_SET_ORDER);
 		$failing_string = "";
-		foreach ($matches as $key => $val) {
+		foreach ($matches as $val) {
 			if (!isset($val[1]) || $val[1] != '/' && $val[1] != '*') {
 				$ok = false;
 				$failing_string = $val[0];
@@ -1045,7 +1045,7 @@ class CodingPhpTest extends CommonClassTest
 		$matches = array();
 		preg_match_all("/isModEnabled\\(\s*[\"']([^\$\"']+)[\"']\\s*\\)/", $filecontent, $matches, PREG_SET_ORDER);
 
-		foreach ($matches as $key => $val) {
+		foreach ($matches as $val) {
 			$module_name = $val[1];
 			$this->assertModuleIsOk($module_name, "isModEnabled('$module_name') in '$filename'");
 		}

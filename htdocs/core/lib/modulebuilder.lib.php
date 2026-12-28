@@ -970,7 +970,7 @@ function addObjectsToApiFile($srcfile, $file, $objects, $modulename)
 	$constructObj = '\$this->\w+\s+=\s+new\s+\w+\(\$this->db\);';
 
 	// add properties and declare them in constructor
-	foreach ($content as $lineNumber => &$lineContent) {
+	foreach ($content as &$lineContent) {
 		if (preg_match('/'.$varcommented.'/', $lineContent)) {
 			$lineContent = '';
 			foreach ($objects as $objectname) {
@@ -1048,7 +1048,7 @@ function removeObjectFromApiFile($file, $objects, $objectname)
 	$constructObj = '\$this->'.dol_strtolower($objectname).'\s+=\s+new\s+\w+\(\$this->db\);';
 
 	// add properties and declare them in constructor
-	foreach ($content as $lineNumber => &$lineContent) {
+	foreach ($content as &$lineContent) {
 		if (preg_match('/'.$varcommented.'/i', $lineContent)) {
 			$lineContent = '';
 		} elseif (preg_match('/'.$props.'/i', $lineContent)) {
@@ -1355,7 +1355,7 @@ function writeApiUrlsInDoc($file_api, $file_doc)
 
 	// extract urls from file
 	$urlValues = array();
-	foreach ($extractUrls as $key => $line) {
+	foreach ($extractUrls as $line) {
 		$lineWithoutTabsSpaces = preg_replace('/^[\t\s]+/', '', $line);
 		if (strpos($lineWithoutTabsSpaces, '* @url') === 0) {
 			$urlValue = trim(dol_substr($lineWithoutTabsSpaces, dol_strlen('* @url')));

@@ -310,7 +310,7 @@ if ($action == 'update' && !empty($permissiontoadd)) {
 				$value = GETPOST($key, $security_check);
 				if (!empty($object->fields[$key]['arrayofkeyval']) && !empty($object->fields[$key]['multiinput'])) {
 					$tmparraymultiselect = GETPOST($key.'_multiselect', 'array');
-					foreach ($tmparraymultiselect as $keytmp => $tmpvalue) {
+					foreach ($tmparraymultiselect as $tmpvalue) {
 						$value .= (!empty($value) ? "," : "").$tmpvalue;
 					}
 				}

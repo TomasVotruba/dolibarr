@@ -5783,7 +5783,7 @@ class Form
 		if ($addempty) {
 			print '<option value="0"' . (empty($selected) ? ' selected' : '') . '>&nbsp;</option>';
 		}
-		foreach ($this->cache_demand_reason as $id => $arraydemandreason) {
+		foreach ($this->cache_demand_reason as $arraydemandreason) {
 			if ($arraydemandreason['code'] == $exclude) {
 				continue;
 			}
@@ -7162,7 +7162,7 @@ class Form
 
 		if (is_array($formquestion) && !empty($formquestion)) {
 			// First add hidden fields and value
-			foreach ($formquestion as $key => $input) {
+			foreach ($formquestion as $input) {
 				if (is_array($input) && !empty($input)) {
 					if ($input['type'] == 'hidden') {
 						$moreattr = (!empty($input['moreattr']) ? ' ' . $input['moreattr'] : '');
@@ -7176,7 +7176,7 @@ class Form
 			// Now add questions
 			$moreonecolumn = '';
 			$more .= '<div class="tagtable paddingtopbottomonly centpercent noborderspacing">' . "\n";
-			foreach ($formquestion as $key => $input) {
+			foreach ($formquestion as $input) {
 				if (is_array($input) && !empty($input)) {
 					$size = (!empty($input['size']) ? ' size="' . $input['size'] . '"' : '');	// deprecated. Use morecss instead.
 					$moreattr = (!empty($input['moreattr']) ? ' ' . $input['moreattr'] : '');
@@ -7854,7 +7854,7 @@ class Form
 		} else {
 			if ($selected) {
 				$this->loadCacheInputReason();
-				foreach ($this->cache_demand_reason as $key => $val) {
+				foreach ($this->cache_demand_reason as $val) {
 					if ($val['id'] == $selected) {
 						print $val['label'];
 						break;
@@ -14308,7 +14308,7 @@ class Form
 			$out .= '<option value="0">&nbsp;</option>';
 		}
 
-		foreach ($this->cache_invoice_subtype as $rowid => $subtype) {
+		foreach ($this->cache_invoice_subtype as $subtype) {
 			$label = $subtype['label'];
 			$out .= '<option value="' . $subtype['rowid'] . '"';
 			if ($selected == $subtype['rowid']) {

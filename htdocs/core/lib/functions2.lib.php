@@ -750,7 +750,7 @@ function dolObfuscateEmail($mail, $replace = "*", $nbreplace = 8, $nbdisplaymail
 function array2tr($data, $troptions = '', $tdoptions = '')
 {
 	$text = '<tr '.$troptions.'>';
-	foreach ($data as $key => $item) {
+	foreach ($data as $item) {
 		$text .= '<td '.$tdoptions.'>'.((string) $item).'</td>';
 	}
 	$text .= '</tr>';
@@ -3135,7 +3135,7 @@ function removeEmoji($text, $allowedemoji = 1)
 	if ($allowedemoji == 1) {
 		$arrayofcommonemoji = getArrayOfEmojiBis();
 
-		foreach ($arrayofcommonemoji as $key => $valarray) {
+		foreach ($arrayofcommonemoji as $valarray) {
 			$text = preg_replace('/[\x{'.$valarray[0].'}-\x{'.$valarray[1].'}]/u', '', $text);
 		}
 	}
@@ -3540,7 +3540,7 @@ function analyzeDirContents($dir, $search = array(), &$results = array(), &$coun
 {
 	$files = scandir($dir);
 
-	foreach ($files as $key => $value) {
+	foreach ($files as $value) {
 		$path = realpath($dir . DIRECTORY_SEPARATOR . $value);
 		if (!is_dir($path)) {
 			$content = file_get_contents($path);

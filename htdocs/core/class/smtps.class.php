@@ -1764,7 +1764,7 @@ class SMTPs
 			foreach ($this->_msgContent as $type => $_content) {
 				if ($type == 'attachment') {
 					// loop through all attachments
-					foreach ($_content as $_file => $_data) {
+					foreach ($_content as $_data) {
 						$content .= "--".$this->_getBoundary('mixed')."\r\n"
 						. 'Content-Disposition: attachment; filename="'.$_data['fileName'].'"'."\r\n"
 						. 'Content-Type: '.$_data['mimeType'].'; name="'.$_data['fileName'].'"'."\r\n"
@@ -1783,7 +1783,7 @@ class SMTPs
 				} elseif ($type == 'image') {
 					// @CHANGE LDR
 					// loop through all images
-					foreach ($_content as $_image => $_data) {
+					foreach ($_content as $_data) {
 						$content .= "--".$this->_getBoundary('related')."\r\n"; // always related for an inline image
 
 						$content .= 'Content-Type: '.$_data['mimeType'].'; name="'.$_data['imageName'].'"'."\r\n"
@@ -2181,7 +2181,7 @@ class SMTPs
 		$_errMsg = array();
 
 		if (is_array($this->_smtpsErrors)) {
-			foreach ($this->_smtpsErrors as $_err => $_info) {
+			foreach ($this->_smtpsErrors as $_info) {
 				$_errMsg[] = 'Error ['.$_info['num'].']: '.$_info['msg'];
 			}
 		}

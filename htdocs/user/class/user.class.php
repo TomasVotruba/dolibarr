@@ -3722,7 +3722,7 @@ class User extends CommonObject
 				}
 			}
 		}
-		foreach ($socialnetworks as $key => $value) {
+		foreach ($socialnetworks as $value) {
 			if (!empty($this->socialnetworks[$value['label']]) && getDolGlobalString('LDAP_FIELD_'.strtoupper($value['label']))) {
 				$info[getDolGlobalString('LDAP_FIELD_'.strtoupper($value['label']))] = $this->socialnetworks[$value['label']];
 			}
@@ -4017,7 +4017,7 @@ class User extends CommonObject
 		$this->office_fax = $ldapuser->$tmpvar;
 		$tmpvar = getDolGlobalString('LDAP_FIELD_MAIL');
 		$this->email = $ldapuser->$tmpvar;
-		foreach ($socialnetworks as $key => $value) {
+		foreach ($socialnetworks as $value) {
 			$tmpvar = getDolGlobalString('LDAP_FIELD_'.strtoupper($value['label']));
 			$this->socialnetworks[$value['label']] = $ldapuser->$tmpvar;
 		}
@@ -4222,7 +4222,7 @@ class User extends CommonObject
 			$idtoscan = $this->id;
 
 			dol_syslog("Build childid for id = ".$idtoscan);
-			foreach ($this->users as $id => $val) {
+			foreach ($this->users as $val) {
 				if (preg_match('/_'.$idtoscan.'_/', $val['fullpath'])) {
 					$childids[$val['id']] = $val['id'];
 				}

@@ -1210,7 +1210,7 @@ function showMyBalance($holiday, $user_id)
 	$out = '';
 	$nb_holiday = 0;
 	$typeleaves = $holiday->getTypes(1, 1);
-	foreach ($typeleaves as $key => $val) {
+	foreach ($typeleaves as $val) {
 		$nb_type = $holiday->getCPforUser($user_id, $val['rowid']);
 		$nb_holiday += $nb_type;
 		$out .= ' - '.$val['label'].': <strong>'.($nb_type ? price2num($nb_type) : 0).'</strong><br>';

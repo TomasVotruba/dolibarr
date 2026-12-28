@@ -2984,7 +2984,7 @@ class Ticket extends CommonObject
 						}
 
 						// Build array to display recipient list
-						foreach ($internal_contacts as $key => $info_sendto) {
+						foreach ($internal_contacts as $info_sendto) {
 							// Avoid duplicate notifications
 							if ($info_sendto['id'] == $user->id) {
 								continue;
@@ -3104,7 +3104,7 @@ class Ticket extends CommonObject
 							$message .= !empty($object->thirdparty->phone) ? '<br>'.$langs->trans('Phone')." : ".$object->thirdparty->phone : '';
 
 							// Build array to display recipient list
-							foreach ($internal_contacts as $key => $info_sendto) {
+							foreach ($internal_contacts as $info_sendto) {
 								// Check if recipient email is current user, if yes, we avoid to send email to him.
 								if ($info_sendto['id'] == $user->id) {
 									dol_syslog("We cancel sending email to internal user ".$info_sendto['email']." because it is current user", LOG_DEBUG);
@@ -3209,7 +3209,7 @@ class Ticket extends CommonObject
 								$message = $messagePost;
 								$message .= '<br><br>';
 
-								foreach ($external_contacts as $key => $info_sendto) {
+								foreach ($external_contacts as $info_sendto) {
 									// Check if recipient email is current user, if yes, we avoid to send email to him.
 									if ($info_sendto['id'] == $user->contact_id) {
 										continue;

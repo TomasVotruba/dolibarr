@@ -199,7 +199,7 @@ function websiteGetContentPolicyToArray($forceCSP)
 	$sourceCSPArrflatten = array();
 
 	// We remove a level for sources array
-	foreach ($sourceCSPArr as $key => $arr) {
+	foreach ($sourceCSPArr as $arr) {
 		$sourceCSPArrflatten = array_merge($sourceCSPArrflatten, array_keys($arr));
 	}
 	// Manage the issue where the data:text/plain;base64,SGVsbG8sIFdvcmxkIQ%3D%3D string is getting split, as well as the issue with the "add" button.
@@ -207,7 +207,7 @@ function websiteGetContentPolicyToArray($forceCSP)
 	$securitypolicies = explode(";", $forceCSP);
 
 	// Loop on each security policy to create an array
-	foreach ($securitypolicies as $key => $securitypolicy) {
+	foreach ($securitypolicies as $securitypolicy) {
 		if ($securitypolicy == "") {
 			continue;
 		}
@@ -226,7 +226,7 @@ function websiteGetContentPolicyToArray($forceCSP)
 			$forceCSPArr[$directive] = array();
 		} else {
 			//Loop on each sources to add to the right directive array key
-			foreach ($sources as $key2 => $source) {
+			foreach ($sources as $source) {
 				$source = str_replace("'", "", $source);
 				if (empty($source)) {
 					continue;

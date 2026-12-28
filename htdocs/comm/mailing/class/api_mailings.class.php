@@ -153,7 +153,7 @@ class Mailings extends DolibarrApi
 		}
 
 		$arrayProjects = explode(",", $fk_projects);
-		foreach ($arrayProjects as $project => $value) {
+		foreach ($arrayProjects as $value) {
 			if (!DolibarrApi::_checkAccessToResource('project', ((int) $value))) {
 				throw new RestException(403, 'Access (project) not allowed for login '.DolibarrApiAccess::$user->login);
 			}

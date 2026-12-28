@@ -63,13 +63,13 @@ class GeoMapEditor
 			} elseif ($tmp->type == 'Polygon') {
 				foreach ($tmp->coordinates as $polygon) {
 					$polyg = [];
-					foreach ($polygon as $key => $value) {
+					foreach ($polygon as $value) {
 						$polyg[] = [$value[1], $value[0]];
 					}
 					$tmp2->coordinates[] = $polyg;
 				}
 			} else {
-				foreach ($tmp->coordinates as $key => $value) {
+				foreach ($tmp->coordinates as $value) {
 					$tmp2->coordinates[] = [$value[1], $value[0]];
 				}
 			}
@@ -88,7 +88,7 @@ class GeoMapEditor
 				if ($tmp->type == 'Point') {
 					$tmp2->coordinates = [$tmp->coordinates[1], $tmp->coordinates[0]];
 				} else {
-					foreach ($tmp->coordinates as $key => $value) {
+					foreach ($tmp->coordinates as $value) {
 						$tmp2->coordinates[] = [$value[1], $value[0]];
 					}
 				}

@@ -1841,7 +1841,7 @@ class DolibarrModules // Can not be abstract, because we need to instantiate it 
 			dol_syslog(get_class($this)."::insert_tabs", LOG_DEBUG);
 
 			$i = 0;
-			foreach ($this->tabs as $key => $value) {
+			foreach ($this->tabs as $value) {
 				if (is_array($value) && count($value) == 0) {
 					continue; // Discard empty arrays
 				}

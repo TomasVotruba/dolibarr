@@ -907,7 +907,7 @@ class FormCompany extends Form
 	{
 		if ($rendermode === 'view') {
 			$toprint = array();
-			foreach ($contact->roles as $key => $val) {
+			foreach ($contact->roles as $val) {
 				$toprint[] = '<li class="select2-search-choice-dolibarr noborderoncategories" style="background: #bbb;">' . $val['label'] . '</li>';
 			}
 			return '<div class="select2-container-multi-dolibarr" style="width: 90%;" id="' . $htmlname . '"><ul class="select2-choices-dolibarr">' . implode(' ', $toprint) . '</ul></div>';
@@ -917,7 +917,7 @@ class FormCompany extends Form
 			$contactType = $contact->listeTypeContacts('external', 0, 1, '', '', 'agenda'); // We exclude agenda as there is no contact on such element
 			if (count($selected) > 0) {
 				$newselected = array();
-				foreach ($selected as $key => $val) {
+				foreach ($selected as $val) {
 					// $val may be a role array (from $contact->roles) or a role id (from a GETPOST array)
 					$roleid = (is_array($val) ? (array_key_exists('id', $val) ? $val['id'] : '') : $val);
 					if ($roleid !== '' && in_array($roleid, array_keys($contactType))) {
@@ -1211,7 +1211,7 @@ class FormCompany extends Form
 				print ' disabled';
 			}
 			print '>';
-			foreach ($prospectstatic->cacheprospectstatus as $key => $val) {
+			foreach ($prospectstatic->cacheprospectstatus as $val) {
 				//$titlealt = (empty($val['label']) ? 'default' : $val['label']);
 				$label = $val['label'];
 				if (!empty($val['code']) && !in_array($val['code'], array('ST_NO', 'ST_NEVER', 'ST_TODO', 'ST_PEND', 'ST_DONE'))) {
