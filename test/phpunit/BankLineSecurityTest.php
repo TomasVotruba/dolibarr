@@ -281,7 +281,7 @@ PHP;
 		);
 
 		// UPDATE on llx_bank must be refused when request account (10) != line fk_account (20)
-		$bankUpdates = array_values(array_filter($trace['queries'], function ($sql) {
+		$bankUpdates = array_values(array_filter($trace['queries'], function ($sql): bool {
 			return stripos($sql, 'UPDATE llx_bank') === 0;
 		}));
 		$this->assertSame(array(), $bankUpdates, 'UPDATE must not run when request account does not match line fk_account');
@@ -312,7 +312,7 @@ PHP;
 			)
 		);
 
-		$bankUpdates = array_values(array_filter($trace['queries'], function ($sql) {
+		$bankUpdates = array_values(array_filter($trace['queries'], function ($sql): bool {
 			return stripos($sql, 'UPDATE llx_bank') === 0;
 		}));
 		foreach ($bankUpdates as $sql) {
@@ -323,7 +323,7 @@ PHP;
 			);
 		}
 
-		$categQueries = array_values(array_filter($trace['queries'], function ($sql) {
+		$categQueries = array_values(array_filter($trace['queries'], function ($sql): bool {
 			return stripos($sql, 'category_bankline') !== false;
 		}));
 		$this->assertSame(array(), $categQueries, 'Category mutations must not run when fallback UPDATE affects 0 rows');
@@ -354,7 +354,7 @@ PHP;
 			)
 		);
 
-		$bankUpdates = array_values(array_filter($trace['queries'], function ($sql) {
+		$bankUpdates = array_values(array_filter($trace['queries'], function ($sql): bool {
 			return stripos($sql, 'UPDATE llx_bank') === 0;
 		}));
 		$this->assertSame(array(), $bankUpdates, 'Reconcile UPDATE must not run for a line not fetched in current entity');
@@ -381,7 +381,7 @@ PHP;
 			)
 		);
 
-		$bankUpdates = array_values(array_filter($trace['queries'], function ($sql) {
+		$bankUpdates = array_values(array_filter($trace['queries'], function ($sql): bool {
 			return stripos($sql, 'UPDATE llx_bank') === 0;
 		}));
 		$this->assertCount(1, $bankUpdates);

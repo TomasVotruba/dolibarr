@@ -103,9 +103,9 @@ class ModulesTest extends CommonClassTest // TestCase //CommonClassTest
 		);
 		*/
 
-		$filtered_list = array_map(function ($value) {
+		$filtered_list = array_map(function ($value): array {
 			return array($value);
-		}, array_filter($full_list, function ($value) {
+		}, array_filter($full_list, function ($value): bool {
 			return $value !== null;
 		}));
 		return $filtered_list;

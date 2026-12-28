@@ -80,7 +80,7 @@ function dolCheckSignatureQuality($html)
 	}
 	$score = 100;
 
-	$set = function (string $code, string $status, int $weight) use (&$checks, &$score) {
+	$set = function (string $code, string $status, int $weight) use (&$checks, &$score): void {
 		$checks[$code] = array('status' => $status, 'weight' => $weight);
 		$score -= $weight;
 	};

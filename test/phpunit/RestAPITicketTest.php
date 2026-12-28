@@ -620,7 +620,7 @@ class RestAPITicketTest extends AbstractRestAPITest
 		$this->assertArrayHasKey('pagination', $result['content'], "$test Result must contain the pagination data");
 		$this->assertGreaterThanOrEqual(1, $result['content']['pagination']['total'], "$test Total must count the created ticket");
 		$this->assertEquals(1, $result['content']['pagination']['page_count'], "$test With no limit, there is only one page");
-		$ids = array_map(static function ($ticket) {
+		$ids = array_map(static function ($ticket): int {
 			return (int) $ticket['id'];
 		}, $result['content']['data']);
 		$this->assertContains($ticket_id, $ids, "$test The created ticket must be in the list");

@@ -198,7 +198,7 @@ class FactureFournisseurTest extends CommonClassTest
 		$payment->db = $db;
 		$payment->expects($this->once())->method('call_trigger')
 			->with('PAYMENT_SUPPLIER_CREATE', $user)
-			->willReturnCallback(function () use ($payment, &$triggerRef) {
+			->willReturnCallback(function () use ($payment, &$triggerRef): int {
 				$triggerRef = $payment->ref;
 				return 0;
 			});

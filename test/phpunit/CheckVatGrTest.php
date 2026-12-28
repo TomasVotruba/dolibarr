@@ -75,7 +75,7 @@ class CheckVatGrTest extends \PHPUnit\Framework\TestCase
 	private static function quietCall(callable $fn): array
 	{
 		$error = '';
-		set_error_handler(static function (int $no, string $message) use (&$error) {
+		set_error_handler(static function (int $no, string $message) use (&$error): bool {
 			$error = $message;
 			return true;
 		});

@@ -1092,7 +1092,7 @@ class CodingPhpTest extends CommonClassTest
 		// First, handle /* */ comments with callback to preserve newlines
 		$string = preg_replace_callback(
 			'/\/\*.*?\*\//s',
-			function ($match) {
+			function ($match): string {
 				$num_newlines = substr_count($match[0], "\n");
 				return $num_newlines > 0 ? str_repeat("\n", $num_newlines) : " ";
 			},

@@ -110,7 +110,7 @@ class EmailCleanerTest extends CommonClassTest
 		global $user;
 		$db = $this->createLogDatabase();
 		$raw = 'START'.str_repeat('x', 61000).'END';
-		$db->expects($this->once())->method('query')->willReturnCallback(function ($sql) {
+		$db->expects($this->once())->method('query')->willReturnCallback(function ($sql): bool {
 			$this->assertStringNotContainsString('fk_actioncomm', $sql);
 			$this->assertStringContainsString('[Truncated ', $sql);
 			$this->assertStringContainsString('START', $sql);
@@ -137,7 +137,7 @@ class EmailCleanerTest extends CommonClassTest
 			'security_hash' => 'security',
 			'preserve_payloads' => true,
 		);
-		$db->expects($this->once())->method('query')->willReturnCallback(function ($sql) use ($raw, $context) {
+		$db->expects($this->once())->method('query')->willReturnCallback(function ($sql) use ($raw, $context): bool {
 			$this->assertStringContainsString('fk_actioncomm, input_hash, output_hash, security_hash', $sql);
 			$this->assertStringContainsString("VALUES (2, '2026-09-17 12:00:00', 7,", $sql);
 			$this->assertStringContainsString($raw, $sql);
@@ -195,7 +195,7 @@ class EmailCleanerTest extends CommonClassTest
 	{
 		global $user;
 		$db = $this->createLogDatabase();
-		$db->expects($this->once())->method('query')->willReturnCallback(function ($sql) {
+		$db->expects($this->once())->method('query')->willReturnCallback(function ($sql): bool {
 			$this->assertStringContainsString(", NULL, 'input', '', ''", $sql);
 			return true;
 		});

@@ -50,7 +50,7 @@ class TaxLibTest extends PHPUnit\Framework\TestCase
 								// The stock service/invoice path in modes 0/2 has no datep column.
 								// Assert those existing warnings rather than fix another mode here.
 								$warnings = array();
-								set_error_handler(function ($severity, $message) use (&$warnings) {
+								set_error_handler(function ($severity, $message) use (&$warnings): bool {
 									if (($severity == E_WARNING && $message === 'Undefined array key "datep"')
 										|| ($severity == E_NOTICE && $message === 'Undefined index: datep')) {
 										$warnings[] = $message;

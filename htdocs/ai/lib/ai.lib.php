@@ -2354,7 +2354,7 @@ function aiThirdpartyNamesToMask($db, $user, $text, $stopwords = array(), $data 
 			 * @param int|string $key   Key
 			 * @return void
 			 */
-			function ($value, $key) use (&$names, $keys) {
+			function ($value, $key) use (&$names, $keys): void {
 				if (is_string($key) && isset($keys[$key]) && is_string($value)) {
 					$names[] = $value;
 				}

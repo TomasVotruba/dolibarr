@@ -202,7 +202,7 @@ function noteLoadResource()
 
 	$permissionnote = $user->hasRight('resource', 'write'); // Used by the include of actions_setnotes.inc.php
 
-	$noteextracontent = function (Dolresource $object, Form $form) use ($langs) {
+	$noteextracontent = function (Dolresource $object, Form $form) use ($langs): void {
 		print '<table class="border tableforfield centpercent">';
 		print '<tr>';
 		print '<td class="titlefield">'.$langs->trans("ResourceType").'</td>';
@@ -1000,7 +1000,7 @@ function noteLoadContrat()
 		$morehtmlref .= '</div>';
 		return $morehtmlref;
 	};
-	$noteextracontent = function (Contrat $object, Form $form) use ($langs, $conf) {
+	$noteextracontent = function (Contrat $object, Form $form) use ($langs, $conf): void {
 		print '<table class="border centpercent tableforfield">';
 
 		// Third-party discount info
@@ -1095,7 +1095,7 @@ function noteLoadDon()
 	$permissiontoadd = $user->hasRight('don', 'creer');
 	$permissionnote = $user->hasRight('don', 'creer'); // Used by the include of actions_setnotes.inc.php
 
-	$noteextraaction = function () use ($object, $permissiontoadd, $projectid) {
+	$noteextraaction = function () use ($object, $permissiontoadd, $projectid): void {
 		global $action;
 		if ($action == 'classin' && $permissiontoadd) {
 			$object->fetch($object->id);
@@ -1191,7 +1191,7 @@ function noteLoadSociete()
 		$notepagetitle = $object->name.' - '.$langs->trans("Notes");
 	}
 
-	$noteextracontent = function (Societe $object, Form $form) {
+	$noteextracontent = function (Societe $object, Form $form): void {
 		global $langs;
 		print '<table class="border centpercent tableforfield">';
 
@@ -1224,7 +1224,7 @@ function noteLoadSociete()
 
 		print "</table>";
 	};
-	$notenotfoundcontent = function () {
+	$notenotfoundcontent = function (): void {
 		global $langs;
 		$langs->load("errors");
 		print $langs->trans("ErrorRecordNotFound");
@@ -1296,7 +1296,7 @@ function noteLoadFournCommande()
 	$permissionnote = ($user->hasRight("fournisseur", "commande", "creer") || $user->hasRight("supplier_order", "creer")); // Used by the include of actions_setnotes.inc.php
 
 	$noteviewguard = ($result >= 0);
-	$notenotfoundcontent = function () {
+	$notenotfoundcontent = function (): void {
 		recordNotFound('', 0);
 	};
 	$notemorehtmlref = function (CommandeFournisseur $object, Form $form, string $action) use ($db, $langs): string {
@@ -1385,7 +1385,7 @@ function noteLoadFournFacture()
 	$permissiontoadd = $usercancreate;
 	$permissionnote = ($user->hasRight("fournisseur", "facture", "creer") || $user->hasRight("supplier_invoice", "creer")); // Used by the include of actions_setnotes.inc.php
 
-	$noteextraaction = function () use ($object, $db) {
+	$noteextraaction = function () use ($object, $db): void {
 		global $action, $user;
 		if ($action == 'setlabel' && ($user->hasRight("fournisseur", "facture", "creer") || $user->hasRight("supplier_invoice", "creer"))) {
 			$object->label = GETPOST('label');
@@ -1425,7 +1425,7 @@ function noteLoadFournFacture()
 		$morehtmlref .= '</div>';
 		return $morehtmlref;
 	};
-	$noteextracontent = function (FactureFournisseur $object, Form $form) use ($db, $mysoc) {
+	$noteextracontent = function (FactureFournisseur $object, Form $form) use ($db, $mysoc): void {
 		global $langs, $conf;
 		print '<table class="border centpercent tableforfield">';
 
@@ -1643,7 +1643,7 @@ function noteLoadComptaFacture()
 	}
 	$result = restrictedArea($user, 'facture', $id, '');
 
-	$notenotfoundcontent = function () use ($langs) {
+	$notenotfoundcontent = function () use ($langs): void {
 		$langs->load('errors');
 		echo '<div class="error">'.$langs->trans("ErrorRecordNotFound").'</div>';
 	};
@@ -1830,7 +1830,7 @@ function noteLoadAdherents()
 		return $morehtmlref;
 	};
 
-	$noteextracontent = function (Adherent $object, Form $form) use ($adht) {
+	$noteextracontent = function (Adherent $object, Form $form) use ($adht): void {
 		global $langs;
 		print '<table class="border centpercent tableforfield">';
 
@@ -2138,7 +2138,7 @@ function noteLoadContact()
 		return $morehtmlref;
 	};
 
-	$noteextracontent = function (Contact $object, Form $form) use ($langs) {
+	$noteextracontent = function (Contact $object, Form $form) use ($langs): void {
 		print '<table class="border centpercent tableforfield">';
 
 		// Civility
@@ -3473,7 +3473,7 @@ function noteLoadUser()
 		return $morehtmlref;
 	};
 
-	$noteextracontent = function (User $object) use ($langs) {
+	$noteextracontent = function (User $object) use ($langs): void {
 		print '<table class="border centpercent tableforfield">';
 
 		// Login
@@ -3498,7 +3498,7 @@ function noteLoadUser()
 		print "</table>";
 	};
 
-	$notenotfoundcontent = function () use ($langs) {
+	$notenotfoundcontent = function () use ($langs): void {
 		$langs->load("errors");
 		print $langs->trans("ErrorRecordNotFound");
 	};

@@ -121,7 +121,7 @@ foreach ($phpunit_test_consts as $constname => $testvalue) {
 // Cleanup: remove constants we created (they did not exist before tests).
 // register_shutdown_function ensures this runs even on failure/interrupt.
 if (!empty($phpunit_consts_created)) {
-	register_shutdown_function(function () use ($db, $phpunit_consts_created) {
+	register_shutdown_function(function () use ($db, $phpunit_consts_created): void {
 		global $conf;
 		foreach ($phpunit_consts_created as $constname) {
 			$sql = "DELETE FROM ".MAIN_DB_PREFIX."const WHERE name = '".$db->escape($constname)."' AND entity = 1";

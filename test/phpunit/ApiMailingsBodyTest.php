@@ -28,7 +28,7 @@ require_once DOL_DOCUMENT_ROOT.'/api/class/api.class.php';
 // Restler unregisters existing loaders; keep PHPUnit's Composer loader available.
 call_user_func(
 	/** @return void */
-	static function () {
+	static function (): void {
 		$autoloaders = spl_autoload_functions();
 		try {
 			require_once DOL_DOCUMENT_ROOT.'/api/class/api_access.class.php';

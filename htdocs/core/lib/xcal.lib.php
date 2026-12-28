@@ -56,7 +56,7 @@ function build_calfile($format, $title, $desc, $events_array, $outputfile)
 		// A line of a calendar file ends with CRLF (RFC 5545 section 3.1). An iCal line is folded at 75 octets, and the control
 		// characters of a value (a line break in an uid, an url or an email) are removed so they can not add a property.
 		/** @param string $line */
-		$writeline = function ($line) use ($calfileh, $format) {
+		$writeline = function ($line) use ($calfileh, $format): void {
 			if ($format === "ical") {
 				$line = calFoldLine((string) preg_replace('/[\x00-\x08\x0A-\x1F\x7F]+/', ' ', $line));
 			}

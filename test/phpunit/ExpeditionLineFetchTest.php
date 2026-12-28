@@ -116,7 +116,7 @@ class ExpeditionLineFetchTest extends CommonClassTest
 		$unlinkedRow->extraparams = null;
 
 		$db = $this->createMock(Database::class);
-		$db->expects($this->exactly(2))->method('query')->willReturnCallback(function ($sql) {
+		$db->expects($this->exactly(2))->method('query')->willReturnCallback(function ($sql): bool {
 			$this->assertStringContainsString('ed.fk_product', $sql);
 			$this->assertStringContainsString('ed.fk_parent', $sql);
 			$this->assertStringContainsString('WHERE ed.rowid = 42', $sql);
@@ -200,7 +200,7 @@ class ExpeditionLineFetchTest extends CommonClassTest
 			$expectedWarehouse = $warehouse === null ? 3 : $warehouse;
 			$db = $this->createMock(Database::class);
 			$db->method('escape')->willReturnArgument(0);
-			$db->expects($this->exactly(3))->method('query')->willReturnCallback(function ($sql) use ($expectedWarehouse) {
+			$db->expects($this->exactly(3))->method('query')->willReturnCallback(function ($sql) use ($expectedWarehouse): bool {
 				if (strpos($sql, 'UPDATE ') === 0) {
 					$this->assertStringContainsString('fk_entrepot = '.($expectedWarehouse ?: 'null'), $sql);
 					$this->assertStringContainsString('qty = 4', $sql);
@@ -348,7 +348,7 @@ class ExpeditionLineFetchTest extends CommonClassTest
 
 		$db = $this->createMock(Database::class);
 		$db->method('sanitize')->willReturnArgument(0);
-		$db->expects($this->once())->method('query')->willReturnCallback(function ($sql) {
+		$db->expects($this->once())->method('query')->willReturnCallback(function ($sql): bool {
 			// One union query must cover all source types and filter on element_type
 			$this->assertStringContainsString('UNION ALL', $sql);
 			$this->assertStringContainsString("ed.element_type IN ('commande','order')", $sql);

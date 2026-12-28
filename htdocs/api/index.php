@@ -204,7 +204,7 @@ $api = new DolibarrApi($db, '', $refreshcache);
 // If MAIN_API_DEBUG is set to 1, we save logs into file "dolibarr_api.log"
 if (getDolGlobalString('MAIN_API_DEBUG')) {
 	$r = $api->r;
-	$r->onCall(function () use ($r) {
+	$r->onCall(function () use ($r): void {
 		// Don't log Luracast Restler Explorer resources calls
 		//if (!preg_match('/^explorer/', $r->url)) {
 		//	'method'  => $api->r->requestMethod,

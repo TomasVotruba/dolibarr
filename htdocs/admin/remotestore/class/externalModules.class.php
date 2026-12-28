@@ -1540,7 +1540,7 @@ class ExternalModules
 			 *
 			 * @return int
 			 */
-			return static function ($a, $b) use ($desc) {
+			return static function ($a, $b) use ($desc): int {
 				$result = strcasecmp((string) ($a['label'] ?? ''), (string) ($b['label'] ?? ''));	// Same order as the DoliStore API (SQL order by label)
 				return $desc ? -$result : $result;
 			};
@@ -1552,7 +1552,7 @@ class ExternalModules
 		 *
 		 * @return int
 		 */
-		return static function ($a, $b) use ($desc) {
+		return static function ($a, $b) use ($desc): int {
 			$result = strtotime((string) ($a['datec'] ?? '0')) - strtotime((string) ($b['datec'] ?? '0'));
 			return $desc ? -$result : $result;
 		};

@@ -13595,7 +13595,7 @@ class Form
 		 * @param int|string $tmpelementkey
 		 * @return string
 		 */
-		$renderElementCombo = function ($tmpelementkey) use ($arrayoffilterelements, &$renderElementCombo) {
+		$renderElementCombo = function ($tmpelementkey) use ($arrayoffilterelements, &$renderElementCombo): string {
 			$tmpelementval = $arrayoffilterelements[$tmpelementkey];
 			$arrayofchildelementkeys = array();
 			foreach ($arrayoffilterelements as $tmpchildelementkey => $tmpchildelementval) {

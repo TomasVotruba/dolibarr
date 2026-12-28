@@ -80,7 +80,7 @@ class ExpeditionLineFormTest extends \PHPUnit\Framework\TestCase
 		$db = $this->createMock(DoliDBMysqli::class);
 		$db->method('prefix')->willReturn('llx_');
 		$fixtureRow = 0;
-		$db->method('query')->willReturnCallback(function () use (&$fixtureRow) {
+		$db->method('query')->willReturnCallback(function () use (&$fixtureRow): bool {
 			$fixtureRow = 0;
 			return true;
 		});
@@ -408,7 +408,7 @@ class ExpeditionLineFormTest extends \PHPUnit\Framework\TestCase
 		foreach (array(array(0, true), array(0, false), array(1, true)) as $case) {
 			$object->status = $case[0];
 			$user = $this->createMock(User::class);
-			$user->method('hasRight')->willReturnCallback(function ($module, $permission) use ($case) {
+			$user->method('hasRight')->willReturnCallback(function ($module, $permission) use ($case): bool {
 				return $module === 'expedition' && $permission === 'creer' && $case[1];
 			});
 			ob_start();

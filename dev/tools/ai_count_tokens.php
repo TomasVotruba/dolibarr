@@ -98,7 +98,7 @@ $totalFiles = 0;
 
 $files = [];
 
-$excludedDirs = array_map(function ($dir) {
+$excludedDirs = array_map(function ($dir): string {
 	return trim(str_replace('\\', '/', $dir), '/');
 }, $excludedDirs);
 
@@ -108,7 +108,7 @@ $filter = new RecursiveCallbackFilterIterator(
 		$root,
 		FilesystemIterator::SKIP_DOTS
 	),
-	function ($current) use ($root, $excludedDirs) {
+	function ($current) use ($root, $excludedDirs): bool {
 		if (!$current->isDir()) {
 			return true;
 		}
@@ -191,7 +191,7 @@ foreach ($iterator as $file) {
 }
 
 // Sort by number of tokens
-usort($files, function ($a, $b) {
+usort($files, function ($a, $b): int {
 	return $b['tokens'] <=> $a['tokens'];
 });
 

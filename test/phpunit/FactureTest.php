@@ -429,7 +429,7 @@ class FactureTest extends CommonClassTest
 		// (catches unwanted field changes introduced by update()/validate())
 		$this->assertMatchesFreshSpecimen(
 			$localobject,
-			function ($specimen) {
+			function ($specimen): void {
 				$this->changeProperties($specimen);
 			},
 			array(

@@ -1124,7 +1124,7 @@ class EmailCleaner
 		 * @param bool $collecting Whether a quoted block has started
 		 * @return void
 		 */
-		$flush = function (array &$blocks, array &$current, bool $collecting) use ($maxBlocks) {
+		$flush = function (array &$blocks, array &$current, bool $collecting) use ($maxBlocks): void {
 			if (!$collecting || empty($current) || count($blocks) >= $maxBlocks) {
 				$current = array();
 				return;
@@ -1198,7 +1198,7 @@ class EmailCleaner
 		 * @param array<int,string> $names Accepted header names
 		 * @return string
 		 */
-		$get = function (array $names) use ($header) {
+		$get = function (array $names) use ($header): string {
 			foreach ((array) $names as $name) {
 				if (preg_match('/^'.preg_quote((string) $name, '/').'\s*:\s*(.+)$/miu', $header, $m)) return trim((string) $m[1]);
 			}

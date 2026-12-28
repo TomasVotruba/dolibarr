@@ -189,7 +189,7 @@ function getURLContent($url, $postorget = 'GET', $param = '', $followlocation = 
 		 * @param	string				$data	Chunk of decoded body (and of header when CURLOPT_HEADER is set)
 		 * @return	int							Number of bytes handled, less than strlen($data) aborts the transfer
 		 */
-		$writefunction = function ($curl, $data) use (&$responsebuffer, &$responsetoolarge, $maxsize) {
+		$writefunction = function ($curl, $data) use (&$responsebuffer, &$responsetoolarge, $maxsize): int {
 			if (strlen($responsebuffer) + strlen($data) > $maxsize * 1024) {
 				$responsetoolarge = true;
 				return 0;	// Less than strlen($data): libcurl aborts the transfer with CURLE_WRITE_ERROR (23)

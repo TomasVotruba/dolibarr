@@ -114,7 +114,7 @@ class PdfFiltersTest extends CommonClassTest
 		$next = 258;
 		$bitlen = 9;
 		$bits = '';
-		$emit = function ($code) use (&$bits, &$bitlen) {
+		$emit = function ($code) use (&$bits, &$bitlen): void {
 			$bits .= str_pad(decbin($code), $bitlen, '0', STR_PAD_LEFT);
 		};
 

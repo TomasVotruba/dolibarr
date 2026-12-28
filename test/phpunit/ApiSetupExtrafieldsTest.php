@@ -459,7 +459,7 @@ class ApiSetupExtrafieldsTest extends TestCase
 
 		$this->assertSame(42, $id);
 
-		$insertQueries = array_values(array_filter($this->stubDb->queries, static function ($q) {
+		$insertQueries = array_values(array_filter($this->stubDb->queries, static function ($q): bool {
 			return strpos($q, 'INSERT INTO') === 0;
 		}));
 		$this->assertNotEmpty($insertQueries);
@@ -512,7 +512,7 @@ class ApiSetupExtrafieldsTest extends TestCase
 
 		$this->assertSame(42, $id);
 
-		$insertQueries = array_values(array_filter($this->stubDb->queries, static function ($q) {
+		$insertQueries = array_values(array_filter($this->stubDb->queries, static function ($q): bool {
 			return strpos($q, 'INSERT INTO') === 0;
 		}));
 		$this->assertNotEmpty($insertQueries);

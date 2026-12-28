@@ -1931,7 +1931,7 @@ class CommonObjectTest extends CommonClassTest
 
 		$this->assertGreaterThan(0, $localobject->delete($user), 'delete: '.$localobject->error.implode(',', $localobject->errors));
 
-		return array_values(array_filter($localobject->calledTriggers, function ($code) {
+		return array_values(array_filter($localobject->calledTriggers, function ($code): bool {
 			return strpos($code, 'OBJECT_LINK_') !== 0;
 		}));
 	}

@@ -258,7 +258,7 @@ class PropalTest extends CommonClassTest
 		// (catches unwanted field changes introduced by update()/valid())
 		$this->assertMatchesFreshSpecimen(
 			$localobject,
-			function ($specimen) {
+			function ($specimen): void {
 				$specimen->note_private = 'New note private after update';
 			},
 			array(

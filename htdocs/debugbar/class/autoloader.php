@@ -11,7 +11,7 @@ spl_autoload_register(
 	/**
 	 * @param string	$class	Class to load
 	 */
-	static function ($class) {
+	static function ($class): void {
 		// @phpstan-ignore argument.type
 		if (preg_match('/^DebugBar/', $class)) {
 			$file = DOL_DOCUMENT_ROOT.'/includes/maximebf/debugbar/src/'.str_replace('\\', DIRECTORY_SEPARATOR, $class).'.php';
