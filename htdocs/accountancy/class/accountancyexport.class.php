@@ -890,7 +890,7 @@ class AccountancyExport
 			$tab[] = str_pad(self::trunc(dol_string_unaccent($line->label_operation), 34), 34);
 			$tab[] = 'O2003'; // 0 = EUR | 2003 = Format Ciel
 
-			$output = implode($tab).$end_line;
+			$output = implode('', $tab).$end_line;
 			if ($exportFile) {
 				fwrite($exportFile, $output);
 			} else {
@@ -1007,9 +1007,9 @@ class AccountancyExport
 				$tab['end_line'] = $end_line;
 
 				if ($exportFile) {
-					fwrite($exportFile, implode($tab));
+					fwrite($exportFile, implode('', $tab));
 				} else {
-					print implode($tab);
+					print implode('', $tab);
 				}
 			}
 
@@ -1159,9 +1159,9 @@ class AccountancyExport
 			$tab['end_line'] = $end_line;
 
 			if ($exportFile) {
-				fwrite($exportFile, implode($tab));
+				fwrite($exportFile, implode('', $tab));
 			} else {
-				print implode($tab);
+				print implode('', $tab);
 			}
 		}
 

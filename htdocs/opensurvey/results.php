@@ -290,7 +290,7 @@ if (GETPOSTISSET("ajoutercolonne") && $object->format == "D") {
 							$reponsesadd[$cpt] = $reponsesadd[$cpt - 1];
 						}
 						$reponsesadd[$cleinsertion] = '0';
-						$reponsesadd = implode($reponsesadd);
+						$reponsesadd = implode('', $reponsesadd);
 						$sql .= " SET reponses = '".$db->escape($reponsesadd)."'";
 					}
 					$sql .= " WHERE id_sondage = '".$db->escape($numsondage)."'";

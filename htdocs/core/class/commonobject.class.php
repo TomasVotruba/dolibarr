@@ -1150,7 +1150,7 @@ abstract class CommonObject
 		$hookmanager->executeHooks('getTooltipContent', $parameters, $this, $action);
 
 		//var_dump($data);
-		$label = implode($data);
+		$label = implode('', $data);
 
 		return $label;
 	}

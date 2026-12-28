@@ -6370,7 +6370,7 @@ class Product extends CommonObject
 			$dataparams = ' data-params="'.dol_escape_htmltag(json_encode($params)).'"';
 			$label = '';
 		} else {
-			$label = implode($this->getTooltipContentArray($params));
+			$label = implode('', $this->getTooltipContentArray($params));
 		}
 
 		$linkclose = '';

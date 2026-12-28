@@ -2075,7 +2075,7 @@ class ActionComm extends CommonObject
 			$dataparams = ' data-params="'.dol_escape_htmltag(json_encode($params)).'"';
 			//$label = '';		// $label is used as ref when $maxlength is not negative, so we must not empty it.
 		} else {
-			$label = implode($this->getTooltipContentArray($params));
+			$label = implode('', $this->getTooltipContentArray($params));
 		}
 
 		if (empty($notooltip)) {

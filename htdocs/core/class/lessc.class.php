@@ -1197,7 +1197,7 @@ class lessC
 						$part = $this->compileValue($part);
 					}
 				}
-				return $delim.implode($content).$delim;
+				return $delim.implode('', $content).$delim;
 			case 'color':
 				// [1] - red component (either number or a %)
 				// [2] - green component
@@ -4933,7 +4933,7 @@ class lessc_parser
 		if ($hasExpression) {
 			$tag = array("exp", array("string", "", $parts));
 		} else {
-			$tag = trim(implode($parts));
+			$tag = trim(implode('', $parts));
 		}
 
 		$this->whitespace();

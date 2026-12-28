@@ -421,7 +421,7 @@ class Fiscalyear extends CommonObject
 			$dataparams = ' data-params="'.dol_escape_htmltag(json_encode($params)).'"';
 			$label = 'ToComplete';
 		} else {
-			$label = implode($this->getTooltipContentArray($params));
+			$label = implode('', $this->getTooltipContentArray($params));
 		}
 		$url = DOL_URL_ROOT.'/accountancy/admin/fiscalyear_card.php?id='.$this->id;
 

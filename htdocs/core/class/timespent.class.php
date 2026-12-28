@@ -610,7 +610,7 @@ class TimeSpent extends CommonObject
 			$dataparams = ' data-params="'.dol_escape_htmltag(json_encode($params)).'"';
 			$label = '';
 		} else {
-			$label = implode($this->getTooltipContentArray($params));
+			$label = implode('', $this->getTooltipContentArray($params));
 		}
 
 		$url = dol_buildpath('/timespent/timespent_card.php', 1).'?id='.$this->id;
