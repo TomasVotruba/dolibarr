@@ -55,7 +55,6 @@ class FileUpload
 	protected $element;
 
 	/**
-	 * Constructor.
 	 * This set ->$options
 	 *
 	 * @param ?array{script_url?:string,upload_dir?:string,upload_url?:string,param_name?:string,delete_type?:string,max_file_size?:?int,min_file_size?:int,accept_file_types?:string,max_number_of_files?:?int,max_width?:?int,max_height?:?int,min_width?:int,min_height?:int,discard_aborted_uploads?:bool,image_versions?:array<string,array{upload_dir?:string,upload_url?:string,max_width?:int,max_height?:int,jpeg_quality?:int}>}	$options		Options array
@@ -256,8 +255,6 @@ class FileUpload
 	}
 
 	/**
-	 * getFileObject
-	 *
 	 * @param	string		$file_name		Filename
 	 * @return 	?stdClass
 	 */
@@ -288,8 +285,6 @@ class FileUpload
 	}
 
 	/**
-	 * getFileObjects
-	 *
 	 * @return	array<?stdClass>	Array of objects
 	 */
 	protected function getFileObjects()
@@ -429,8 +424,6 @@ class FileUpload
 	}
 
 	/**
-	 * trimFileName
-	 *
 	 * @param 	string $name		Filename
 	 * @param 	string $type		???
 	 * @param 	string $index		???
@@ -456,7 +449,6 @@ class FileUpload
 	}
 
 	/**
-	 * handleFileUpload.
 	 * Validate data, move the uploaded file then create the thumbs if this is an image.
 	 *
 	 * @param 	string		$uploaded_file		Upload file

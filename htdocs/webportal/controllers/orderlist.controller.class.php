@@ -89,8 +89,6 @@ class OrderListController extends AbstractListController
 	}
 
 	/**
-	 * Display
-	 *
 	 * @return  void
 	 */
 	public function display()

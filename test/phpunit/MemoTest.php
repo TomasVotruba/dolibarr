@@ -41,8 +41,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 
 
 /**
- * Class MemoTest
- *
  * @backupGlobals disabled
  * @backupStaticAttributes enabled
  * @remarks	backupGlobals must be disabled to have db,conf,user and lang not erased.
@@ -78,8 +76,6 @@ class MemoTest extends CommonClassTest
 
 
 	/**
-	 * testMemoCreate
-	 *
 	 * @return int
 	 */
 	public function testMemoCreate()
@@ -103,8 +99,6 @@ class MemoTest extends CommonClassTest
 	}
 
 	/**
-	 * testMemoFetch
-	 *
 	 * @param   int	$id Id memo
 	 * @return  Memo
 	 *
@@ -128,8 +122,6 @@ class MemoTest extends CommonClassTest
 	}
 
 	/**
-	 * testMemoUpdate
-	 *
 	 * @param  Memo $localobject Memo
 	 * @return int
 	 *
@@ -154,8 +146,6 @@ class MemoTest extends CommonClassTest
 	}
 
 	/**
-	 * testMemoDelete
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	int
 	 *

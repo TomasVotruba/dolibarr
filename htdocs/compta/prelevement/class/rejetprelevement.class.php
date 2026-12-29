@@ -78,8 +78,6 @@ class RejetPrelevement
 	public $labelsofinvoicing;
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param	DoliDB	$db			Database handler
 	 *  @param 	User	$user       Object user
 	 *  @param	'direct-debit'|'bank-transfer'	$type		Type ('direct-debit' for direct debit or 'bank-transfer' for credit transfer)

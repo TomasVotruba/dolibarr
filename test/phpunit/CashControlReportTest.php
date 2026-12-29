@@ -27,8 +27,6 @@ require_once dirname(__FILE__).'/CommonClassTest.class.php';
 require_once dirname(__FILE__).'/../../htdocs/societe/class/societe.class.php';
 
 /**
- * Class CashControlReportTest
- *
  * @backupGlobals disabled
  * @backupStaticAttributes enabled
  */

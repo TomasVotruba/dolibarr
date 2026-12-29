@@ -152,8 +152,6 @@ class pdf_standard_supplierpayment extends ModelePDFSuppliersPayments
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param	DoliDB		$db     	Database handler
 	 */
 	public function __construct($db)

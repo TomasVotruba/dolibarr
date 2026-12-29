@@ -51,8 +51,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class CommandeTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -70,8 +68,6 @@ class CommandeTest extends CommonClassTest
 
 
 	/**
-	 * testCommandeCreate
-	 *
 	 * @return  void
 	 */
 	public function testCommandeCreate()
@@ -101,8 +97,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeFetch
-	 *
 	 * @param   int $id     Id order
 	 * @return  Commande
 	 *
@@ -132,8 +126,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeUpdate
-	 *
 	 * @param	Commande		$localobject	Commande
 	 * @return	Commande
 	 *
@@ -157,8 +149,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeAddLine
-	 *
 	 * @param	Commande	$localobject	Commande
 	 * @return	array{0:Commande,1:int}		Commande and id of the line added
 	 *
@@ -191,8 +181,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeUpdateLine
-	 *
 	 * @param	array{0:Commande,1:int}	$params	Commande and id of the line to update
 	 * @return	array{0:Commande,1:int}			Commande and id of the line updated
 	 *
@@ -226,8 +214,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeDeleteLine
-	 *
 	 * @param	array{0:Commande,1:int}	$params	Commande and id of the line to delete
 	 * @return	Commande
 	 *
@@ -262,8 +248,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeValid
-	 *
 	 * @param   Commande  $localobject    Order
 	 * @return  Commande
 	 *
@@ -337,8 +321,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeCancel
-	 *
 	 * @param   Commande  $localobject    Order
 	 * @return  Commande
 	 *
@@ -361,8 +343,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeOther
-	 *
 	 * @param   Commande  $localobject    Order
 	 * @return  int						Order id
 	 *
@@ -385,8 +365,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeDelete
-	 *
 	 * @param   int $id         Id of order
 	 * @return  void
 	 *
@@ -411,8 +389,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeUpdatelinePackaging
-	 *
 	 * With PRODUCT_USE_CUSTOMER_PACKAGING, when a line is updated, the amounts must be computed
 	 * on the quantity rounded to the packaging, not on the quantity typed.
 	 *
@@ -493,8 +469,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeNegativeQtyPackaging
-	 *
 	 * With PRODUCT_USE_CUSTOMER_PACKAGING, the rounding of a negative quantity must keep the sign.
 	 *
 	 * @return  void
@@ -531,8 +505,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeDecimalPackaging
-	 *
 	 * With PRODUCT_USE_CUSTOMER_PACKAGING, a quantity multiple of a decimal packaging must not be rounded
 	 * to the next multiple (fmod(1, 0.1) is 0.0999..., not 0).
 	 *
@@ -567,8 +539,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCreatePurchaseOrders
-	 *
 	 * One draft purchase order per supplier, with the supplier having the best price of each product.
 	 *
 	 * @return	void
@@ -664,8 +634,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeFetchNotFoundDoesNotLeakSql
-	 *
 	 * The error of a failed fetch can be shown to anonymous users (public payment page), so it must not contain the SQL.
 	 *
 	 * @return void
@@ -684,8 +652,6 @@ class CommandeTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeAddlineEmptyPriceBaseTypeIsNetPrice
-	 *
 	 * An empty price base type must be read as a net price, as calcul_price_total() does.
 	 *
 	 * @return void

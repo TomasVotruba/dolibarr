@@ -51,8 +51,6 @@ $langs->load("main");
 class BarcodeTest extends CommonClassTest
 {
 	/**
-	 * testBarcodeZATCAEncode
-	 *
 	 * @return  int
 	 */
 	public function testBarcodeZATCAEncode()
@@ -85,8 +83,6 @@ class BarcodeTest extends CommonClassTest
 
 
 	/**
-	 * testBarcodeZATCADecode
-	 *
 	 * @return  int
 	 */
 	public function testBarcodeZATCADecode()

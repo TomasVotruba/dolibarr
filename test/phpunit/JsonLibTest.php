@@ -75,8 +75,6 @@ if (! defined("NOLOGIN")) {
 class JsonLibTest extends CommonClassTest
 {
 	/**
-	 * testJsonEncode
-	 *
 	 * @return  void
 	 */
 	public function testJsonEncode()

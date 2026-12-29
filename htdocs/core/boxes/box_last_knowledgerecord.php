@@ -52,7 +52,6 @@ class box_last_knowledgerecord extends ModeleBoxes
 	public $depends = array("knowledgemanagement");
 
 	/**
-	 * Constructor
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

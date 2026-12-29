@@ -95,8 +95,6 @@ class FileUploadTest extends CommonClassTest
 
 
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -169,8 +167,6 @@ class FileUploadTest extends CommonClassTest
 	}
 
 	/**
-	 * tearDownAfterClass
-	 *
 	 * @return void
 	 */
 	public static function tearDownAfterClass(): void

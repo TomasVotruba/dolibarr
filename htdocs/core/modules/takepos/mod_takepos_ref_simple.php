@@ -41,7 +41,6 @@ class mod_takepos_ref_simple extends ModeleNumRefTakepos
 	public $version = 'dolibarr';
 
 	/**
-	 * Prefix
 	 * @var string
 	 */
 	public $prefix = 'TC';

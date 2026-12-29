@@ -35,8 +35,6 @@ require_once __DIR__."/AbstractRestAPITest.php";
 class RestAPIInvoicePaymentTest extends AbstractRestAPITest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void

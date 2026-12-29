@@ -39,8 +39,6 @@ class box_accountancy_last_manual_entries extends ModeleBoxes
 	public $depends = array("accounting");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

@@ -43,8 +43,6 @@ require_once dirname(__FILE__).'/../../htdocs/core/lib/modulebuilder.lib.php';
 class ModuleBuilderLibTest extends CommonClassTest
 {
 	/**
-	 * testGetModuleBuilderObjectTabs
-	 *
 	 * @return void
 	 */
 	public function testGetModuleBuilderObjectTabs()
@@ -57,8 +55,6 @@ class ModuleBuilderLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testFilterEnabledTabs
-	 *
 	 * @return void
 	 */
 	public function testFilterEnabledTabs()
@@ -83,8 +79,6 @@ class ModuleBuilderLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetModuleBuilderObjectCardActions
-	 *
 	 * @return void
 	 */
 	public function testGetModuleBuilderObjectCardActions()
@@ -112,8 +106,6 @@ class ModuleBuilderLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetModuleBuilderDefaultEnabledKeys
-	 *
 	 * @return void
 	 */
 	public function testGetModuleBuilderDefaultEnabledKeys()
@@ -126,8 +118,6 @@ class ModuleBuilderLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testFilterEnabledKeys
-	 *
 	 * @return void
 	 */
 	public function testFilterEnabledKeys()

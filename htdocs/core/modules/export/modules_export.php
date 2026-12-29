@@ -261,8 +261,6 @@ class ModeleExports extends CommonDocGenerator    // This class can't be abstrac
 
 
 	/**
-	 * getDriverLabel
-	 *
 	 * @return 	string			Return driver label
 	 */
 	public function getDriverLabel()
@@ -274,8 +272,6 @@ class ModeleExports extends CommonDocGenerator    // This class can't be abstrac
 	}
 
 	/**
-	 * getDriverDesc
-	 *
 	 * @return string
 	 */
 	public function getDriverDesc()
@@ -287,8 +283,6 @@ class ModeleExports extends CommonDocGenerator    // This class can't be abstrac
 	}
 
 	/**
-	 * getDriverVersion
-	 *
 	 * @return string
 	 */
 	public function getDriverVersion()
@@ -300,8 +294,6 @@ class ModeleExports extends CommonDocGenerator    // This class can't be abstrac
 	}
 
 	/**
-	 * getLibLabel
-	 *
 	 * @return string
 	 */
 	public function getLibLabel()
@@ -313,8 +305,6 @@ class ModeleExports extends CommonDocGenerator    // This class can't be abstrac
 	}
 
 	/**
-	 * getLibVersion
-	 *
 	 * @return string
 	 */
 	public function getLibVersion()
@@ -326,8 +316,6 @@ class ModeleExports extends CommonDocGenerator    // This class can't be abstrac
 	}
 
 	/**
-	 * getDriverExtension
-	 *
 	 * @return string
 	 */
 	public function getDriverExtension()
@@ -357,8 +345,6 @@ class ModeleExports extends CommonDocGenerator    // This class can't be abstrac
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 *  Write header
-	 *
 	 *  @param      Translate	$outputlangs        Object lang to translate values
 	 * 	@return		int								Return integer <0 if KO, >0 if OK
 	 */
@@ -392,8 +378,6 @@ class ModeleExports extends CommonDocGenerator    // This class can't be abstrac
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 *	Write footer
-	 *
 	 * 	@param		Translate	$outputlangs	Output language object
 	 * 	@return		int							Return integer <0 if KO, >0 if OK
 	 */

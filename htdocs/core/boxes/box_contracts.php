@@ -38,8 +38,6 @@ class box_contracts extends ModeleBoxes
 	public $depends = array("contrat"); // conf->contrat->enabled
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

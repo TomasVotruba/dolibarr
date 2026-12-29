@@ -30,8 +30,6 @@ require_once DOL_DOCUMENT_ROOT.'/core/class/commonobject.class.php';
 class GenericObject extends CommonObject
 {
 	/**
-	 * Constructor
-	 *
 	 * @param       DoliDB      $db     Database handler
 	 */
 	public function __construct($db)

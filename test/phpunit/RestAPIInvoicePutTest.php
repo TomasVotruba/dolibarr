@@ -35,8 +35,6 @@ require_once __DIR__."/AbstractRestAPITest.php";
 class RestAPIInvoicePutTest extends AbstractRestAPITest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -131,8 +129,6 @@ class RestAPIInvoicePutTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * Get an invoice
-	 *
 	 * @param string	$test		Text to be added to output
 	 * @param int		$invoice_id	Id of the invoice
 	 *

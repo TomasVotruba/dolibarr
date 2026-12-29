@@ -157,8 +157,6 @@ class FormListWebPortal
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct($db)
@@ -168,8 +166,6 @@ class FormListWebPortal
 	}
 
 	/**
-	 * Init
-	 *
 	 * @param	AbstractListController	$controller		Controller handler
 	 * @param	string					$elementEn		Element (english) : "propal", "order", "invoice"
 	 * @return	void
@@ -240,8 +236,6 @@ class FormListWebPortal
 	}
 
 	/**
-	 * Do actions
-	 *
 	 * @return	void
 	 */
 	public function doActions()
@@ -253,8 +247,6 @@ class FormListWebPortal
 	}
 
 	/**
-	 * Set array fields
-	 *
 	 * @return	void
 	 */
 	public function setArrayFields()
@@ -285,8 +277,6 @@ class FormListWebPortal
 	}
 
 	/**
-	 * Set columns visibility
-	 *
 	 * @return	void
 	 */
 	public function setColumnsVisibility()
@@ -300,8 +290,6 @@ class FormListWebPortal
 	}
 
 	/**
-	 * Set search values
-	 *
 	 * @param	bool		$clear		Clear search values
 	 * @return	void
 	 */
@@ -367,8 +355,6 @@ class FormListWebPortal
 	}
 
 	/**
-	 * Set SQL request
-	 *
 	 * @param	string	$sqlSelect		[=''] Add more fields in SQL select
 	 * @param	string	$sqlBody		[=''] Add more fields in SQL where
 	 * @param 	string	$sqlOrder		[=''] Add more fields in SQL order by
@@ -533,8 +519,6 @@ class FormListWebPortal
 	}
 
 	/**
-	 * Set params
-	 *
 	 * @return	void
 	 */
 	public function setParams()

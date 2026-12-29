@@ -88,8 +88,6 @@ class InvoiceListController extends AbstractListController
 	}
 
 	/**
-	 * Display
-	 *
 	 * @return  void
 	 */
 	public function display()

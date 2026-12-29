@@ -79,8 +79,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class BuildDocTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -129,8 +127,6 @@ class BuildDocTest extends CommonClassTest
 
 
 	/**
-	 * testFactureBuild
-	 *
 	 * @return int
 	 */
 	public function testFactureBuild()
@@ -225,8 +221,6 @@ class BuildDocTest extends CommonClassTest
 	}
 
 	/**
-	* testFactureFournisseurBuild
-	*
 	* @return int
 	*/
 	public function testFactureFournisseurBuild()
@@ -252,8 +246,6 @@ class BuildDocTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeBuild
-	 *
 	 * @return int
 	 */
 	public function testCommandeBuild()
@@ -280,8 +272,6 @@ class BuildDocTest extends CommonClassTest
 
 
 	/**
-	 * testCommandeFournisseurBuild
-	 *
 	 * @return int
 	 */
 	public function testCommandeFournisseurBuild()
@@ -307,8 +297,6 @@ class BuildDocTest extends CommonClassTest
 	}
 
 	/**
-	 * testPropalBuild
-	 *
 	 * @return int
 	 */
 	public function testPropalBuild()
@@ -334,8 +322,6 @@ class BuildDocTest extends CommonClassTest
 	}
 
 	/**
-	 * testProjectBuild
-	 *
 	 * @return int
 	 */
 	public function testProjectBuild()
@@ -360,8 +346,6 @@ class BuildDocTest extends CommonClassTest
 	}
 
 	/**
-	 * testFichinterBuild
-	 *
 	 * @return int
 	 */
 	public function testFichinterBuild()
@@ -387,8 +371,6 @@ class BuildDocTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpeditionBuild
-	 *
 	 * @return int
 	 */
 	public function testExpeditionBuild()

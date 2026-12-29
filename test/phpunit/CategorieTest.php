@@ -50,8 +50,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class CategorieTest extends CommonClassTest
 {
 	/**
-	 * testCategorieCreate
-	 *
 	 * @return int
 	 */
 	public function testCategorieCreate()
@@ -94,8 +92,6 @@ class CategorieTest extends CommonClassTest
 	}
 
 	/**
-	 * testCategorieProduct
-	 *
 	 * @param   int $id     Id of category
 	 * @return  int
 	 *
@@ -142,8 +138,6 @@ class CategorieTest extends CommonClassTest
 	}
 
 	/**
-	 * testCategorieFetch
-	 *
 	 * @param   int $id     Id of category
 	 * @return  int
 	 *
@@ -167,8 +161,6 @@ class CategorieTest extends CommonClassTest
 	}
 
 	/**
-	 * testCategorieUpdate
-	 *
 	 * @param   Categorie        $localobject        Category
 	 * @return  int
 
@@ -193,8 +185,6 @@ class CategorieTest extends CommonClassTest
 	}
 
 	/**
-	 * testCategorieOther
-	 *
 	 * @param   Categorie    $localobject    Category
 	 * @return  int
 	 *
@@ -222,8 +212,6 @@ class CategorieTest extends CommonClassTest
 	}
 
 	/**
-	 * testCategorieDelete
-	 *
 	 * @param   int $id     Id of category
 	 * @return  int
 	 *
@@ -248,8 +236,6 @@ class CategorieTest extends CommonClassTest
 	}
 
 	/**
-	 * testCategorieStatic
-	 *
 	 * @return  void
 	 *
 	 * @depends  testCategorieDelete

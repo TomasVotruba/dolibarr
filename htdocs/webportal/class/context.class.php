@@ -183,8 +183,6 @@ class Context
 
 
 	/**
-	 * Constructor
-	 *
 	 * @return  void
 	 */
 	private function __construct()
@@ -240,8 +238,6 @@ class Context
 	}
 
 	/**
-	 * Init controller
-	 *
 	 * @param	bool	$init_theme		Init theme properties
 	 * @return  void
 	 */
@@ -290,8 +286,6 @@ class Context
 	}
 
 	/**
-	 * Add controller definition
-	 *
 	 * @param	string	$controller		Name
 	 * @param	string	$path			Path
 	 * @param	string	$className		Class name
@@ -316,8 +310,6 @@ class Context
 	}
 
 	/**
-	 * Set controller found
-	 *
 	 * @return  void
 	 */
 	public function setControllerFound()
@@ -346,8 +338,6 @@ class Context
 	}
 
 	/**
-	 * Get root url
-	 *
 	 * @param	string			$controller		Controller name
 	 * @param	string|array<string,mixed>	$moreParams		More parameters
 	 * @param	bool			$addToken		Add token hash only if $controller is set
@@ -446,8 +436,6 @@ class Context
 	}
 
 	/**
-	 * Url origin
-	 *
 	 * @param	bool	$withRequestUri			With request URI
 	 * @param	bool	$use_forwarded_host		Use formatted host
 	 * @return 	string
@@ -532,8 +520,6 @@ class Context
 	}
 
 	/**
-	 * Get errors
-	 *
 	 * @return  int
 	 */
 	public function getErrors()
@@ -547,8 +533,6 @@ class Context
 	}
 
 	/**
-	 * Clear errors
-	 *
 	 * @return  void
 	 */
 	public function clearErrors()
@@ -618,8 +602,6 @@ class Context
 	}
 
 	/**
-	 * Load event messages
-	 *
 	 * @return  int
 	 */
 	public function loadEventMessages()
@@ -633,8 +615,6 @@ class Context
 	}
 
 	/**
-	 * Clear event messages
-	 *
 	 * @return  void
 	 */
 	public function clearEventMessages()
@@ -656,7 +636,6 @@ class Context
 	}
 
 	/**
-	 * Generate new token.
 	 * @deprecated see main
 	 * @return	string
 	 */

@@ -45,8 +45,6 @@ class CdavLib
 	private $langs; // @phpstan-ignore-line
 
 	/**
-	 * Constructor
-	 *
 	 * @param   User        $user   user
 	 * @param   DoliDB      $db     Database handler
 	 * @param   Translate   $langs  translation
@@ -242,8 +240,6 @@ class CdavLib
 	}
 
 	/**
-	 * getFullCalendarObjects
-	 *
 	 * @param int	 	$calendarId			Calendar id
 	 * @param int<0,1>	$bCalendarData		Add calendar data if not 0
 	 * @return array<array<string,int|string|false>>

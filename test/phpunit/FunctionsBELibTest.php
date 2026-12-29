@@ -43,8 +43,6 @@ require_once dirname(__FILE__).'/../../htdocs/core/class/commoninvoice.class.php
 class FunctionsBELibTest extends CommonClassTest
 {
 	/**
-	 * testdolBECalculateStructuredCommunication
-	 *
 	 * @return	void
 	 */
 	public function testdolBECalculateStructuredCommunication()
@@ -60,8 +58,6 @@ class FunctionsBELibTest extends CommonClassTest
 	}
 
 	/**
-	 * testBuildEPCQrCodeStringUsesStructuredCommunication
-	 *
 	 * @return	void
 	 */
 	public function testBuildEPCQrCodeStringUsesStructuredCommunication()
@@ -72,8 +68,6 @@ class FunctionsBELibTest extends CommonClassTest
 
 		$invoice = new class($db) extends CommonInvoice {
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)

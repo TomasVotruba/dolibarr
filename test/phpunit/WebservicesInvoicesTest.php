@@ -87,8 +87,6 @@ class WebservicesInvoicesTest extends CommonClassTest
 	}
 
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -140,8 +138,6 @@ class WebservicesInvoicesTest extends CommonClassTest
 
 
 	/**
-	 * testWSInvoicesCreateInvoice
-	 *
 	 * @return	int		invoice created
 	 */
 	public function testWSInvoicesCreateInvoice()
@@ -239,8 +235,6 @@ class WebservicesInvoicesTest extends CommonClassTest
 	}
 
 	/**
-	 * testWSInvoicesGetInvoiceByRefExt
-	 *
 	 * Retrieve an invoice using ref_ext
 	 * @depends testWSInvoicesCreateInvoice
 	 *
@@ -292,8 +286,6 @@ class WebservicesInvoicesTest extends CommonClassTest
 	}
 
 	/**
-	 * testWSInvoicesUpdateInvoiceByRefExt
-	 *
 	 * Update an invoice using ref_ext
 	 * @depends testWSInvoicesCreateInvoice
 	 *

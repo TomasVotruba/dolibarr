@@ -83,8 +83,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class WebsiteTest extends CommonClassTest
 {
 	/**
-	 * testGetPagesFromSearchCriterias
-	 *
 	 * @return	void
 	 */
 	public function testGetPagesFromSearchCriterias()
@@ -108,8 +106,6 @@ class WebsiteTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolStripPhpCode
-	 *
 	 * @return	void
 	 */
 	public function testDolStripPhpCode()
@@ -126,8 +122,6 @@ class WebsiteTest extends CommonClassTest
 	}
 
 	/**
-	 * testCheckPHPCode
-	 *
 	 * @return	void
 	 */
 	public function testCheckPHPCode()
@@ -212,8 +206,6 @@ class WebsiteTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolKeepOnlyPhpCode
-	 *
 	 * @return void
 	 */
 	public function testDolKeepOnlyPhpCode()
@@ -235,8 +227,6 @@ class WebsiteTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetImageFromHtmlContent
-	 *
 	 * @return void
 	 */
 	public function testGetImageFromHtmlContent()
@@ -254,8 +244,6 @@ class WebsiteTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolReplaceFragmentOfPageContent
-	 *
 	 * @return void
 	 */
 	public function testDolReplaceFragmentOfPageContent()
@@ -281,8 +269,6 @@ class WebsiteTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolApplyReplacementsToPageContent
-	 *
 	 * @return void
 	 */
 	public function testDolApplyReplacementsToPageContent()

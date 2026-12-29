@@ -35,8 +35,6 @@ require_once __DIR__."/AbstractRestAPITest.php";
 class RestAPICategoriesTest extends AbstractRestAPITest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -95,8 +93,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * Create a category
-	 *
 	 * @param string	$test	Text to be added to output
 	 * @param int|string	$type	Type id or type code of category (see Categorie::$MAP_ID)
 	 * @return int				Id of the category
@@ -114,8 +110,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryPostTypeCode
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryPostTypeCode()
@@ -131,8 +125,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryPostUnknownType
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryPostUnknownType()
@@ -146,8 +138,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryPutType
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryPutType()
@@ -176,8 +166,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryDuplicateLabel
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryDuplicateLabel()
@@ -205,8 +193,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryPostExtrafields
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryPostExtrafields()
@@ -237,8 +223,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryListPagination
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryListPagination()
@@ -269,8 +253,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryGetNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryGetNotFound()
@@ -281,8 +263,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryListForObjectBadType
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryListForObjectBadType()
@@ -293,8 +273,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryObjectsBadType
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryObjectsBadType()
@@ -310,8 +288,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryListForObjectContact
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryListForObjectContact()
@@ -330,8 +306,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryListForObjectUser
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryListForObjectUser()
@@ -344,8 +318,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryListForObjectPageAfterLast
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryListForObjectPageAfterLast()
@@ -366,8 +338,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryLinkUnlink
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryLinkUnlink()
@@ -389,8 +359,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryUnlinkWrongType
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryUnlinkWrongType()
@@ -405,8 +373,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryUnlinkNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryUnlinkNotFound()
@@ -417,8 +383,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryLinkUnlinkObjectNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryLinkUnlinkObjectNotFound()
@@ -436,8 +400,6 @@ class RestAPICategoriesTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCategoryLinkUnlinkContactByRef
-	 *
 	 * @return void
 	 */
 	public function testRestCategoryLinkUnlinkContactByRef()

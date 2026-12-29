@@ -216,8 +216,6 @@ class RecruitmentCandidature extends CommonObject
 	// END MODULEBUILDER PROPERTIES
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -728,8 +726,6 @@ class RecruitmentCandidature extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
-	 *
 	 * @param	array<string,string> 	$params 	Params to construct tooltip data
 	 *
 	 * @return	array{optimize?:string,picto?:string,ref?:string}
@@ -1186,8 +1182,6 @@ class RecruitmentCandidatureLine extends CommonObjectLine
 	// We should have a field rowid, fk_recruitmentcandidature and position
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

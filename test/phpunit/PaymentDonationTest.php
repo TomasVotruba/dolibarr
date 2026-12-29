@@ -144,8 +144,6 @@ class PaymentDonationTest extends CommonClassTest
 	}
 
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -171,8 +169,6 @@ class PaymentDonationTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentDonationCreate
-	 *
 	 * @return int Id of the payment
 	 */
 	public function testPaymentDonationCreate()
@@ -210,8 +206,6 @@ class PaymentDonationTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentDonationFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	PaymentDonation
 	 *
@@ -238,8 +232,6 @@ class PaymentDonationTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentDonationFetchNotFound
-	 *
 	 * @return	void
 	 */
 	public function testPaymentDonationFetchNotFound()
@@ -258,8 +250,6 @@ class PaymentDonationTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentDonationUpdate
-	 *
 	 * @param	PaymentDonation	$localobject	Donation payment
 	 * @return	PaymentDonation
 	 *
@@ -289,8 +279,6 @@ class PaymentDonationTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentDonationDelete
-	 *
 	 * @param	PaymentDonation	$localobject	Donation payment
 	 * @return	int
 	 *

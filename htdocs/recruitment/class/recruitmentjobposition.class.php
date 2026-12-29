@@ -226,8 +226,6 @@ class RecruitmentJobPosition extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -799,8 +797,6 @@ class RecruitmentJobPosition extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
-	 *
 	 * @param	array<string,string> 	$params 	Params to construct tooltip data
 	 *
 	 * @return	array{optimize?:string,picto?:string,ref?:string}

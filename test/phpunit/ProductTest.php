@@ -50,8 +50,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class ProductTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -70,8 +68,6 @@ class ProductTest extends CommonClassTest
 
 
 	/**
-	 * testProductCreate
-	 *
 	 * @return  void
 	 */
 	public function testProductCreate()
@@ -93,8 +89,6 @@ class ProductTest extends CommonClassTest
 	}
 
 	/**
-	 * testProductFetch
-	 *
 	 * @param   int $id     Id product
 	 * @return  Product
 	 *
@@ -118,8 +112,6 @@ class ProductTest extends CommonClassTest
 	}
 
 	/**
-	 * testProductUpdate
-	 *
 	 * @param   Product $localobject    Product
 	 * @return  void
 	 *
@@ -144,8 +136,6 @@ class ProductTest extends CommonClassTest
 	}
 
 	/**
-	 * testProductOther
-	 *
 	 * @param   Product $localobject    Product
 	 * @return  void
 	 *
@@ -166,8 +156,6 @@ class ProductTest extends CommonClassTest
 	}
 
 	/**
-	 * testLoadStatsWithoutRightToSeeAllThirdparties
-	 *
 	 * Statistics of a product must not generate an SQL error for a user who is not allowed to see all thirdparties.
 	 *
 	 * @param   int $id     Id of product
@@ -206,8 +194,6 @@ class ProductTest extends CommonClassTest
 	}
 
 	/**
-	 * testProductDelete
-	 *
 	 * @param       int $id     Id of product
 	 * @return      void
 	 *
@@ -233,7 +219,6 @@ class ProductTest extends CommonClassTest
 	}
 
 	/**
-	 * testProductMerge
 	 * Merge an origin product into a target one: empty fields of target are filled, notes are concatenated and origin is deleted.
 	 *
 	 * @return      void
@@ -286,8 +271,6 @@ class ProductTest extends CommonClassTest
 	}
 
 	/**
-	 * testUpdateBuyPriceKeepsPriceLine
-	 *
 	 * Setting a supplier price again, without the id of its line, must update the line and keep its history.
 	 *
 	 * @return	void
@@ -324,8 +307,6 @@ class ProductTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetSellPriceReturnsNumericCustomerPrice
-	 *
 	 * With prices per customer, getSellPrice() must return the stored numeric prices, not values formatted
 	 * for display ("1,500.00" or "12,34567" are cast to 1 or 12 by the callers that compute amounts).
 	 *

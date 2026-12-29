@@ -25,7 +25,6 @@
 
 
 /**
- * Class ProductCombination2ValuePair
  * Used to represent the relation between a variant and its attributes.
  *
  * Example: a product "shirt" has a variant "shirt XL white" linked to the attributes "size: XL" and "color: white".
@@ -102,8 +101,6 @@ class ProductCombination2ValuePair
 	public $errors = array();
 
 	/**
-	 * Constructor
-	 *
 	 * @param   DoliDB $db     Database handler
 	 */
 	public function __construct(DoliDB $db)

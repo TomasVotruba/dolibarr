@@ -52,8 +52,6 @@ class doc_generic_partnership_odt extends ModelePDFPartnership
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

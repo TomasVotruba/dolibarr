@@ -24,8 +24,6 @@
 use PHPUnit\Framework\TestCase;
 
 /**
- * Class WebPortalPublicSecurityTest
- *
  * @backupGlobals disabled
  * @backupStaticAttributes disabled
  */

@@ -46,8 +46,6 @@ class Validate
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB 		$db 			Database handler
 	 * @param Translate   	$outputLang 	Output lang for error
 	 */

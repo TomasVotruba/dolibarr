@@ -184,8 +184,6 @@ class dolReceiptPrinter extends Printer
 	public $errors = array();
 
 	/**
-	 * Constructor
-	 *
 	 * @param   DoliDB      $db         database
 	 */
 	public function __construct($db)
@@ -350,8 +348,6 @@ class dolReceiptPrinter extends Printer
 
 
 	/**
-	 * List printers templates
-	 *
 	 * @return  int                     0 if OK; >0 if KO
 	 */
 	public function listPrintersTemplates()

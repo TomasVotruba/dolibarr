@@ -66,8 +66,6 @@ class PriceExpression
 	public $table_element = "c_price_expression";
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param	DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

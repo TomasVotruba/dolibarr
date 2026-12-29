@@ -33,8 +33,6 @@ class box_expensereports_to_approve extends ModeleBoxes
 	public $depends  = array("expensereport");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

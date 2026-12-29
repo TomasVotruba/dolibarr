@@ -27,8 +27,6 @@ require_once dirname(__FILE__).'/CommonClassTest.class.php';
 require_once dirname(__FILE__).'/../../htdocs/ai/class/writeconfirmation.class.php';
 
 /**
- * Class AiWriteConfirmationTest
- *
  * The gate is what stands between a model deciding to write and the write
  * happening, so every refusal path is asserted rather than the happy path only:
  * a forged state, a replayed one, an expired one, one issued to another user or

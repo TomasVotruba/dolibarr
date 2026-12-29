@@ -60,8 +60,6 @@ class doc_generic_workstation_odt extends ModelePDFWorkstation
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

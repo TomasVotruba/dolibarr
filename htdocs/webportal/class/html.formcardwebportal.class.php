@@ -147,8 +147,6 @@ class FormCardWebPortal
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct($db)
@@ -159,8 +157,6 @@ class FormCardWebPortal
 	}
 
 	/**
-	 * Init
-	 *
 	 * @param	string	$elementEn				Element (english) : "member" (for adherent), "partnership"
 	 * @param	int		$id						[=0] ID element
 	 * @param	int		$permissiontoread		[=0] Permission to read (0 : access forbidden by default)
@@ -268,8 +264,6 @@ class FormCardWebPortal
 	}
 
 	/**
-	 * Do actions
-	 *
 	 * @return	void
 	 */
 	public function doActions()

@@ -57,7 +57,6 @@ class DoliDBSqlite3 extends DoliDB
 
 
 	/**
-	 *  Constructor.
 	 *  This create an opened connection to a database server and eventually to a database
 	 *
 	 *  @param      string	$type		Type of database (mysql, pgsql...). Not used.

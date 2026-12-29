@@ -152,8 +152,6 @@ class PaymentDonation extends CommonObject
 	public $ext_payment_site;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

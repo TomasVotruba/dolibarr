@@ -136,8 +136,6 @@ class MailingTarget extends CommonObject
 	const STATUS_ERROR = -1;
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB      $db      Database handler
 	 */
 	public function __construct($db)

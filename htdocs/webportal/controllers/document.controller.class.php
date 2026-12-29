@@ -83,8 +83,6 @@ class DocumentController extends Controller
 
 
 	/**
-	 * Init
-	 *
 	 * @return	void
 	 */
 	public function init()
@@ -335,8 +333,6 @@ class DocumentController extends Controller
 	}
 
 	/**
-	 * Display
-	 *
 	 * @return  void
 	 */
 	public function display()

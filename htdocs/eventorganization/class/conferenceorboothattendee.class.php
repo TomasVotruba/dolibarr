@@ -227,8 +227,6 @@ class ConferenceOrBoothAttendee extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -1106,8 +1104,6 @@ class ConferenceOrBoothAttendeeLine extends CommonObjectLine
 	// We should have a field rowid, fk_conferenceorboothattendee and position
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

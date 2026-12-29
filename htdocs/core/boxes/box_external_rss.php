@@ -46,8 +46,6 @@ class box_external_rss extends ModeleBoxes
 	public $paramdef; // Params of box definition (not user params)
 
 	/**
-	 *  Constructor
-	 *
 	 * 	@param	DoliDB	$db			Database handler
 	 *  @param	string	$param		More parameters
 	 */

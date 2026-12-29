@@ -42,8 +42,6 @@ class box_contacts extends ModeleBoxes
 	public $depends = array("societe");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

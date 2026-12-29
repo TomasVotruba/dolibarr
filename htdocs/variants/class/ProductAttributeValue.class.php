@@ -20,7 +20,6 @@
 
 require_once DOL_DOCUMENT_ROOT.'/core/class/commonobjectline.class.php';
 /**
- * Class ProductAttributeValue
  * Used to represent a product attribute value
  */
 class ProductAttributeValue extends CommonObjectLine
@@ -112,8 +111,6 @@ class ProductAttributeValue extends CommonObjectLine
 	public $position;
 
 	/**
-	 * Constructor
-	 *
 	 * @param   DoliDB $db     Database handler
 	 */
 	public function __construct(DoliDB $db)

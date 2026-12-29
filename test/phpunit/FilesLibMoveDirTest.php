@@ -123,8 +123,6 @@ class FilesLibMoveDirTest extends CommonClassTest
 
 
 	/**
-	 * Assert a directory is empty
-	 *
 	 * @param $dir 		string	Directory to test for emptyness
 	 * @param $message 	string	Message in case of failure
 	 *

@@ -53,8 +53,6 @@ $langs->load("main");
 class BlockedLogCertTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -105,8 +103,6 @@ class BlockedLogCertTest extends CommonClassTest
 	}
 
 	/**
-	 * testBlockedLogCertTest
-	 *
 	 * #LNE8-QU2507-0048
 	 *
 	 * @return int
@@ -139,7 +135,6 @@ class BlockedLogCertTest extends CommonClassTest
 
 
 	/**
-	 * testGetNextAutoIncrementId
 	 * This test must be done after a creation of a first record.
 	 *
 	 * @return	int

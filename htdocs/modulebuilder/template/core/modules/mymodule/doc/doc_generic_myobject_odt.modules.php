@@ -67,8 +67,6 @@ class doc_generic_myobject_odt extends ModelePDFMyObject
 
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param	DoliDB	$db      Database handler
 	 */
 	public function __construct($db)

@@ -50,8 +50,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class CommentTest extends CommonClassTest
 {
 	/**
-	 * testCommentCreate
-	 *
 	 * Comment has no initAsSpecimen(), so the object is built by hand.
 	 *
 	 * @return array{0:int,1:int} Id of the comment and id of the project it is attached to
@@ -84,8 +82,6 @@ class CommentTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommentFetch
-	 *
 	 * @param	array{0:int,1:int}	$data	Id of the comment and id of the project it is attached to
 	 * @return	Comment
 	 *
@@ -117,8 +113,6 @@ class CommentTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommentUpdate
-	 *
 	 * @param	Comment	$localobject	Comment
 	 * @return	Comment
 	 *
@@ -146,8 +140,6 @@ class CommentTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommentFetchAllFor
-	 *
 	 * @param	Comment	$localobject	Comment
 	 * @return	Comment
 	 *
@@ -175,8 +167,6 @@ class CommentTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommentDelete
-	 *
 	 * @param	Comment	$localobject	Comment
 	 * @return	int
 	 *

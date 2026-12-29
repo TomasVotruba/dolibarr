@@ -49,8 +49,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class ReceptionTest extends CommonClassTest
 {
 	/**
-	 * testReceptionCreate
-	 *
 	 * @return int
 	 */
 	public function testReceptionCreate()
@@ -80,8 +78,6 @@ class ReceptionTest extends CommonClassTest
 	}
 
 	/**
-	 * testReceptionFetch
-	 *
 	 * Check that a Reception object can be fetched from database.
 	 *
 	 * @param 	int		$id 	The id of an existing Reception object to fetch.
@@ -102,8 +98,6 @@ class ReceptionTest extends CommonClassTest
 	}
 
 	/**
-	 * testReceptionUpdate
-	 *
 	 * Check that a Reception object can be updated.
 	 *
 	 * @param 	Object	$localobject 	An existing Reception object to update.
@@ -125,8 +119,6 @@ class ReceptionTest extends CommonClassTest
 	}
 
 	/**
-	 * testReceptionValid
-	 *
 	 * Check that a Reception with status == Reception::STATUS_DRAFT can be
 	 * re-opened with the Reception::reOpen() function.
 	 *
@@ -165,8 +157,6 @@ class ReceptionTest extends CommonClassTest
 	}
 
 	/**
-	 * testReceptionSetClosed
-	 *
 	 * Check that a Reception can be closed with the Reception::setClosed()
 	 * function, after it has been validated.
 	 *
@@ -218,8 +208,6 @@ class ReceptionTest extends CommonClassTest
 	}
 
 	/**
-	 * testReceptionReOpen
-	 *
 	 * Check that a Reception with status == Reception::STATUS_CLOSED can be
 	 * re-opened with the Reception::reOpen() function.
 	 *
@@ -254,8 +242,6 @@ class ReceptionTest extends CommonClassTest
 	}
 
 	/**
-	 * testReceptionSetDraft
-	 *
 	 * Check that a Reception with status == Reception::STATUS_CLOSED can be
 	 * re-opened with the Reception::reOpen() function.
 	 *
@@ -292,8 +278,6 @@ class ReceptionTest extends CommonClassTest
 	}
 
 	/**
-	 * testReceptionDelete
-	 *
 	 * Check that a Reception object can be deleted.
 	 *
 	 * @param 	Object 	$localobject 	An existing Reception object to delete.

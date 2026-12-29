@@ -310,8 +310,6 @@ class BonPrelevement extends CommonObject
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      	Database handler
 	 */
 	public function __construct($db)
@@ -1853,8 +1851,6 @@ class BonPrelevement extends CommonObject
 	}
 
 	/**
-	 *	Delete a notification
-	 *
 	 *	@param	int|User	$user		notification user
 	 *	@param	string		$action		notification action
 	 *	@return	int						>0 if OK, <0 if KO
@@ -1879,8 +1875,6 @@ class BonPrelevement extends CommonObject
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 *	Add a notification
-	 *
 	 *	@param	DoliDB		$db			database handler
 	 *	@param	int|User	$user		notification user
 	 *	@param	string		$action		notification action

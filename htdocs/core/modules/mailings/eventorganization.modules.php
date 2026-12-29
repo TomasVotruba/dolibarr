@@ -54,8 +54,6 @@ class mailing_eventorganization extends MailingTargets
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

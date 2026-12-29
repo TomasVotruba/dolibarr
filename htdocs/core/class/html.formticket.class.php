@@ -201,8 +201,6 @@ class FormTicket
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct($db)
@@ -228,8 +226,6 @@ class FormTicket
 	}
 
 	/**
-	 * Check required fields
-	 *
 	 * @param array<string, array<string, string>> $fields Array of fields to check
 	 * @param int $errors Reference of errors variable
 	 * @return void

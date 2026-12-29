@@ -90,8 +90,6 @@ class McpAuth
 	public $user = null;
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct($db)

@@ -98,8 +98,6 @@ class XCalLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testEscapeXml
-	 *
 	 * @return  void
 	 */
 	public function testEscapeXml()
@@ -109,8 +107,6 @@ class XCalLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testQuotedPrintEncodeDecode
-	 *
 	 * @return  void
 	 */
 	public function testQuotedPrintEncodeDecode()

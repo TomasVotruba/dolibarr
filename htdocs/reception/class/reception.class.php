@@ -257,8 +257,6 @@ class Reception extends CommonObject
 	public $fk_warehouse;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -2055,8 +2053,6 @@ class Reception extends CommonObject
 	}
 
 	/**
-	 *	Set the reception date
-	 *
 	 *	@param      User			$user        		Object user that modify
 	 *	@param      integer 		$reception_date		Date of reception
 	 *	@return     int         						Return integer <0 if KO, >0 if OK

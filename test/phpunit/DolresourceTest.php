@@ -45,8 +45,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class DolresourceTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -72,8 +70,6 @@ class DolresourceTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolresourceCreate
-	 *
 	 * Dolresource has no initAsSpecimen(), so the object is built by hand.
 	 *
 	 * @return int
@@ -102,8 +98,6 @@ class DolresourceTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolresourceFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	Dolresource
 	 *
@@ -136,8 +130,6 @@ class DolresourceTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolresourceUpdate
-	 *
 	 * @param	Dolresource		$localobject	Resource
 	 * @return	Dolresource
 	 *
@@ -171,8 +163,6 @@ class DolresourceTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolresourceDelete
-	 *
 	 * @param	Dolresource		$localobject	Resource
 	 * @return	int
 	 *

@@ -48,8 +48,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class MoTest extends CommonClassTest
 {
 	/**
-	 * testMoCreate
-	 *
 	 * Mo::create() needs a real product (fk_product): a random real catalog product cannot be used
 	 * here, a kit/BOM product would be rejected by create() unless ALLOW_USE_KITS_INTO_BOM_AND_MO is
 	 * set (see Mo::create()) - use a freshly created, plain (non-kit) specimen product instead.
@@ -95,8 +93,6 @@ class MoTest extends CommonClassTest
 	}
 
 	/**
-	 * testMoFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	Mo
 	 *
@@ -125,8 +121,6 @@ class MoTest extends CommonClassTest
 	}
 
 	/**
-	 * testMoUpdate
-	 *
 	 * @param	Mo	$localobject	Mo
 	 * @return	Mo
 	 *
@@ -156,8 +150,6 @@ class MoTest extends CommonClassTest
 	}
 
 	/**
-	 * testMoValidate
-	 *
 	 * @param	Mo	$localobject	Mo
 	 * @return	Mo
 	 *
@@ -186,8 +178,6 @@ class MoTest extends CommonClassTest
 	}
 
 	/**
-	 * testMoCancel
-	 *
 	 * @param	Mo	$localobject	Mo
 	 * @return	Mo
 	 *
@@ -214,8 +204,6 @@ class MoTest extends CommonClassTest
 	}
 
 	/**
-	 * testMoReopen
-	 *
 	 * @param	Mo	$localobject	Mo
 	 * @return	int
 	 *
@@ -242,8 +230,6 @@ class MoTest extends CommonClassTest
 	}
 
 	/**
-	 * testMoDelete
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	int
 	 *

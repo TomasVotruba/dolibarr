@@ -44,8 +44,6 @@ class modGeneratePassStandard extends ModeleGenPassword
 	public $picto = 'fa-shield-alt';
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db			Database handler
 	 *	@param		Conf		$conf		Handler de conf
 	 *	@param		Translate	$langs		Handler de langue
@@ -116,7 +114,6 @@ class modGeneratePassStandard extends ModeleGenPassword
 	}
 
 	/**
-	 *  Validate a password
 	 * 	This function is called by User->setPassword() and internally to validate that the password matches the constraints.
 	 *
 	 *  @param      string  $password   Password to check

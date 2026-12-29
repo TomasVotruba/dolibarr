@@ -59,8 +59,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 
 
 /**
- * Class ApiListCountTest
- *
  * @backupGlobals disabled
  * @backupStaticAttributes disabled
  */

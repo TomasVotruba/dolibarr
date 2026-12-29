@@ -140,8 +140,6 @@ class Tva extends CommonObject
 	const STATUS_PAID = 1;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

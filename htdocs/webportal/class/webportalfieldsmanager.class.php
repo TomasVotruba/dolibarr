@@ -43,8 +43,6 @@ require_once DOL_DOCUMENT_ROOT . '/core/class/fields/commonsellistfield.class.ph
 class WebPortalFieldsManager extends FieldsManager
 {
 	/**
-	 *    Constructor
-	 *
 	 * @param DoliDB		$db 		Database handler
 	 * @param Form|null		$form		Specific form handler
 	 */

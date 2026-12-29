@@ -48,8 +48,6 @@ class DolLogsCollector extends MessagesCollector
 	protected $nboflines;
 
 	/**
-	 * Constructor
-	 *
 	 * @param string $path     Path
 	 * @param string $name     Name
 	 */

@@ -88,8 +88,6 @@ class HookManager
 	public $resNbOfHooks = 0;
 
 	/**
-	 * Constructor
-	 *
 	 * @param	DoliDB|null		$db		Database handler
 	 * @return 	void
 	 */

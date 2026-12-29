@@ -80,8 +80,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class RepositoryTest extends CommonClassTest
 {
 	/**
-	 * testJqueryOnce
-	 *
 	 * @return	void
 	 *
 	 * The depends says test is run only if previous is ok
@@ -103,8 +101,6 @@ class RepositoryTest extends CommonClassTest
 
 
 	/**
-	 * testRepository
-	 *
 	 * @return string
 	 */
 	public function testRepository()

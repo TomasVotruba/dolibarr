@@ -76,8 +76,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class SecurityGETPOSTTest extends CommonClassTest
 {
 	/**
-	 * testGETPOST
-	 *
 	 * @return string
 	 */
 	public function testGETPOST()
@@ -524,8 +522,6 @@ class SecurityGETPOSTTest extends CommonClassTest
 	}
 
 	/**
-	 * testGETPOSTArrayWithScalarCheck
-	 *
 	 * An array parameter read with a scalar check must be sanitized recursively (keys and values), not returned raw
 	 * nor emptied (core callers such as GETPOST('receiver', 'alphawithlgt') rely on getting the array).
 	 *

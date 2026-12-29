@@ -63,8 +63,6 @@ class Controller
 
 
 	/**
-	 * Constructor
-	 *
 	 * @return	void
 	 */
 	public function __construct()
@@ -122,8 +120,6 @@ class Controller
 	}
 
 	/**
-	 * Display
-	 *
 	 * @return  void
 	 */
 	public function display()

@@ -56,8 +56,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 
 
 /**
- * Class ApiMembersSqlFiltersTest
- *
  * Checks the sqlfilters column validation of the members API list
  * endpoints: an unknown column must answer RestException 400 with a
  * message naming the column, while a

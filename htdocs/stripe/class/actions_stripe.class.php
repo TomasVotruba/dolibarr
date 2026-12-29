@@ -46,8 +46,6 @@ class ActionsStripeconnect extends CommonHookActions
 
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param	DoliDB	$db		Database handler
 	 */
 	public function __construct($db)
@@ -57,8 +55,6 @@ class ActionsStripeconnect extends CommonHookActions
 
 
 	/**
-	 * formObjectOptions
-	 *
 	 * @param	array<string,mixed>	$parameters		Parameters
 	 * @param	CommonObject		$object			Object
 	 * @param	string				$action			Action
@@ -141,8 +137,6 @@ class ActionsStripeconnect extends CommonHookActions
 	}
 
 	/**
-	 * addMoreActionsButtons
-	 *
 	 * @param array<string,mixed> 	$parameters	Parameters
 	 * @param Object				$object		Object
 	 * @param string				$action		action

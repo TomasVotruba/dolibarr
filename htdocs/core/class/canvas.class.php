@@ -77,8 +77,6 @@ class Canvas
 
 
 	/**
-	 *   Constructor
-	 *
 	 *   @param     DoliDB	$db          	Database handler
 	 *   @param     string   $actiontype		Action type ('create', 'view', 'edit', 'list')
 	 */

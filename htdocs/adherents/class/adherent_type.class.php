@@ -228,8 +228,6 @@ class AdherentType extends CommonObject
 
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param 		DoliDB		$db		Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -1006,8 +1004,6 @@ class AdherentType extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
-	 *
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @since v18
 	 * @return array{picto?:string,ref?:string,refsupplier?:string,label?:string,date?:string,date_echeance?:string,amountht?:string,total_ht?:string,totaltva?:string,amountlt1?:string,amountlt2?:string,amountrevenustamp?:string,totalttc?:string}|array{optimize:string}
@@ -1264,8 +1260,6 @@ class AdherentType extends CommonObject
 	}
 
 	/**
-	 *     getMailOnValid
-	 *
 	 *     @return string     Return mail content of type or empty
 	 */
 	public function getMailOnValid()
@@ -1278,8 +1272,6 @@ class AdherentType extends CommonObject
 	}
 
 	/**
-	 *     getMailOnSubscription
-	 *
 	 *     @return string     Return mail content of type or empty
 	 */
 	public function getMailOnSubscription()
@@ -1293,8 +1285,6 @@ class AdherentType extends CommonObject
 	}
 
 	/**
-	 *     getMailOnResiliate
-	 *
 	 *     @return string     Return mail model content of type or empty
 	 */
 	public function getMailOnResiliate()
@@ -1308,8 +1298,6 @@ class AdherentType extends CommonObject
 	}
 
 	/**
-	 *     getMailOnExclude
-	 *
 	 *     @return string     Return mail model content of type or empty
 	 */
 	public function getMailOnExclude()

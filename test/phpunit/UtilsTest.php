@@ -49,8 +49,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class UtilsTest extends CommonClassTest
 {
 	/**
-	 * testShellPasswordParam
-	 *
 	 * The password of the database must reach the command as it is, whatever the chars it contains
 	 *
 	 * @return  void
@@ -73,8 +71,6 @@ class UtilsTest extends CommonClassTest
 	}
 
 	/**
-	 * testCheckDumpCommand
-	 *
 	 * The dump command must be a simple command name without shell metacharacter,
 	 * or the full path of an existing file. It must also be into the list of allowed commands
 	 * when parameter $dolibarr_main_restrict_os_commands is set.
@@ -166,8 +162,6 @@ class UtilsTest extends CommonClassTest
 	}
 
 	/**
-	 * testExecuteCLI
-	 *
 	 * @return  void
 	 */
 	public function testExecuteCLI()
@@ -203,8 +197,6 @@ class UtilsTest extends CommonClassTest
 	}
 
 	/**
-	 * testHideSensitiveValues
-	 *
 	 * @return void
 	 */
 	public function testHideSensitiveValues()
@@ -227,7 +219,6 @@ class UtilsTest extends CommonClassTest
 	}
 
 	/**
-	 * testExecuteCLIWithSensitiveValues
 	 * The sensitive values are hidden in the log of the command, but the returned output is not modified.
 	 *
 	 * @return void
@@ -272,8 +263,6 @@ class UtilsTest extends CommonClassTest
 	}
 
 	/**
-	 * testCleanUnfinishedCronjobDoesNotFatal
-	 *
 	 * @return int
 	 */
 	public function testCleanUnfinishedCronjobDoesNotFatal()

@@ -46,8 +46,6 @@ class RestAPIExpenseReportTest extends AbstractRestAPITest
 	private $userstodelete = array();
 
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -395,8 +393,6 @@ class RestAPIExpenseReportTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestExpenseReportPutAuthorInHierarchy
-	 *
 	 * @return void
 	 */
 	public function testRestExpenseReportPutAuthorInHierarchy()
@@ -415,8 +411,6 @@ class RestAPIExpenseReportTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestExpenseReportPutAuthorOutsideHierarchy
-	 *
 	 * @return void
 	 */
 	public function testRestExpenseReportPutAuthorOutsideHierarchy()
@@ -440,8 +434,6 @@ class RestAPIExpenseReportTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestExpenseReportPutAuthorNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestExpenseReportPutAuthorNotFound()

@@ -31,8 +31,6 @@ require_once DOL_DOCUMENT_ROOT.'/core/modules/rapport/pdf_paiement.class.php';
 class pdf_paiement_fourn extends pdf_paiement
 {
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

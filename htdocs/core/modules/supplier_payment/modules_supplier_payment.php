@@ -63,8 +63,6 @@ abstract class ModelePDFSuppliersPayments extends CommonDocGenerator
 }
 
 /**
- *  ModeleNumRefSupplierPayments
- *
  *  Payment numbering references mother class
  */
 abstract class ModeleNumRefSupplierPayments extends CommonNumRefGenerator

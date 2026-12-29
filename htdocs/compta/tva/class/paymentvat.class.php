@@ -150,8 +150,6 @@ class PaymentVAT extends CommonObject
 	public $paiementtype;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

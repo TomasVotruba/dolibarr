@@ -84,8 +84,6 @@ class pdf_baleine extends ModelePDFProjects
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

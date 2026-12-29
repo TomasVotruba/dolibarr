@@ -54,8 +54,6 @@ abstract class AbstractRestAPITest extends CommonClassTest
 	protected $api_key;
 
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void

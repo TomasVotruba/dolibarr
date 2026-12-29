@@ -49,8 +49,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class UserGroupTest extends CommonClassTest
 {
 	/**
-	 * testUserGroupCreate
-	 *
 	 * @return	void
 	 */
 	public function testUserGroupCreate()
@@ -71,8 +69,6 @@ class UserGroupTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserGroupFetch
-	 *
 	 * @param   int $id             Id of group
 	 * @return  void
 	 * @depends testUserGroupCreate
@@ -95,8 +91,6 @@ class UserGroupTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserGroupUpdate
-	 *
 	 * @param   UserGroup $localobject Group
 	 * @return  void
 	 * @depends testUserGroupFetch
@@ -119,8 +113,6 @@ class UserGroupTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserGroupAddRight
-	 *
 	 * @param   UserGroup $localobject Object to show
 	 * @return  void
 	 * @depends testUserGroupUpdate
@@ -142,8 +134,6 @@ class UserGroupTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserGroupDelRight
-	 *
 	 * @param   UserGroup $localobject Object
 	 * @return  void
 	 * @depends testUserGroupAddRight
@@ -165,8 +155,6 @@ class UserGroupTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserGroupOther
-	 *
 	 * @param   UserGroup $localobject Object
 	 * @return  void
 	 * @depends testUserGroupDelRight
@@ -188,8 +176,6 @@ class UserGroupTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserGroupDelete
-	 *
 	 * @param   int $id             Id of object
 	 * @return  void
 	 * @depends testUserGroupOther

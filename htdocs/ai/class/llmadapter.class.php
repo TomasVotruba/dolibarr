@@ -63,8 +63,6 @@ class UniversalLLMAdapter
 	private $temperature = null;
 
 	/**
-	 * Constructor
-	 *
 	 * @param string $type    The LLM type
 	 * @param string $key     API Key
 	 * @param string $baseUrl API Base URL

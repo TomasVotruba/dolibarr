@@ -59,8 +59,6 @@ class mailing_advthirdparties extends MailingTargets
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

@@ -52,8 +52,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class PaymentLoanTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -79,8 +77,6 @@ class PaymentLoanTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentLoanCreate
-	 *
 	 * @return array{0:int,1:int} Id of the payment and id of the loan it was made for
 	 */
 	public function testPaymentLoanCreate()
@@ -114,8 +110,6 @@ class PaymentLoanTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentLoanFetch
-	 *
 	 * @param	array{0:int,1:int}	$data	Id of the payment and id of the loan it was made for
 	 * @return	PaymentLoan
 	 *
@@ -149,8 +143,6 @@ class PaymentLoanTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentLoanFetchNotFound
-	 *
 	 * @return	void
 	 */
 	public function testPaymentLoanFetchNotFound()
@@ -169,8 +161,6 @@ class PaymentLoanTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentLoanUpdate
-	 *
 	 * @param	PaymentLoan	$localobject	Loan payment
 	 * @return	PaymentLoan
 	 *
@@ -201,8 +191,6 @@ class PaymentLoanTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentLoanDelete
-	 *
 	 * @param	PaymentLoan	$localobject	Loan payment
 	 * @return	int
 	 *

@@ -135,8 +135,6 @@ namespace GeoIp2\Database {
 	class Reader implements \GeoIp2\ProviderInterface
 	{
 		/**
-		 * Constructor.
-		 *
 		 * @param string $filename the path to the GeoIP2 database file
 		 * @param array  $locales  list of locale codes to use in name property
 		 *                         from most preferred to least preferred
@@ -1176,8 +1174,6 @@ namespace GeoIp2\WebService {
 	{
 		public const VERSION = 'v3.0.0';
 		/**
-		 * Constructor.
-		 *
 		 * @param int    $accountId  your MaxMind account ID
 		 * @param string $licenseKey your MaxMind license key
 		 * @param array  $locales    list of locale codes to use in name property

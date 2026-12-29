@@ -152,8 +152,6 @@ class RssParser
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -162,8 +160,6 @@ class RssParser
 	}
 
 	/**
-	 * getFormat
-	 *
 	 * @return string
 	 */
 	public function getFormat()
@@ -172,8 +168,6 @@ class RssParser
 	}
 
 	/**
-	 * getUrlRss
-	 *
 	 * @return string
 	 */
 	public function getUrlRss()
@@ -181,8 +175,6 @@ class RssParser
 		return $this->_urlRSS;
 	}
 	/**
-	 * getLanguage
-	 *
 	 * @return string
 	 */
 	public function getLanguage()
@@ -190,8 +182,6 @@ class RssParser
 		return $this->_language;
 	}
 	/**
-	 * getGenerator
-	 *
 	 * @return string
 	 */
 	public function getGenerator()
@@ -199,8 +189,6 @@ class RssParser
 		return $this->_generator;
 	}
 	/**
-	 * getCopyright
-	 *
 	 * @return string
 	 */
 	public function getCopyright()
@@ -208,8 +196,6 @@ class RssParser
 		return $this->_copyright;
 	}
 	/**
-	 * getLastBuildDate
-	 *
 	 * @return string
 	 */
 	public function getLastBuildDate()
@@ -217,8 +203,6 @@ class RssParser
 		return $this->_lastbuilddate;
 	}
 	/**
-	 * getImageUrl
-	 *
 	 * @return string
 	 */
 	public function getImageUrl()
@@ -226,8 +210,6 @@ class RssParser
 		return $this->_imageurl;
 	}
 	/**
-	 * getLink
-	 *
 	 * @return string
 	 */
 	public function getLink()
@@ -235,8 +217,6 @@ class RssParser
 		return $this->_link;
 	}
 	/**
-	 * getTitle
-	 *
 	 * @return string
 	 */
 	public function getTitle()
@@ -244,8 +224,6 @@ class RssParser
 		return $this->_title;
 	}
 	/**
-	 * getDescription
-	 *
 	 * @return string
 	 */
 	public function getDescription()
@@ -253,8 +231,6 @@ class RssParser
 		return $this->_description;
 	}
 	/**
-	 * getLastFetchDate
-	 *
 	 * @return int
 	 */
 	public function getLastFetchDate()
@@ -262,8 +238,6 @@ class RssParser
 		return $this->_lastfetchdate;
 	}
 	/**
-	 * getItems
-	 *
 	 * @return array<array{link:string,title:string,description:string,pubDate:string,category:string,id:string,author:string}>
 	 */
 	public function getItems()

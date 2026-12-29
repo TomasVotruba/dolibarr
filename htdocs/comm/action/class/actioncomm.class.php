@@ -498,8 +498,6 @@ class ActionComm extends CommonObject
 
 
 	/**
-	 *      Constructor
-	 *
 	 *      @param      DoliDB		$db      Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -1913,7 +1911,6 @@ class ActionComm extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @since v18
 	 * @return array{picto:string,ref?:string,title?:string,labeltype?:string,location?:string,transparency?:string,space?:string,mailtopic?:string,mailfrom?:string,mailto?:string,mailcc?:string,description?:string,note?:string,categories?:string}

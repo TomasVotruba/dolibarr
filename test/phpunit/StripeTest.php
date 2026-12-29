@@ -51,8 +51,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class StripeTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -71,8 +69,6 @@ class StripeTest extends CommonClassTest
 
 
 	/**
-	 * testStripeOk
-	 *
 	 * @return	void
 	 */
 	public function testStripeOk()

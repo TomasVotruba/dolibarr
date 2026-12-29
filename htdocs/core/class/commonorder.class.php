@@ -132,13 +132,11 @@ abstract class CommonOrderLine extends CommonObjectLine
 	public $libelle;
 
 	/**
-	 * Product ref
 	 * @var string
 	 */
 	public $product_ref;
 
 	/**
-	 * Product label
 	 * @var string
 	 */
 	public $product_label;
@@ -168,7 +166,6 @@ abstract class CommonOrderLine extends CommonObjectLine
 	public $product_tobatch;
 
 	/**
-	 * Product barcode
 	 * @var string
 	 */
 	public $product_barcode;

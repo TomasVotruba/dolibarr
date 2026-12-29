@@ -37,8 +37,6 @@ class box_supplier_orders extends ModeleBoxes
 	public $depends = array("fournisseur");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

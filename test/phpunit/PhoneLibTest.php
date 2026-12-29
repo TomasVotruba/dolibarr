@@ -94,8 +94,6 @@ class PhoneLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolNaturalSearchPhoneEmpty
-	 *
 	 * @return	void
 	 */
 	public function testDolNaturalSearchPhoneEmpty()
@@ -107,8 +105,6 @@ class PhoneLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolNaturalSearchPhoneSql
-	 *
 	 * @return	void
 	 */
 	public function testDolNaturalSearchPhoneSql()
@@ -127,8 +123,6 @@ class PhoneLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolNaturalSearchPhoneFindsStoredNumbers
-	 *
 	 * @return	void
 	 */
 	public function testDolNaturalSearchPhoneFindsStoredNumbers()
@@ -157,8 +151,6 @@ class PhoneLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolNaturalSearchPhoneOperators
-	 *
 	 * @return	void
 	 */
 	public function testDolNaturalSearchPhoneOperators()
@@ -189,8 +181,6 @@ class PhoneLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolNaturalSearchPhoneEscaping
-	 *
 	 * @return	void
 	 */
 	public function testDolNaturalSearchPhoneEscaping()

@@ -78,8 +78,6 @@ class pdf_cornas extends ModelePDFSuppliersOrders
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param	DoliDB		$db      	Database handler
 	 */
 	public function __construct($db)

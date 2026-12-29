@@ -95,8 +95,6 @@ class MailingTargets // This can't be abstract as it is used for some method
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

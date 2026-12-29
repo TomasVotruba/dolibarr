@@ -141,8 +141,6 @@ class SkillRank extends CommonObject
 	public $rankorder;
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

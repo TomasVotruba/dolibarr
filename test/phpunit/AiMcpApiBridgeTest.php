@@ -42,8 +42,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 
 
 /**
- * Class AiMcpApiBridgeTest
- *
  * @backupGlobals disabled
  * @backupStaticAttributes disabled
  */

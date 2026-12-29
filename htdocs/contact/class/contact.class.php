@@ -269,7 +269,6 @@ class Contact extends CommonObject
 	public $code;
 
 	/**
-	 * Email
 	 * @var ?string
 	 */
 	public $email;
@@ -283,7 +282,6 @@ class Contact extends CommonObject
 	public $mail;
 
 	/**
-	 * URL
 	 * @var ?string
 	 */
 	public $url;
@@ -410,8 +408,6 @@ class Contact extends CommonObject
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -1597,7 +1593,6 @@ class Contact extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @since v18
 	 * @return array{picto?:string,ref?:string,refsupplier?:string,label?:string,date?:string,date_echeance?:string,amountht?:string,total_ht?:string,totaltva?:string,amountlt1?:string,amountlt2?:string,amountrevenustamp?:string,totalttc?:string}|array{optimize:string}
@@ -2907,8 +2902,6 @@ class Contact extends CommonObject
 
 
 	/**
-	 *  Set prospect level
-	 *
 	 *  @param  User	$user		User who defines the discount
 	 *	@return	int					Return integer <0 if KO, >0 if OK
 	 * @deprecated Use update function instead

@@ -234,8 +234,6 @@ class ExpenseReportLine extends CommonObjectLine
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB    $db     Handlet database
 	 */
 	public function __construct($db)

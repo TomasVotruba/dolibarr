@@ -181,8 +181,6 @@ class Don extends CommonObject
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param	DoliDB	$db 	Database handler
 	 */
 	public function __construct($db)
@@ -923,8 +921,6 @@ class Don extends CommonObject
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 *  Sum of donations
-	 *
 	 *	@param	string	$param	1=promesses de dons validees , 2=xxx, 3=encaisses
 	 *	@return	int				Summ of donations
 	 */

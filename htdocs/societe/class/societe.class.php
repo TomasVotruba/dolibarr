@@ -150,7 +150,6 @@ class Societe extends CommonObject
 	public $supplierCategories = array();
 
 	/**
-	 * prefixCustomerIsRequired
 	 * @var int
 	 */
 	public $prefixCustomerIsRequired;
@@ -356,13 +355,11 @@ class Societe extends CommonObject
 	public $fax;
 
 	/**
-	 * Email
 	 * @var ?string
 	 */
 	public $email;
 
 	/**
-	 * No Email
 	 * @var int		Set if company email found into unsubscribe of emailing list table
 	 */
 	public $no_email;
@@ -752,7 +749,6 @@ class Societe extends CommonObject
 	public $stcomm_picto;
 
 	/**
-	 * Status prospect label
 	 * @var int
 	 */
 	public $status_prospect_label;
@@ -972,8 +968,6 @@ class Societe extends CommonObject
 
 
 	/**
-	 *    Constructor
-	 *
 	 *    @param	DoliDB		$db		Database handler
 	 */
 	public function __construct($db)
@@ -3298,8 +3292,6 @@ class Societe extends CommonObject
 	}
 
 	/**
-	 * Set the price level
-	 *
 	 * @param 	int		$price_level	Level of price
 	 * @param 	User	$user			Use making change
 	 * @return	int						Return integer <0 if KO, >0 if OK
@@ -3426,8 +3418,6 @@ class Societe extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
-	 *
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @return array<string,string> Data to show in tooltip
 	 * @since v18
@@ -4520,8 +4510,6 @@ class Societe extends CommonObject
 	}
 
 	/**
-	 *	Get parents for company
-	 *
 	 * @param   int         $company_id     ID of company to search parent
 	 * @param   int[]       $parents        List of companies ID found
 	 * @return	int[]
@@ -4555,8 +4543,6 @@ class Societe extends CommonObject
 	}
 
 	/**
-	 *	Get children for company
-	 *
 	 * @param   int         $company_id     ID of company to search children
 	 * @return	int[]
 	 */

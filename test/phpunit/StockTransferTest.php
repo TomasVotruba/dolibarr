@@ -46,8 +46,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class StockTransferTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -67,8 +65,6 @@ class StockTransferTest extends CommonClassTest
 	}
 
 	/**
-	 * testStockTransferCreate
-	 *
 	 * @return int
 	 */
 	public function testStockTransferCreate()
@@ -108,8 +104,6 @@ class StockTransferTest extends CommonClassTest
 	}
 
 	/**
-	 * testStockTransferFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	StockTransfer
 	 *
@@ -137,8 +131,6 @@ class StockTransferTest extends CommonClassTest
 	}
 
 	/**
-	 * testStockTransferUpdate
-	 *
 	 * @param	StockTransfer	$localobject	Stock transfer
 	 * @return	StockTransfer
 	 *
@@ -168,8 +160,6 @@ class StockTransferTest extends CommonClassTest
 	}
 
 	/**
-	 * testStockTransferValidate
-	 *
 	 * @param	StockTransfer	$localobject	Stock transfer
 	 * @return	StockTransfer
 	 *
@@ -198,8 +188,6 @@ class StockTransferTest extends CommonClassTest
 	}
 
 	/**
-	 * testStockTransferCancel
-	 *
 	 * cancel() actually closes the transfer (there is no separate "canceled" status): validated -> closed.
 	 *
 	 * @param	StockTransfer	$localobject	Stock transfer
@@ -228,8 +216,6 @@ class StockTransferTest extends CommonClassTest
 	}
 
 	/**
-	 * testStockTransferReopen
-	 *
 	 * @param	StockTransfer	$localobject	Stock transfer
 	 * @return	int
 	 *
@@ -256,8 +242,6 @@ class StockTransferTest extends CommonClassTest
 	}
 
 	/**
-	 * testStockTransferDelete
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	int
 	 *

@@ -52,8 +52,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class MarginsLibTest extends CommonClassTest
 {
 	/**
-	 * testGetMarginInfos
-	 *
 	 * @return	void
 	 */
 	public function testGetMarginInfos()

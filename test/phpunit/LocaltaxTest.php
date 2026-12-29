@@ -48,8 +48,6 @@ $langs->load("bills");
 class LocaltaxTest extends CommonClassTest
 {
 	/**
-	 * testLocaltaxCreate
-	 *
 	 * @return  int
 	 */
 	public function testLocaltaxCreate()
@@ -81,8 +79,6 @@ class LocaltaxTest extends CommonClassTest
 	}
 
 	/**
-	 * testLocaltaxFetch
-	 *
 	 * @param   int $id     Id of localtax
 	 * @return  Localtax
 	 *
@@ -112,8 +108,6 @@ class LocaltaxTest extends CommonClassTest
 	}
 
 	/**
-	 * testLocaltaxFetchNotFound
-	 *
 	 * @return	void
 	 */
 	public function testLocaltaxFetchNotFound()
@@ -132,8 +126,6 @@ class LocaltaxTest extends CommonClassTest
 	}
 
 	/**
-	 * testLocaltaxUpdate
-	 *
 	 * @param   Localtax  $localobject    Localtax object
 	 * @return  int
 	 *
@@ -172,8 +164,6 @@ class LocaltaxTest extends CommonClassTest
 	}
 
 	/**
-	 * testLocaltaxDelete
-	 *
 	 * @param   int $id     Id of localtax
 	 * @return  int
 	 *

@@ -73,8 +73,6 @@ class ViewImageController extends Controller
 
 
 	/**
-	 * Init
-	 *
 	 * @return	void
 	 */
 	public function init()
@@ -364,8 +362,6 @@ class ViewImageController extends Controller
 	}
 
 	/**
-	 * Display
-	 *
 	 * @return  void
 	 */
 	public function display()

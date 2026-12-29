@@ -467,8 +467,6 @@ class Facture extends CommonInvoice
 
 
 	/**
-	 * 	Constructor
-	 *
 	 * 	@param	DoliDB		$db			Database handler
 	 */
 	public function __construct($db)
@@ -2094,8 +2092,6 @@ class Facture extends CommonInvoice
 	}
 
 	/**
-	 * getTooltipContentArray
-	 *
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @return array<string,string> Data to show in tooltip
 	 * @since v18
@@ -4354,8 +4350,6 @@ class Facture extends CommonInvoice
 	}
 
 	/**
-	 * Update price of next invoice
-	 *
 	 * @param	Translate	$langs	Translate object
 	 * @return 	bool				false if KO, true if OK
 	 */

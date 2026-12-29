@@ -71,8 +71,6 @@ class McpHandler
 	private $toolcontext;
 
 	/**
-	 * Constructor.
-	 *
 	 * @param DoliDB    $db      Database handler object
 	 * @param User      $user    User object
 	 * @param Conf|null $conf_obj	Configuration object. Falls back to global $conf when null.

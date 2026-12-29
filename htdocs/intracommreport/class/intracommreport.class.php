@@ -191,8 +191,6 @@ class IntracommReport extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handle
 	 */
 	public function __construct(DoliDB $db)
@@ -631,8 +629,6 @@ class IntracommReport extends CommonObject
 	}
 
 	/**
-	 *	Generate XML file
-	 *
 	 *  @param		string		$content_xml	Content
 	 *	@return		void
 	 */

@@ -110,8 +110,6 @@ abstract class DolibarrTriggers
 	];
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -168,8 +166,6 @@ abstract class DolibarrTriggers
 	}
 
 	/**
-	 * setErrorsFromObject
-	 *
 	 * @param	CommonObject|BlockedLog|BlockedLogCert	$object		Object
 	 * @return	void
 	 */

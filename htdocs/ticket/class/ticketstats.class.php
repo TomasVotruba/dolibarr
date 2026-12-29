@@ -47,8 +47,6 @@ class TicketStats extends Stats
 	public $userid;
 
 	/**
-	 * Constructor
-	 *
 	 * @param  DoliDB $db     Database handler
 	 * @param  int    $socid  Id third party
 	 * @param  int|int[]  $userid Id user for filter or array of user ids

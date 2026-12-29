@@ -323,8 +323,6 @@ class FactureFournisseurRec extends CommonInvoice
 
 
 	/**
-	 *	Constructor
-	 *
 	 * 	@param		DoliDB		$db		Database handler
 	 */
 	public function __construct($db)

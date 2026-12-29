@@ -381,8 +381,6 @@ class Task extends CommonObjectLine
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -981,7 +979,6 @@ class Task extends CommonObjectLine
 
 
 	/**
-	 * getTooltipContentArray
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @since v18
 	 * @return array{picto?:string,ref?:string,refsupplier?:string,label?:string,date?:string,date_echeance?:string,amountht?:string,total_ht?:string,totaltva?:string,amountlt1?:string,amountlt2?:string,amountrevenustamp?:string,totalttc?:string}|array{optimize:string}
@@ -1618,8 +1615,6 @@ class Task extends CommonObjectLine
 	}
 
 	/**
-	 *  Add time spent
-	 *
 	 *  @param	User	$user           User object
 	 *  @param  int		$notrigger	    0=launch triggers after, 1=disable triggers
 	 *  @return	int                     Return integer <=0 if KO, >0 if OK

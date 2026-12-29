@@ -206,8 +206,6 @@ class Position extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -1061,8 +1059,6 @@ class Position extends CommonObject
 	}
 
 	/**
-	 * getForUser
-	 *
 	 * @param int $userid id of user we need to get position list
 	 * @return self[]|int of positions of user with for each of them the job fetched into that array
 	 */
@@ -1165,8 +1161,6 @@ class PositionLine extends CommonObjectLine
 	// We should have a field rowid , fk_position and position
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

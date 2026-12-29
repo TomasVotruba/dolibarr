@@ -50,8 +50,6 @@ use PHPUnit\Framework\TestCase;
 class ModulesTest extends CommonClassTest // TestCase //CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -72,8 +70,6 @@ class ModulesTest extends CommonClassTest // TestCase //CommonClassTest
 	}
 
 	/**
-	 * tearDownAfterClass
-	 *
 	 * @return	void
 	 */
 	public static function tearDownAfterClass(): void
@@ -136,8 +132,6 @@ class ModulesTest extends CommonClassTest // TestCase //CommonClassTest
 	}
 
 	/**
-	 * testModulesInit
-	 *
 	 * @return int
 	 */
 	public function testModulesInit()

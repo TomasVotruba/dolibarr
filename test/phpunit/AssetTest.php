@@ -41,8 +41,6 @@ $langs->load("main");
 
 
 /**
- * Class AssetTest
- *
  * @backupGlobals disabled
  * @backupStaticAttributes enabled
  * @remarks	backupGlobals must be disabled to have db,conf,user and lang not erased.

@@ -66,8 +66,6 @@ class pdf_sepamandate extends ModeleBankAccountDoc
 	 */
 	public $xPosSignArea;
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

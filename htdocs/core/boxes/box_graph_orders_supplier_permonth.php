@@ -39,8 +39,6 @@ class box_graph_orders_supplier_permonth extends ModeleBoxes
 	public $widgettype = 'graph';
 
 	/**
-	 *  Constructor
-	 *
 	 * 	@param	DoliDB	$db			Database handler
 	 *  @param	string	$param		More parameters
 	 */

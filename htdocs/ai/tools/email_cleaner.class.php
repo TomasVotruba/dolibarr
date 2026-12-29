@@ -489,8 +489,6 @@ class ToolEmailCleaner extends McpTool
 	}
 
 	/**
-	 * Sanitize limit.
-	 *
 	 * @param mixed $raw User-provided limit
 	 * @return int Sanitized limit value (positive integer, defaults to 20 if invalid)
 	 */

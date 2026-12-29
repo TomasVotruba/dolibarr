@@ -58,8 +58,6 @@ class ApiColumnValidationTestInstance extends DolibarrApi
 
 
 /**
- * Class ApiColumnValidationTest
- *
  * Tests of DolibarrApi::checkSqlFiltersColumnsAgainstDb(): it must return ''
  * when every alias.column reference of a sqlfilters string exists in the real
  * tables mapped to each alias (verified with a zero-row SELECT probe), and

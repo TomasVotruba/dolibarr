@@ -39,8 +39,6 @@ class box_boms extends ModeleBoxes
 	public $depends  = array("bom");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

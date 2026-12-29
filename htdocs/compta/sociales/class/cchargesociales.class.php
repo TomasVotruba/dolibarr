@@ -100,8 +100,6 @@ class Cchargesociales
 	public $errors = array();
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

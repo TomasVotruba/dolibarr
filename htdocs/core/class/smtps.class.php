@@ -305,8 +305,6 @@ class SMTPs
 
 
 	/**
-	 * Set Message-ID
-	 *
 	 * @param	string	$_msgId		Message-ID to use
 	 * @return	void
 	 */
@@ -316,8 +314,6 @@ class SMTPs
 	}
 
 	/**
-	 * Set options
-	 *
 	 * @param	array<string,array<string,mixed>>	$_options	An array of options for stream_context_create()
 	 * @return	void
 	 */
@@ -327,8 +323,6 @@ class SMTPs
 	}
 
 	/**
-	 * Set delivery receipt
-	 *
 	 * @param	int		$_val		Value
 	 * @return	void
 	 */
@@ -338,8 +332,6 @@ class SMTPs
 	}
 
 	/**
-	 * get delivery receipt
-	 *
 	 * @return	int		Delivery receipt
 	 */
 	public function getDeliveryReceipt()
@@ -369,8 +361,6 @@ class SMTPs
 	}
 
 	/**
-	 * Set trackid
-	 *
 	 * @param	string		$_val		Value
 	 * @return	void
 	 */
@@ -380,8 +370,6 @@ class SMTPs
 	}
 
 	/**
-	 * Set moreInHeader
-	 *
 	 * @param	string		$_val		Value
 	 * @return	void
 	 */
@@ -391,8 +379,6 @@ class SMTPs
 	}
 
 	/**
-	 * get trackid
-	 *
 	 * @return	string		Track id
 	 */
 	public function getTrackId()
@@ -401,8 +387,6 @@ class SMTPs
 	}
 
 	/**
-	 * get moreInHeader
-	 *
 	 * @return	string		moreInHeader
 	 */
 	public function getMoreInHeader()
@@ -411,8 +395,6 @@ class SMTPs
 	}
 
 	/**
-	 * Set errors to
-	 *
 	 * @param	string		$_strErrorsTo		Errors to
 	 * @return	void
 	 */
@@ -424,8 +406,6 @@ class SMTPs
 	}
 
 	/**
-	 * Get errors to
-	 *
 	 * @param	true|string	$_part				Variant
 	 * @return	string|array<string,string>		Errors to
 	 */
@@ -443,8 +423,6 @@ class SMTPs
 	}
 
 	/**
-	 * Set debug
-	 *
 	 * @param	boolean		$_vDebug		Value for debug
 	 * @return 	void
 	 */

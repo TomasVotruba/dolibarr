@@ -48,8 +48,6 @@ class doc_generic_mo_odt extends ModelePDFMo
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

@@ -51,8 +51,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class FactureRecTest extends CommonClassTest
 {
 	/**
-	 * testFactureRecCreate
-	 *
 	 * @return int
 	 */
 	public function testFactureRecCreate()
@@ -81,8 +79,6 @@ class FactureRecTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureRecFetch
-	 *
 	 * @param  int 	$id  	Id of created recuriing invoice
 	 * @return int
 	 *

@@ -61,8 +61,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class CDavLibTest extends CommonClassTest
 {
 	/**
-	 * testCdavLibConstruct
-	 *
 	 * @return	void
 	 */
 	public function testCdavLibConstruct()
@@ -87,8 +85,6 @@ class CDavLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetSqlCalEvents
-	 *
 	 * @return	void
 	 */
 	public function testGetSqlCalEvents()
@@ -141,8 +137,6 @@ class CDavLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testToVCalendar
-	 *
 	 * @return	void
 	 */
 	public function testToVCalendar()
@@ -250,8 +244,6 @@ class CDavLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetFullCalendarObjects
-	 *
 	 * @return	void
 	 */
 	public function testGetFullCalendarObjects()

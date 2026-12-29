@@ -45,8 +45,6 @@ class doc_generic_member_odt extends ModelePDFMember
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -436,8 +434,6 @@ class doc_generic_member_odt extends ModelePDFMember
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * get substitution array for object
-	 *
 	 * @param CommonObject  $object         member
 	 * @param Translate     $outputlangs    translation object
 	 * @param string        $array_key      key for array

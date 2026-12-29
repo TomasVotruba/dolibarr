@@ -40,8 +40,6 @@ class RestAPITicketTest extends AbstractRestAPITest
 	private $objectstodelete = array();
 
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void

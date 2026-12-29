@@ -44,8 +44,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 
 
 /**
- * Class AiMcpWireTest
- *
  * @backupGlobals disabled
  * @backupStaticAttributes disabled
  */

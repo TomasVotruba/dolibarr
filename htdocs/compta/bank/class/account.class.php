@@ -58,8 +58,6 @@ class Account extends CommonObject
 	public $picto = 'account';
 
 	/**
-	 * Ref
-	 *
 	 * @var string
 	 */
 	public $ref;
@@ -282,7 +280,6 @@ class Account extends CommonObject
 	public $accountancy_journal;
 
 	/**
-	 * Currency code
 	 * @var string
 	 */
 	public $currency_code;
@@ -454,8 +451,6 @@ class Account extends CommonObject
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param	DoliDB		$db		Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -1616,8 +1611,6 @@ class Account extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
-	 *
 	 * @param array<string,mixed> 	$params 	Params to construct tooltip data
 	 * @return array{picto?:string,ref?:string,refsupplier?:string,label?:string,date?:string,date_echeance?:string,amountht?:string,total_ht?:string,totaltva?:string,amountlt1?:string,amountlt2?:string,amountrevenustamp?:string,totalttc?:string}|array{optimize:string}
 	 *
@@ -2362,8 +2355,6 @@ class AccountLine extends CommonObjectLine
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param	DoliDB	$db		Database handler
 	 */
 	public function __construct(DoliDB $db)

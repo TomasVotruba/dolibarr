@@ -127,8 +127,6 @@ class FichinterRec extends Fichinter
 	public $usenewprice = 0;
 
 	/**
-	 *	Constructor
-	 *
 	 * 	@param		DoliDB		$db		Database handler
 	 */
 	public function __construct($db)

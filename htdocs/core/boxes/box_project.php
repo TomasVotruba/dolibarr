@@ -41,8 +41,6 @@ class box_project extends ModeleBoxes
 	// var $depends = array("projet");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

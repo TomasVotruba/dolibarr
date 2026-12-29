@@ -52,8 +52,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class SupplierProposalTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -93,8 +91,6 @@ class SupplierProposalTest extends CommonClassTest
 	}
 
 	/**
-	 * testSupplierProposalCreate
-	 *
 	 * @return	void
 	 */
 	public function testSupplierProposalCreate()
@@ -116,8 +112,6 @@ class SupplierProposalTest extends CommonClassTest
 	}
 
 	/**
-	 * testSupplierProposalFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	void
 	 *
@@ -141,8 +135,6 @@ class SupplierProposalTest extends CommonClassTest
 	}
 
 	/**
-	 * testSupplierProposalAddLine
-	 *
 	 * @param	SupplierProposal	$localobject	Proposal
 	 * @return	void
 	 *
@@ -166,8 +158,6 @@ class SupplierProposalTest extends CommonClassTest
 	}
 
 	/**
-	 * testSupplierProposalValid
-	 *
 	 * @param	SupplierProposal	$localobject	Proposal
 	 * @return	SupplierProposal
 	 *
@@ -197,8 +187,6 @@ class SupplierProposalTest extends CommonClassTest
 	}
 
 	/**
-	 * testSupplierProposalOther
-	 *
 	 * @param	SupplierProposal	$localobject	Proposal
 	 * @return	int
 	 *
@@ -226,8 +214,6 @@ class SupplierProposalTest extends CommonClassTest
 	}
 
 	/**
-	 * testSupplierProposalDelete
-	 *
 	 * @param	int		$id		Id of proposal
 	 * @return	void
 	 *

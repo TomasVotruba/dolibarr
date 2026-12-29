@@ -49,8 +49,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class PropalCommandeFactureWorkflowTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -62,8 +60,6 @@ class PropalCommandeFactureWorkflowTest extends CommonClassTest
 	}
 
 	/**
-	 * testWorkflowCreateAndValidatePropal
-	 *
 	 * Entry point of the chain: create a thirdparty and a proposal for it, then validate the proposal.
 	 *
 	 * @return Propal
@@ -116,8 +112,6 @@ class PropalCommandeFactureWorkflowTest extends CommonClassTest
 	}
 
 	/**
-	 * testWorkflowCreateOrderFromPropal
-	 *
 	 * @param	Propal		$propal		Proposal validated by the previous test
 	 * @return	Commande
 	 *
@@ -165,8 +159,6 @@ class PropalCommandeFactureWorkflowTest extends CommonClassTest
 	}
 
 	/**
-	 * testWorkflowCreateInvoiceFromOrder
-	 *
 	 * @param	Commande	$commande	Order validated by the previous test
 	 * @return	Facture
 	 *
@@ -220,8 +212,6 @@ class PropalCommandeFactureWorkflowTest extends CommonClassTest
 	}
 
 	/**
-	 * testUpdateLinkedBuyPrice
-	 *
 	 * The cost price of a line of an order can be applied to the same product of its linked proposal and invoice.
 	 *
 	 * @return void

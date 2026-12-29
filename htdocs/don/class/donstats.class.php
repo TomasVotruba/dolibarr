@@ -69,8 +69,6 @@ class DonationStats extends Stats
 	public $join;
 
 	/**
-	 * Constructor
-	 *
 	 * @param	DoliDB	$db      	Database handler
 	 * @param 	int		$socid	   	Id third party for filter
 	 * @param 	string	$mode	   	Option (not used)

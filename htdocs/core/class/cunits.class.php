@@ -69,8 +69,6 @@ class CUnits extends CommonDict
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -438,7 +436,6 @@ class CUnits extends CommonDict
 
 
 	/**
-	 * Get unit from code
 	 * @param string $code code of unit
 	 * @param string $mode 0= id , short_label=Use short label as value, code=use code
 	 * @param string $unit_type weight,size,surface,volume,qty,time...
@@ -453,7 +450,6 @@ class CUnits extends CommonDict
 	}
 
 	/**
-	 * Unit converter
 	 * @param float $value value to convert
 	 * @param int $fk_unit current unit id of value
 	 * @param int $fk_new_unit the id of unit to convert in

@@ -60,8 +60,6 @@ class Documentation
 	public $baseUrl = 'admin/tools/ui';
 
 	/**
-	 *    Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 * @return void
 	 */
@@ -583,8 +581,6 @@ class Documentation
 
 
 	/**
-	 * Generate lorem ipsum
-	 *
 	 * @param int  $paragraphCount nb paragraph you need
 	 * @param int  $wordsPerParagraph nb words per paragraph you need
 	 * @param bool $html return html formatted paragraph

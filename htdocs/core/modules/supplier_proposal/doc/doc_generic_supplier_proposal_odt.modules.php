@@ -47,8 +47,6 @@ class doc_generic_supplier_proposal_odt extends ModelePDFSupplierProposal
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

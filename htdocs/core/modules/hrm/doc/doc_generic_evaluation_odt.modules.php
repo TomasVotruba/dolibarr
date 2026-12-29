@@ -61,8 +61,6 @@ class doc_generic_evaluation_odt extends ModelePDFEvaluation
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

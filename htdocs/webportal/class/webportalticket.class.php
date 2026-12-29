@@ -47,8 +47,6 @@ class WebPortalTicket extends Ticket
 	);
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

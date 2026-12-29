@@ -36,8 +36,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class AiLibTest extends CommonClassTest
 {
 	/**
-	 * testGetAiReasoningEffort
-	 *
 	 * @return void
 	 */
 	public function testGetAiReasoningEffort()
@@ -58,8 +56,6 @@ class AiLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testAiHistoryTurnForModel
-	 *
 	 * @return void
 	 */
 	public function testAiHistoryTurnForModel()
@@ -71,8 +67,6 @@ class AiLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetAiTemperature
-	 *
 	 * @return void
 	 */
 	public function testGetAiTemperature()
@@ -102,8 +96,6 @@ class AiLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testBuildPayloadSendsServiceOptions
-	 *
 	 * @return void
 	 */
 	public function testBuildPayloadSendsServiceOptions()
@@ -133,8 +125,6 @@ class AiLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testClassifyQueryObjects
-	 *
 	 * @return void
 	 */
 	public function testClassifyQueryObjects()
@@ -173,8 +163,6 @@ class AiLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testClassifyQueryObjectsSocid
-	 *
 	 * @return void
 	 */
 	public function testClassifyQueryObjectsSocid()
@@ -191,8 +179,6 @@ class AiLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testAiHistoryObjects
-	 *
 	 * @return void
 	 */
 	public function testAiHistoryObjects()
@@ -221,8 +207,6 @@ class AiLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testAiPageContextObjects
-	 *
 	 * @return void
 	 */
 	public function testAiPageContextObjects()
@@ -244,8 +228,6 @@ class AiLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testAiQueryFieldObjects
-	 *
 	 * @return void
 	 */
 	public function testAiQueryFieldObjects()
@@ -294,8 +276,6 @@ class AiLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testAiChatHistoryTurns
-	 *
 	 * @return void
 	 */
 	public function testAiChatHistoryTurns()
@@ -343,8 +323,6 @@ class AiLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testFilterToolsByObjects
-	 *
 	 * @return void
 	 */
 	public function testFilterToolsByObjects()
@@ -372,8 +350,6 @@ class AiLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testSortAiToolsByObjectBlock
-	 *
 	 * @return void
 	 */
 	public function testSortAiToolsByObjectBlock()
@@ -410,8 +386,6 @@ class AiLibTest extends CommonClassTest
 		$this->assertStringStartsWith($thirdpartiesBlockJson.',', (string) json_encode($withContacts), 'Adding an object keeps the thirdparties block first, so the prompt cache still holds it');
 	}
 	/**
-	 * testAiSelectTools
-	 *
 	 * @return void
 	 */
 	public function testAiSelectTools()
@@ -508,8 +482,6 @@ class AiLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testAiToolsCatalog
-	 *
 	 * @return void
 	 */
 	public function testAiToolsCatalog()
@@ -536,8 +508,6 @@ class AiLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testAiLoadToolsObjects
-	 *
 	 * @return void
 	 */
 	public function testAiLoadToolsObjects()

@@ -53,8 +53,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class SocieteTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -82,8 +80,6 @@ class SocieteTest extends CommonClassTest
 	}
 
 	/**
-	 * testSocieteCreate
-	 *
 	 * @return int
 	 */
 	public function testSocieteCreate()
@@ -109,8 +105,6 @@ class SocieteTest extends CommonClassTest
 	}
 
 	/**
-	 * testSocieteFetch
-	 *
 	 * @param  int $id Company id
 	 * @return Societe $localobject    Company
 	 *
@@ -138,8 +132,6 @@ class SocieteTest extends CommonClassTest
 	}
 
 	/**
-	 * testSocieteUpdate
-	 *
 	 * @param  Societe $localobject Company
 	 * @return Societe $localobject    Company
 	 *
@@ -210,8 +202,6 @@ class SocieteTest extends CommonClassTest
 	}
 
 	/**
-	 * testIdProfCheck
-	 *
 	 * @param  Societe $localobject Company
 	 * @return Societe $localobject    Company
 	 *
@@ -265,8 +255,6 @@ class SocieteTest extends CommonClassTest
 
 
 	/**
-	 * testSocieteOther
-	 *
 	 * @param  Societe $localobject Company
 	 * @return int     $id             Id of company
 	 *
@@ -338,8 +326,6 @@ class SocieteTest extends CommonClassTest
 
 
 	/**
-	 * testGetOutstandingBills
-	 *
 	 * @param  int $id Id of company
 	 * @return int
 	 *
@@ -450,8 +436,6 @@ class SocieteTest extends CommonClassTest
 	}
 
 	/**
-	 * testSocieteDelete
-	 *
 	 * @param  int $id Id of company
 	 * @return int
 	 *
@@ -478,8 +462,6 @@ class SocieteTest extends CommonClassTest
 
 
 	/**
-	 * testSocieteGetFullAddress
-	 *
 	 * @return int     $id             Id of company
 	 */
 	public function testSocieteGetFullAddress()
@@ -542,8 +524,6 @@ class SocieteTest extends CommonClassTest
 	}
 
 	/**
-	 * testSocieteMerge
-	 *
 	 * Check that we can merge two companies together. In this test,
 	 * no other object is referencing the companies.
 	 *

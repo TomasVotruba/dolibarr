@@ -39,8 +39,6 @@ class box_commandes extends ModeleBoxes
 	public $depends  = array("commande");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

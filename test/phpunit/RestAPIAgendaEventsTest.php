@@ -35,8 +35,6 @@ require_once __DIR__."/AbstractRestAPITest.php";
 class RestAPIAgendaEventsTest extends AbstractRestAPITest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -113,8 +111,6 @@ class RestAPIAgendaEventsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestAgendaEventListPagination
-	 *
 	 * @return void
 	 */
 	public function testRestAgendaEventListPagination()
@@ -148,8 +144,6 @@ class RestAPIAgendaEventsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestAgendaEventPost
-	 *
 	 * @return void
 	 */
 	public function testRestAgendaEventPost()
@@ -175,8 +169,6 @@ class RestAPIAgendaEventsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestAgendaEventPostMissingFields
-	 *
 	 * @return void
 	 */
 	public function testRestAgendaEventPostMissingFields()
@@ -189,8 +181,6 @@ class RestAPIAgendaEventsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestAgendaEventPostThirdparty
-	 *
 	 * @return void
 	 */
 	public function testRestAgendaEventPostThirdparty()
@@ -220,8 +210,6 @@ class RestAPIAgendaEventsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestAgendaEventPostExtrafields
-	 *
 	 * @return void
 	 */
 	public function testRestAgendaEventPostExtrafields()
@@ -275,8 +263,6 @@ class RestAPIAgendaEventsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestAgendaEventPostReminder
-	 *
 	 * @return void
 	 */
 	public function testRestAgendaEventPostReminder()
@@ -298,8 +284,6 @@ class RestAPIAgendaEventsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestAgendaEventDelete
-	 *
 	 * @return int	Id of the deleted agenda event
 	 */
 	public function testRestAgendaEventDelete()
@@ -317,8 +301,6 @@ class RestAPIAgendaEventsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestAgendaEventDeleteAgain
-	 *
 	 * @depends testRestAgendaEventDelete
 	 *
 	 * @param int $event_id	Id of the deleted agenda event
@@ -332,8 +314,6 @@ class RestAPIAgendaEventsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestAgendaEventDeleteNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestAgendaEventDeleteNotFound()

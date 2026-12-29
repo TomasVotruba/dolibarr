@@ -81,8 +81,6 @@ class pdf_soleil extends ModelePDFFicheinter
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

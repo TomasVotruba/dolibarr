@@ -241,8 +241,6 @@ class LinkField extends CommonField
 	}
 
 	/**
-	 * Get input CSS
-	 *
 	 * @param   FieldInfos		$fieldInfos     Properties of the field
 	 * @param	string			$moreCss 		Value for css to define style/length of field.
 	 * @param	string			$defaultCss		Default value for css to define style/length of field.

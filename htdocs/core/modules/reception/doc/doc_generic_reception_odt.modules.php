@@ -44,8 +44,6 @@ class doc_generic_reception_odt extends ModelePdfReception
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

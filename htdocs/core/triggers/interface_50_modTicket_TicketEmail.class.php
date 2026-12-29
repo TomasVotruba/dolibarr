@@ -34,8 +34,6 @@ require_once DOL_DOCUMENT_ROOT.'/core/class/html.formmail.class.php';
 class InterfaceTicketEmail extends DolibarrTriggers
 {
 	/**
-	 *   Constructor
-	 *
 	 *   @param DoliDB $db Database handler
 	 */
 	public function __construct($db)

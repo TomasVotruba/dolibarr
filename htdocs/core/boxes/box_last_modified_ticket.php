@@ -40,7 +40,6 @@ class box_last_modified_ticket extends ModeleBoxes
 	public $depends = array("ticket");
 
 	/**
-	 * Constructor
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

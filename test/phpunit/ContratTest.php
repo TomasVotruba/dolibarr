@@ -49,8 +49,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class ContratTest extends CommonClassTest
 {
 	/**
-	 * testContratCreate
-	 *
 	 * @return	int
 	 */
 	public function testContratCreate()
@@ -78,8 +76,6 @@ class ContratTest extends CommonClassTest
 	}
 
 	/**
-	 * testContratFetch
-	 *
 	 * @param	int		$id		Id of contract
 	 * @return	int
 	 *
@@ -104,8 +100,6 @@ class ContratTest extends CommonClassTest
 	}
 
 	/**
-	 * testContratOther
-	 *
 	 * @param	Contrat		$localobject	Object contract
 	 * @return	int
 	 *
@@ -133,8 +127,6 @@ class ContratTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetListOfContractsNoFetch
-	 *
 	 * @return	void
 	 */
 	public function testGetListOfContractsNoFetch()
@@ -175,8 +167,6 @@ class ContratTest extends CommonClassTest
 	}
 
 	/**
-	 * testContratUpdate
-	 *
 	 * @param	Contrat		$localobject	Object contract
 	 * @return	int
 	 *
@@ -208,8 +198,6 @@ class ContratTest extends CommonClassTest
 	}
 
 	/**
-	 * testContratDelete
-	 *
 	 * @param	int		$id		Id of contract
 	 * @return	int
 	 *

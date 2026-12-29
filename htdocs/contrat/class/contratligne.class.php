@@ -322,8 +322,6 @@ class ContratLigne extends CommonObjectLine
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -397,7 +395,6 @@ class ContratLigne extends CommonObjectLine
 	}
 
 	/**
-	 * getTooltipContentArray
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @since v18
 	 * @return array<string,string>

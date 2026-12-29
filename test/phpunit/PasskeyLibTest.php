@@ -92,8 +92,6 @@ class PasskeyLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testPasskeyGetOriginAndRpId
-	 *
 	 * @return  void
 	 */
 	public function testPasskeyGetOriginAndRpId()
@@ -123,8 +121,6 @@ class PasskeyLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testPasskeyCheckClientOrigin
-	 *
 	 * @return  void
 	 */
 	public function testPasskeyCheckClientOrigin()
@@ -143,8 +139,6 @@ class PasskeyLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testPasskeyCheckSetup
-	 *
 	 * @return  void
 	 */
 	public function testPasskeyCheckSetup()
@@ -185,8 +179,6 @@ class PasskeyLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testPasskeyBase64UrlDecode
-	 *
 	 * @return  void
 	 */
 	public function testPasskeyBase64UrlDecode()
@@ -199,8 +191,6 @@ class PasskeyLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testPasskeyUserHasPasskey
-	 *
 	 * @return  void
 	 */
 	public function testPasskeyUserHasPasskey()
@@ -220,8 +210,6 @@ class PasskeyLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testLdapEvaluateAccountEntry
-	 *
 	 * @return  void
 	 */
 	public function testLdapEvaluateAccountEntry()
@@ -240,8 +228,6 @@ class PasskeyLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testPasskeyGetLoginEntity
-	 *
 	 * @return  void
 	 */
 	public function testPasskeyGetLoginEntity()
@@ -267,8 +253,6 @@ class PasskeyLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserPasskeyUpdateAfterLogin
-	 *
 	 * @return  void
 	 */
 	public function testUserPasskeyUpdateAfterLogin()

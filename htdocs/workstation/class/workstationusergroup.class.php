@@ -55,8 +55,6 @@ class WorkstationUserGroup extends CommonObject
 
 
 	/**
-	 * WorkstationUserGroup constructor.
-	 *
 	 * @param DoliDB    $db    Database connector
 	 */
 	public function __construct($db)

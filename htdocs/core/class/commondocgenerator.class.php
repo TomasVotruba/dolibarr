@@ -312,8 +312,6 @@ abstract class CommonDocGenerator
 	public $atleastonediscount;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -1435,8 +1433,6 @@ abstract class CommonDocGenerator
 	}
 
 	/**
-	 *   	Prepare Array Column Field
-	 *
 	 *   	@param	CommonObject	$object				common object
 	 *   	@param	Translate		$outputlangs		langs
 	 *      @param	int<0,1>		$hidedetails		Do not show line details

@@ -59,7 +59,6 @@ class ExpenseReportIk extends CommonObject
 	public $fk_range;
 
 	/**
-	 * Coef
 	 * @var double
 	 */
 	public $coef;
@@ -85,8 +84,6 @@ class ExpenseReportIk extends CommonObject
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB		$db      Database handler
 	 */
 	public function __construct(DoliDB $db)

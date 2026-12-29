@@ -79,8 +79,6 @@ class AccountancySystem extends CommonObject
 	public $label;
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db handler
 	 */
 	public function __construct($db)

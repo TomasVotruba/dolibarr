@@ -24,8 +24,6 @@
 require_once DOL_DOCUMENT_ROOT . '/core/lib/geturl.lib.php';
 
 /**
- * Class ToolCoffeeMaker
- *
  * Easter Egg tool to bridge Dolibarr MCP with local Home Assistant coffee configurations.
  */
 class ToolCoffeeMaker extends McpTool
@@ -44,8 +42,6 @@ class ToolCoffeeMaker extends McpTool
 	const COFFEE_INTENSITIES = array('mild', 'normal', 'strong');
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

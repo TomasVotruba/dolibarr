@@ -81,8 +81,6 @@ class FormAI extends Form
 	public $aicallfunctioncalled = false;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param	DoliDB	$db      Database handler
 	 */
 	public function __construct($db)

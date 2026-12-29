@@ -50,8 +50,6 @@ class doc_generic_delivery_odt extends ModelePDFDeliveryOrder
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

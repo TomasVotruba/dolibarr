@@ -43,8 +43,6 @@ class FormAdmin
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB|null      $db      Database handler
 	 */
 	public function __construct($db)

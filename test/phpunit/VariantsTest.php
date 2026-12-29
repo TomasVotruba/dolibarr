@@ -71,8 +71,6 @@ class VariantsTest extends CommonClassTest
 	private static $savvariantsenabled;
 
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -120,8 +118,6 @@ class VariantsTest extends CommonClassTest
 	}
 
 	/**
-	 * tearDownAfterClass
-	 *
 	 * @return void
 	 */
 	public static function tearDownAfterClass(): void

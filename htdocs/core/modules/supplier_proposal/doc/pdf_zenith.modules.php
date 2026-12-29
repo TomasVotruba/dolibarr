@@ -76,8 +76,6 @@ class pdf_zenith extends ModelePDFSupplierProposal
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param	DoliDB		$db      	Database handler
 	 */
 	public function __construct($db)

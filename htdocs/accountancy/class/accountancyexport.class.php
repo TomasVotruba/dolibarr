@@ -119,8 +119,6 @@ class AccountancyExport
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -2846,8 +2844,6 @@ class AccountancyExport
 	}
 
 	/**
-	 * trunc
-	 *
 	 * @param string	$str 	String
 	 * @param integer 	$size 	Data to trunc
 	 * @return string
@@ -2858,8 +2854,6 @@ class AccountancyExport
 	}
 
 	/**
-	 * toAnsi
-	 *
 	 * @param string	$str 		Original string to encode and optionally truncate
 	 * @param integer 	$size 		Truncate string after $size characters
 	 * @return string 				String encoded in Windows-1251 charset

@@ -42,8 +42,6 @@ $langs->load("main");
 
 
 /**
- * Class TargetTest
- *
  * @backupGlobals disabled
  * @backupStaticAttributes enabled
  * @remarks	backupGlobals must be disabled to have db,conf,user and lang not erased.
@@ -51,8 +49,6 @@ $langs->load("main");
 class TargetTest extends CommonClassTest
 {
 	/**
-	 * testTargetCreate
-	 *
 	 * @return int
 	 */
 	public function testTargetCreate()
@@ -74,8 +70,6 @@ class TargetTest extends CommonClassTest
 	}
 
 	/**
-	 * testTargetFetch
-	 *
 	 * @param   int	$id Id of object
 	 * @return  Target
 	 *
@@ -99,7 +93,6 @@ class TargetTest extends CommonClassTest
 	}
 
 	/**
-	 * testTargetUpdate
 	 * @param  Target $localobject Target
 	 * @return int
 	 *
@@ -124,8 +117,6 @@ class TargetTest extends CommonClassTest
 	}
 
 	/**
-	 * testTargetDelete
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	int
 	 *

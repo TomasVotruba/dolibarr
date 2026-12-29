@@ -79,8 +79,6 @@ class ExportExcel2007 extends ModeleExports
 
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param	    DoliDB	$db      Database handler
 	 */
 	public function __construct($db)
@@ -108,8 +106,6 @@ class ExportExcel2007 extends ModeleExports
 	}
 
 	/**
-	 * getDriverId
-	 *
 	 * @return string
 	 */
 	public function getDriverId()
@@ -118,8 +114,6 @@ class ExportExcel2007 extends ModeleExports
 	}
 
 	/**
-	 * getDriverLabel
-	 *
 	 * @return 	string			Return driver label
 	 */
 	public function getDriverLabel()
@@ -140,8 +134,6 @@ class ExportExcel2007 extends ModeleExports
 	}
 
 	/**
-	 * getDriverDesc
-	 *
 	 * @return string
 	 */
 	public function getDriverDesc()
@@ -150,8 +142,6 @@ class ExportExcel2007 extends ModeleExports
 	}
 
 	/**
-	 * getDriverExtension
-	 *
 	 * @return string
 	 */
 	public function getDriverExtension()
@@ -160,8 +150,6 @@ class ExportExcel2007 extends ModeleExports
 	}
 
 	/**
-	 * getDriverVersion
-	 *
 	 * @return string
 	 */
 	public function getDriverVersion()
@@ -170,8 +158,6 @@ class ExportExcel2007 extends ModeleExports
 	}
 
 	/**
-	 * getLibLabel
-	 *
 	 * @return string
 	 */
 	public function getLibLabel()
@@ -180,8 +166,6 @@ class ExportExcel2007 extends ModeleExports
 	}
 
 	/**
-	 * getLibVersion
-	 *
 	 * @return string
 	 */
 	public function getLibVersion()
@@ -238,8 +222,6 @@ class ExportExcel2007 extends ModeleExports
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 *  Write header
-	 *
 	 *  @param      Translate	$outputlangs        Object lang to translate values
 	 * 	@return		int								Return integer <0 if KO, >0 if OK
 	 */
@@ -419,8 +401,6 @@ class ExportExcel2007 extends ModeleExports
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 *	Write footer
-	 *
 	 * 	@param		Translate	$outputlangs	Output language object
 	 * 	@return		int							Return integer <0 if KO, >0 if OK
 	 */
@@ -520,8 +500,6 @@ class ExportExcel2007 extends ModeleExports
 	}
 
 	/**
-	 * Set border style
-	 *
 	 * @param string $thickness style \PhpOffice\PhpSpreadsheet\Style\Border
 	 * @param string $color     color \PhpOffice\PhpSpreadsheet\Style\Color
 	 * @return int 1 if ok
@@ -538,8 +516,6 @@ class ExportExcel2007 extends ModeleExports
 	}
 
 	/**
-	 * Set font style
-	 *
 	 * @param bool   $bold  true if bold
 	 * @param string $color color \PhpOffice\PhpSpreadsheet\Style\Color
 	 * @return int 1
@@ -566,7 +542,6 @@ class ExportExcel2007 extends ModeleExports
 	}
 
 	/**
-	 * Reset Style
 	 * @return int 1
 	 */
 	public function resetStyle()

@@ -85,8 +85,6 @@ print "Memory limit: ". ini_get('memory_limit')."\n";
 class SecurityTest extends CommonClassTest
 {
 	/**
-	 * testSetLang
-	 *
 	 * @return string
 	 */
 	public function testSetLang()
@@ -105,8 +103,6 @@ class SecurityTest extends CommonClassTest
 
 
 	/**
-	 * testDolEncryptDolDecrypt
-	 *
 	 * @return  void
 	 */
 	public function testDolEncryptDolDecrypt()
@@ -129,8 +125,6 @@ class SecurityTest extends CommonClassTest
 
 
 	/**
-	 * testSqlAndScriptInjectWithPHPUnit
-	 *
 	 * @return  void
 	 */
 	public function testSqlAndScriptInjectWithPHPUnit()
@@ -342,8 +336,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testEncodeDecode
-	 *
 	 * @return int
 	 */
 	public function testEncodeDecode()
@@ -382,8 +374,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolStringOnlyTheseHtmlTags
-	 *
 	 * @return int
 	 */
 	public function testDolStringOnlyTheseHtmlTags()
@@ -436,8 +426,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolStringOnlyTheseHtmlAttributes
-	 *
 	 * @return int
 	 */
 	public function testDolStringOnlyTheseHtmlAttributes()
@@ -474,8 +462,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolVerifyHash
-	 *
 	 * @return void
 	 */
 	public function testDolVerifyHash()
@@ -500,8 +486,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetRandomPassword
-	 *
 	 * @return int
 	 */
 	public function testGetRandomPassword()
@@ -544,8 +528,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testIsPasswordGenerationNoneForbidden
-	 *
 	 * @return void
 	 */
 	public function testIsPasswordGenerationNoneForbidden()
@@ -600,8 +582,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testGeneratedPasswordsFollowTheRules
-	 *
 	 * The 'standard' and 'Perso' generators must give a password that follows their rules, with the random_int() based picking
 	 *
 	 * @return void
@@ -635,8 +615,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testRestrictedArea
-	 *
 	 * @return void
 	 */
 	public function testRestrictedArea()
@@ -666,8 +644,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testCheckUserAccessToObjectBank
-	 *
 	 * @return void
 	 */
 	public function testCheckUserAccessToObjectBank()
@@ -701,8 +677,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testRestrictedAreaBank
-	 *
 	 * restrictedArea() accepts 'bank' (the module name given by fetchObjectByElement() for a bank account, used by the
 	 * ajax pages like ajaxtooltip.php) as an alias of 'banque': the right to check is banque->lire, nothing else.
 	 *
@@ -751,8 +725,6 @@ class SecurityTest extends CommonClassTest
 
 
 	/**
-	 * testCheckUserAccessToDocumentObject
-	 *
 	 * Non regression test: checkUserAccessToDocumentObject() must give to restrictedArea() the table of the object when it differs
 	 * from the modulepart (llx_socpeople for contact, llx_fichinter for ficheinter, llx_bom_bom for bom). If not, the check was done
 	 * on a table that does not exist, so the access to the documents was always refused.
@@ -845,8 +817,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolSanitizeUrl
-	 *
 	 * @return void
 	 */
 	public function testDolSanitizeUrl()
@@ -890,8 +860,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolSanitizeEmail
-	 *
 	 * @return void
 	 */
 	public function testDolSanitizeEmail()
@@ -920,8 +888,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolSanitizeFileName
-	 *
 	 * @return void
 	 */
 	public function testDolSanitizeFileName()
@@ -956,8 +922,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolEval
-	 *
 	 * @return void
 	 */
 	public function testDolEval()
@@ -1298,7 +1262,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolEvalSafe.
 	 * Same checks than testDolEval(), but with $dolibarr_main_use_dol_eval_safe = 2, so the string is never given to eval(),
 	 * then checks specific to DolSafeEval.
 	 *
@@ -1403,7 +1366,6 @@ class SecurityTest extends CommonClassTest
 
 
 	/**
-	 * testDolPrintHTMLAndDolPrintHtmlForAttribute.
 	 * This method include calls to dol_htmlwithnojs()
 	 *
 	 * @return int
@@ -1632,7 +1594,6 @@ class SecurityTest extends CommonClassTest
 
 
 	/**
-	 * testDolPrintHTML
 	 * This method include calls to dol_htmlwithnojs()
 	 *
 	 * @return int
@@ -1735,7 +1696,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolPrintHTMLForAttribute
 	 * This method include calls to dol_htmlwithnojs()
 	 *
 	 * @return int
@@ -1838,8 +1798,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolPrintTextForTextArea
-	 *
 	 * @return int
 	 */
 	public function testDolPrintTextForTextArea()
@@ -2051,8 +2009,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolTotp
-	 *
 	 * @return	int
 	 */
 	public function testDolTotp()
@@ -2106,8 +2062,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolTotpReserveAttempt
-	 *
 	 * @return	int
 	 */
 	public function testDolTotpReserveAttempt()
@@ -2164,8 +2118,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolTotpIsRequired
-	 *
 	 * @return	int
 	 */
 	public function testDolTotpIsRequired()
@@ -2222,7 +2174,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolTotpIsRequiredWithHook
 	 * A module can require a 2FA with the hook isTotpRequired, but can't remove the requirement of the setup.
 	 *
 	 * @return	int
@@ -2271,7 +2222,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolTotpIsAskedAfterAuthMode
 	 * A module can ask for the second step after its own login mode with the hook isTotpAskedAfterAuthMode, but can't remove it from the modes of Dolibarr.
 	 *
 	 * @return	int
@@ -2313,8 +2263,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolTotpEnrollmentUniqueAndDeletedWithUser
-	 *
 	 * @return	int
 	 */
 	public function testDolTotpEnrollmentUniqueAndDeletedWithUser()
@@ -2354,8 +2302,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testEncodeDecodeDbPassConfWithQuote
-	 *
 	 * A database password containing a single quote or a backslash must survive
 	 * encodedecode_dbpassconf() unchanged and keep conf.php valid PHP.
 	 *
@@ -2388,8 +2334,6 @@ class SecurityTest extends CommonClassTest
 	}
 
 	/**
-	 * testConfirmDeleteHandlersRequireConfirmation
-	 *
 	 * The confirm_delete handlers below must not delete on a single
 	 * request: they require the confirmation step (confirm == 'yes'),
 	 * as the other card pages do.

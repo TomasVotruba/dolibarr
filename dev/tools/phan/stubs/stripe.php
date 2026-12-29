@@ -975,8 +975,6 @@ namespace Stripe;
 class ApiRequestor
 {
 	/**
-	 * ApiRequestor constructor.
-	 *
 	 * @param null|string $apiKey
 	 * @param null|string $apiBase
 	 */
@@ -2179,8 +2177,6 @@ class Session extends \Stripe\ApiResource
 namespace Stripe;
 
 /**
- * Class Collection.
- *
  * @template TStripeObject of StripeObject
  * @template-implements \IteratorAggregate<TStripeObject>
  *
@@ -2954,8 +2950,6 @@ class CustomerCashBalanceTransaction extends \Stripe\ApiResource
 	const TYPE_UNAPPLIED_FROM_PAYMENT = 'unapplied_from_payment';
 }
 /**
- * Class Discount.
- *
  * @property null|string $checkout_session The Checkout session that this coupon is applied to, if it is applied to a particular session in payment mode. Will not be present for subscription mode.
  * @property \Stripe\Coupon $coupon Hash describing the coupon applied to create this discount.
  * @property string|\Stripe\Customer $customer The ID of the customer associated with this discount.
@@ -3068,8 +3062,6 @@ class EphemeralKey extends \Stripe\ApiResource
 	}
 }
 /**
- * Class ErrorObject.
- *
  * @property string $charge For card errors, the ID of the failed charge.
  * @property string $code For some errors that could be handled
  *    programmatically, a short string indicating the error code reported.
@@ -3735,16 +3727,12 @@ class CardException extends \Stripe\Exception\ApiErrorException
 	{
 	}
 	/**
-	 * Gets the decline code.
-	 *
 	 * @return null|string
 	 */
 	public function getDeclineCode()
 	{
 	}
 	/**
-	 * Sets the decline code.
-	 *
 	 * @param null|string $declineCode
 	 */
 	public function setDeclineCode($declineCode)
@@ -4279,8 +4267,6 @@ class CurlClient implements \Stripe\HttpClient\ClientInterface, \Stripe\HttpClie
 	protected $curlHandle;
 	protected $requestStatusCallback;
 	/**
-	 * CurlClient constructor.
-	 *
 	 * Pass in a callable to $defaultOptions that returns an array of CURLOPT_* values to start
 	 * off a request with, or an flat array with the same format used by curl_setopt_array() to
 	 * provide a static set of options. Note that many options are overridden later in the request
@@ -4946,8 +4932,6 @@ class Card extends \Stripe\ApiResource
 	use \Stripe\ApiOperations\Update;
 }
 /**
- * Class CardDetails.
- *
  * @property string $id
  * @property string $object
  * @property Card $card
@@ -5164,8 +5148,6 @@ abstract class OAuth
 	}
 }
 /**
- * Class OAuthErrorObject.
- *
  * @property string $error
  * @property string $error_description
  */
@@ -6073,8 +6055,6 @@ class ValueListItem extends \Stripe\ApiResource
 namespace Stripe;
 
 /**
- * Class RecipientTransfer.
- *
  * @property string $id
  * @property string $object
  * @property int $amount
@@ -6225,8 +6205,6 @@ class ReportType extends \Stripe\ApiResource
 namespace Stripe;
 
 /**
- * Class RequestTelemetry.
- *
  * Tracks client request telemetry
  */
 class RequestTelemetry
@@ -10512,8 +10490,6 @@ class QuoteService extends \Stripe\Service\AbstractService
 	{
 	}
 	/**
-	 * Finalizes the quote.
-	 *
 	 * @param string $id
 	 * @param null|array $params
 	 * @param null|array|\Stripe\Util\RequestOptions $opts
@@ -13682,8 +13658,6 @@ class Source extends \Stripe\ApiResource
 	}
 }
 /**
- * Class SourceTransaction.
- *
  * @property string $id
  * @property string $object
  * @property \Stripe\StripeObject $ach_credit_transfer

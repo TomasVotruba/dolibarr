@@ -96,8 +96,6 @@ class FormSetup
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 * @param ?Translate $outputLangs if needed can use another lang
 	 */
@@ -221,8 +219,6 @@ class FormSetup
 	}
 
 	/**
-	 * generateTableOutput
-	 *
 	 * @param 	bool 	$editMode 		True will display output on edit modECM
 	 * @param	bool	$hideTitle		True to hide the first title line
 	 * @param	string	$title			Title of first line
@@ -275,8 +271,6 @@ class FormSetup
 	}
 
 	/**
-	 * saveConfFromPost
-	 *
 	 * @param 	bool 		$noMessageInUpdate display event message on errors and success
 	 * @return	int|null    Return -1 if KO, 1 if OK, null if no items
 	 */
@@ -333,8 +327,6 @@ class FormSetup
 	}
 
 	/**
-	 * generateLineOutput
-	 *
 	 * @param 	FormSetupItem 	$item 		the setup item
 	 * @param 	bool 			$editMode 	Display as edit mod
 	 * @return 	string 						the html output for an setup item
@@ -552,8 +544,6 @@ class FormSetup
 	}
 
 	/**
-	 * getCurentItemMaxRank
-	 *
 	 * @param bool $cache To use cache or not
 	 * @return int
 	 */
@@ -721,8 +711,6 @@ class FormSetupItem
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param string	$confKey	the conf key used in database
 	 */
 	public function __construct($confKey)
@@ -917,8 +905,6 @@ class FormSetupItem
 	}
 
 	/**
-	 * generate input field
-	 *
 	 * @return bool|string
 	 */
 	public function generateInputField()
@@ -1087,8 +1073,6 @@ class FormSetupItem
 	}
 
 	/**
-	 * generate input field for textarea
-	 *
 	 * @return string
 	 */
 	public function generateInputFieldTextarea()
@@ -1100,8 +1084,6 @@ class FormSetupItem
 	}
 
 	/**
-	 * generate input field for html
-	 *
 	 * @return string
 	 */
 	public function generateInputFieldHtml()
@@ -1112,8 +1094,6 @@ class FormSetupItem
 	}
 
 	/**
-	 * generate input field for categories
-	 *
 	 * @return string
 	 */
 	public function generateInputFieldCategories()
@@ -1168,8 +1148,6 @@ class FormSetupItem
 
 
 	/**
-	 * generate input field for secure key
-	 *
 	 * @return string
 	 */
 	public function generateInputFieldSecureKey()
@@ -1195,8 +1173,6 @@ class FormSetupItem
 
 
 	/**
-	 * generate input field for a password
-	 *
 	 * @param   string  $type  			'dolibarr' (dolibarr password rules apply) or 'generic'
 	 * @param	int		$defaultmin		Min nb of chars
 	 * @param	int		$defaultmax		Max nb of chars
@@ -1237,8 +1213,6 @@ class FormSetupItem
 
 
 	/**
-	 * generateInputFieldMultiSelect
-	 *
 	 * @return string
 	 */
 	public function generateInputFieldMultiSelect()
@@ -1256,8 +1230,6 @@ class FormSetupItem
 	}
 
 	/**
-	 * generateInputFieldSelect
-	 *
 	 * @return string
 	 */
 	public function generateInputFieldSelect()
@@ -1346,8 +1318,6 @@ class FormSetupItem
 	}
 
 	/**
-	 * generateOutputField
-	 *
 	 * @return bool|string 		Generate the output html for this item
 	 */
 	public function generateOutputField()
@@ -1466,8 +1436,6 @@ class FormSetupItem
 
 
 	/**
-	 * generateOutputFieldMultiSelect
-	 *
 	 * @return string
 	 */
 	public function generateOutputFieldMultiSelect()
@@ -1489,8 +1457,6 @@ class FormSetupItem
 	}
 
 	/**
-	 * generateOutputFieldColor
-	 *
 	 * @return string
 	 */
 	public function generateOutputFieldColor()
@@ -1517,8 +1483,6 @@ class FormSetupItem
 		return $out;
 	}
 	/**
-	 * generateInputFieldColor
-	 *
 	 * @return string
 	 */
 	public function generateInputFieldColor()
@@ -1531,8 +1495,6 @@ class FormSetupItem
 	}
 
 	/**
-	 * generateOutputFieldSelect
-	 *
 	 * @return string
 	 */
 	public function generateOutputFieldSelect()
@@ -1546,8 +1508,6 @@ class FormSetupItem
 	}
 
 	/**
-	 * generateOutputFieldSelectUser
-	 *
 	 * @return string
 	 */
 	public function generateOutputFieldSelectUser()

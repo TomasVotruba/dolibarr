@@ -1045,8 +1045,6 @@ abstract class CommonObject
 	}
 
 	/**
-	 * setErrorsFromObject
-	 *
 	 * @param CommonObject|HookManager $object commonobject or HookManager
 	 * @return void
 	 */
@@ -1073,8 +1071,6 @@ abstract class CommonObject
 	}
 
 	/**
-	 * getTooltipContent
-	 *
 	 * @param array<string,mixed>	$params	params
 	 * @since v18
 	 * @return string
@@ -4083,8 +4079,6 @@ abstract class CommonObject
 	}
 
 	/**
-	 * 	Get children of line
-	 *
 	 * 	@param	int			$id				Id of parent line
 	 * 	@param	int<0,1001>	$includealltree	0 = 1st level child, 1 = All level child, 2-1001: internal use
 	 * 	@return	int[]						Array with list of children lines id
@@ -6074,8 +6068,6 @@ abstract class CommonObject
 
 
 	/**
-	 *	Set extra parameters
-	 *
 	 *	@return	int      Return integer <0 if KO, >0 if OK
 	 */
 	public function setExtraParameters()

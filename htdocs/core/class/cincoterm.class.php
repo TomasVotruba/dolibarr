@@ -54,8 +54,6 @@ class Cincoterm extends CommonDict
 	public $libelle = '';
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

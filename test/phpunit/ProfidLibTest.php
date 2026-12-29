@@ -72,8 +72,6 @@ if (! defined("NOLOGIN")) {
 class ProfidLibTest extends CommonClassTest
 {
 	/**
-	 * testIsValidLuhn
-	 *
 	 * @return void
 	 */
 	public function testIsValidLuhn()
@@ -88,8 +86,6 @@ class ProfidLibTest extends CommonClassTest
 
 
 	/**
-	 * testIsValidSiren
-	 *
 	 * @return void
 	 */
 	public function testIsValidSiren()
@@ -106,8 +102,6 @@ class ProfidLibTest extends CommonClassTest
 
 
 	/**
-	 * testIsValidSiret
-	 *
 	 * @return void
 	 */
 	public function testIsValidSiret()
@@ -125,8 +119,6 @@ class ProfidLibTest extends CommonClassTest
 
 
 	/**
-	 * testIsValidTinForPT
-	 *
 	 * @return void
 	 */
 	public function testIsValidTinForPT()
@@ -142,8 +134,6 @@ class ProfidLibTest extends CommonClassTest
 
 
 	/**
-	 * testIsValidTinForDZ
-	 *
 	 * @return void
 	 */
 	public function testIsValidTinForDZ()
@@ -159,8 +149,6 @@ class ProfidLibTest extends CommonClassTest
 
 
 	/**
-	 * testIsValidTinForBE
-	 *
 	 * @return void
 	 */
 	public function testIsValidTinForBE()
@@ -176,8 +164,6 @@ class ProfidLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testIsValidTinForES
-	 *
 	 * @return void
 	 */
 	public function testIsValidTinForES()
@@ -205,8 +191,6 @@ class ProfidLibTest extends CommonClassTest
 
 
 	/**
-	 * testIsProfIdWithoutSpace
-	 *
 	 * @return void
 	 */
 	public function testIsProfIdWithoutSpace()
@@ -223,8 +207,6 @@ class ProfidLibTest extends CommonClassTest
 
 
 	/**
-	 * testIsProfIdWithoutDot
-	 *
 	 * @return void
 	 */
 	public function testIsProfIdWithoutDot()

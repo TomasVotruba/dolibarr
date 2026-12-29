@@ -64,8 +64,6 @@ class DefaultController extends Controller
 	}
 
 	/**
-	 * Display
-	 *
 	 * @return	void
 	 */
 	public function display()

@@ -153,7 +153,6 @@ class PropaleLigne extends CommonObjectLine
 
 	public $fk_product_type;
 	/**
-	 * Product type.
 	 * @var int
 	 * @see Product::TYPE_PRODUCT, Product::TYPE_SERVICE
 	 */
@@ -300,7 +299,6 @@ class PropaleLigne extends CommonObjectLine
 	public $label;
 
 	/**
-	 * Product label
 	 * @var string
 	 */
 	public $product_label;
@@ -318,7 +316,6 @@ class PropaleLigne extends CommonObjectLine
 	public $product_tobatch;
 
 	/**
-	 * Product barcode
 	 * @var string
 	 */
 	public $product_barcode;

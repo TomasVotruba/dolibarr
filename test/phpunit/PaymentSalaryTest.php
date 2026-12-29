@@ -50,8 +50,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class PaymentSalaryTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -77,8 +75,6 @@ class PaymentSalaryTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentSalaryCreate
-	 *
 	 * Pay a freshly created salary in full, with closepaidcontrib=1: the salary must come back paid.
 	 *
 	 * @return int Id of the payment
@@ -121,8 +117,6 @@ class PaymentSalaryTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentSalaryFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	PaymentSalary
 	 *
@@ -149,8 +143,6 @@ class PaymentSalaryTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentSalaryFetchNotFound
-	 *
 	 * @return	void
 	 */
 	public function testPaymentSalaryFetchNotFound()
@@ -169,8 +161,6 @@ class PaymentSalaryTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentSalaryUpdate
-	 *
 	 * @param	PaymentSalary	$localobject	Salary payment
 	 * @return	PaymentSalary
 	 *
@@ -204,8 +194,6 @@ class PaymentSalaryTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentSalaryDelete
-	 *
 	 * @param	PaymentSalary	$localobject	Salary payment
 	 * @return	int
 	 *

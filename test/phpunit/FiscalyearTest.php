@@ -47,8 +47,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class FiscalyearTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -58,8 +56,6 @@ class FiscalyearTest extends CommonClassTest
 	}
 
 	/**
-	 * testFiscalyearCreate
-	 *
 	 * @return  int		Id of created object
 	 */
 	public function testFiscalyearCreate()
@@ -85,8 +81,6 @@ class FiscalyearTest extends CommonClassTest
 	}
 
 	/**
-	 * testFiscalyearCreateWithReversedDates
-	 *
 	 * @return  void
 	 */
 	public function testFiscalyearCreateWithReversedDates()
@@ -110,8 +104,6 @@ class FiscalyearTest extends CommonClassTest
 	}
 
 	/**
-	 * testFiscalyearUpdateWithReversedDates
-	 *
 	 * @param	int		$id		Id of object
 	 * @return  void
 	 *
@@ -152,8 +144,6 @@ class FiscalyearTest extends CommonClassTest
 	}
 
 	/**
-	 * testFiscalyearDelete
-	 *
 	 * @param	int		$id		Id of object
 	 * @return  void
 	 *

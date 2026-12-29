@@ -64,8 +64,6 @@ class AgendaLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testAgendaEventDayMinutes
-	 *
 	 * @return	void
 	 */
 	public function testAgendaEventDayMinutes()
@@ -107,8 +105,6 @@ class AgendaLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testAgendaEventDayMinutesUserTimezone
-	 *
 	 * The day is decided in the user timezone, not the server one.
 	 *
 	 * @return	void
@@ -136,8 +132,6 @@ class AgendaLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testAgendaBuildEventarrayExternalUser
-	 *
 	 * An external user sees the events of its own company without being one of its sales representatives.
 	 * An internal user without "Read all third parties" still needs to be one.
 	 *

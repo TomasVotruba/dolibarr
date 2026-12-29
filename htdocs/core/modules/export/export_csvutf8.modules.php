@@ -34,8 +34,6 @@ set_time_limit(0);
 class ExportCsvUtf8 extends ExportCsv
 {
 	/**
-	 *	Constructor
-	 *
 	 *	@param	    DoliDB	$db      Database handler
 	 */
 	public function __construct($db)

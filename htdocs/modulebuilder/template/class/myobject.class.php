@@ -249,8 +249,6 @@ class MyObject extends CommonObject
 	//END MODULEBUILDER LINES
 
 	/**
-	 * Constructor
-	 *
 	 * @param	DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -868,8 +866,6 @@ class MyObject extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
-	 *
 	 * @param	array<string,string> 	$params 	Params to construct tooltip data
 	 * @since 	v18
 	 * @return	array{optimize?:string,picto?:string,ref?:string}
@@ -1442,8 +1438,6 @@ class MyObjectLine extends CommonObjectLine
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param	DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

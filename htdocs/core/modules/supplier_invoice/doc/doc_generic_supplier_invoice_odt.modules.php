@@ -44,7 +44,6 @@ require_once DOL_DOCUMENT_ROOT.'/core/lib/doc.lib.php';
 class doc_generic_supplier_invoice_odt extends ModelePDFSuppliersInvoices
 {
 	/**
-	 * Issuer
 	 * @var Societe
 	 */
 	public $issuer;
@@ -56,8 +55,6 @@ class doc_generic_supplier_invoice_odt extends ModelePDFSuppliersInvoices
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

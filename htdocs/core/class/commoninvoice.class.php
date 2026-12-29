@@ -2632,13 +2632,11 @@ abstract class CommonInvoiceLine extends CommonObjectLine
 	public $product_type = 0;
 
 	/**
-	 * Product ref
 	 * @var string
 	 */
 	public $product_ref;
 
 	/**
-	 * Product label
 	 * @var string
 	 */
 	public $product_label;
@@ -2699,14 +2697,12 @@ abstract class CommonInvoiceLine extends CommonObjectLine
 	public $localtax2_tx;
 
 	/**
-	 * Local tax 1 type
 	 * @var int<0,6>		From 1 to 6, or 0 if not found
 	 * @see getLocalTaxesFromRate()
 	 */
 	public $localtax1_type;
 
 	/**
-	 * Local tax 2 type
 	 * @var int<0,6>		From 1 to 6, or 0 if not found
 	 * @see getLocalTaxesFromRate()
 	 */

@@ -49,8 +49,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class DateLibTzFranceTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -71,7 +69,6 @@ class DateLibTzFranceTest extends CommonClassTest
 
 
 	/**
-	 * testDolPrintDateTzFrance
 	 * Same than official testDolPrintDate but with parameter tzoutput that is false='tzserver'.
 	 * This test works only onto a server using TZ+1 Europe/Paris.
 	 *

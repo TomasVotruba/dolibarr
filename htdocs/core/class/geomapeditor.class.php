@@ -36,8 +36,6 @@ class GeoMapEditor
 	}
 
 	/**
-	 * getHtml
-	 *
 	 * @param string $htmlname htmlname
 	 * @param string $geojson  json of geometric objects
 	 * @param string $centroidjson  json of geometric center of object

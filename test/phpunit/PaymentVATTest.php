@@ -56,8 +56,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class PaymentVATTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -83,8 +81,6 @@ class PaymentVATTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentVATCreate
-	 *
 	 * Pay a freshly created VAT declaration in full, with closepaidvat=1: the declaration must come
 	 * back paid.
 	 *
@@ -126,8 +122,6 @@ class PaymentVATTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentVATFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	PaymentVAT
 	 *
@@ -154,8 +148,6 @@ class PaymentVATTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentVATFetchNotFound
-	 *
 	 * @return	void
 	 */
 	public function testPaymentVATFetchNotFound()
@@ -174,8 +166,6 @@ class PaymentVATTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentVATUpdate
-	 *
 	 * @param	PaymentVAT	$localobject	VAT payment
 	 * @return	PaymentVAT
 	 *
@@ -207,8 +197,6 @@ class PaymentVATTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentVATDelete
-	 *
 	 * @param	PaymentVAT	$localobject	VAT payment
 	 * @return	int
 	 *

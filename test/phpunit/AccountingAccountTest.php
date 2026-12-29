@@ -50,8 +50,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class AccountingAccountTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -61,8 +59,6 @@ class AccountingAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testAccountingAccountCreate
-	 *
 	 * @return  int		Id of created object
 	 */
 	public function testAccountingAccountCreate()
@@ -91,8 +87,6 @@ class AccountingAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testAccountingAccountFetch
-	 *
 	 * @param   int $id     Id accounting account
 	 * @return  AccountingAccount
 	 *
@@ -117,8 +111,6 @@ class AccountingAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testAccountingAccountUpdate
-	 *
 	 * @param	AccountingAccount		$localobject	AccountingAccount
 	 * @return	int							ID accounting account
 	 *
@@ -143,8 +135,6 @@ class AccountingAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testAccountingAccountDelete
-	 *
 	 * @param   int $id         Id of accounting account
 	 * @return  int				Result of delete
 	 *
@@ -170,7 +160,6 @@ class AccountingAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testAccountingAccountCheckUsageExpenseReport
 	 * An account bound to an expense report line must not be deleted.
 	 *
 	 * @return  void
@@ -207,8 +196,6 @@ class AccountingAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetCurrentPeriodOfFiscalYear
-	 *
 	 * @return  int				Result of delete
 	 *
 	 * @depends testAccountingAccountDelete

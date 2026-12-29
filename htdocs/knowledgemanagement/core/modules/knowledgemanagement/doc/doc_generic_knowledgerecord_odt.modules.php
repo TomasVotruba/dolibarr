@@ -50,8 +50,6 @@ class doc_generic_knowledgerecord_odt extends ModelePDFKnowledgeRecord
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

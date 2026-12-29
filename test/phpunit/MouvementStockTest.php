@@ -80,8 +80,6 @@ class MouvementStockTest extends CommonClassTest
 
 
 	/**
-	 * testMouvementCreate
-	 *
 	 * @return	MouvementStock
 	 */
 	public function testMouvementCreate()
@@ -213,8 +211,6 @@ class MouvementStockTest extends CommonClassTest
 	}
 
 	/**
-	 * testBatchLineRemovedWhenQtyIsNull
-	 *
 	 * @return	void
 	 */
 	public function testBatchLineRemovedWhenQtyIsNull()
@@ -265,8 +261,6 @@ class MouvementStockTest extends CommonClassTest
 	}
 
 	/**
-	 * testMouvementCheck
-	 *
 	 * @param	MouvementStock		$localobject	Movement object we created
 	 * @return	MouvementStock
 	 *
@@ -299,8 +293,6 @@ class MouvementStockTest extends CommonClassTest
 	}
 
 	/**
-	 * testCalculateBalanceForProductBefore
-	 *
 	 * @return	void
 	 */
 	public function testCalculateBalanceForProductBefore()

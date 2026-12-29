@@ -220,8 +220,6 @@ class Inventory extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -462,8 +460,6 @@ class Inventory extends CommonObject
 	}
 
 	/**
-	 * Set to Canceled
-	 *
 	 * @param  User $user      User that creates
 	 * @param  int 	$notrigger 0=launch triggers after, 1=disable triggers
 	 * @return int             Return integer <0 if KO, Id of created object if OK
@@ -1048,8 +1044,6 @@ class InventoryLine extends CommonObjectLine
 	public $pmp_expected;
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct($db)

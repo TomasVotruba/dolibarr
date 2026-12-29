@@ -88,8 +88,6 @@ class pdf_standard_asset extends ModelePDFAsset
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

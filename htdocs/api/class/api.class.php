@@ -49,8 +49,6 @@ class DolibarrApi
 	public $r;
 
 	/**
-	 * Constructor
-	 *
 	 * @param	DoliDB	$db		        Database handler
 	 * @param   string  $cachedir       Cache dir
 	 * @param   boolean $refreshCache   Update cache

@@ -35,8 +35,6 @@ require_once __DIR__."/AbstractRestAPITest.php";
 class RestAPIThirdpartyTest extends AbstractRestAPITest
 {
 	/**
-	 * testRestGetThirdparty
-	 *
 	 * Get a non existing thirdparty, then create one and get it back.
 	 *
 	 * @return void
@@ -79,8 +77,6 @@ class RestAPIThirdpartyTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCreateThirdparty
-	 *
 	 * Create a thirdparty with a missing mandatory field, then create it, update it and delete it.
 	 *
 	 * @return void
@@ -149,8 +145,6 @@ class RestAPIThirdpartyTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestGetThirdpartyByEmail
-	 *
 	 * Get a thirdparty by a unique email, then by an unknown email.
 	 *
 	 * @return	void
@@ -197,8 +191,6 @@ class RestAPIThirdpartyTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestThirdpartyCategories
-	 *
 	 * Link a customer category to a thirdparty, unlink it, then check the errors
 	 * for an unknown category and an unknown thirdparty.
 	 *
@@ -260,8 +252,6 @@ class RestAPIThirdpartyTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestListThirdpartiesByCategory
-	 *
 	 * Filter the list by category without mode: a thirdparty linked to the category
 	 * must be returned once, whatever the number of links to supplier categories.
 	 *

@@ -330,8 +330,6 @@ class SupplierProposal extends CommonObject
 
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param      DoliDB	$db         Database handler
 	 *	@param      int		$socid		Id third party
 	 *	@param      int		$supplier_proposalid   Id supplier_proposal
@@ -1803,8 +1801,6 @@ class SupplierProposal extends CommonObject
 	}
 
 	/**
-	 *	Set delivery date
-	 *
 	 *	@param      User 		$user        		Object user that modify
 	 *	@param      int			$delivery_date     Delivery date
 	 *	@return     int         					Return integer <0 if ko, >0 if ok
@@ -2032,8 +2028,6 @@ class SupplierProposal extends CommonObject
 	}
 
 	/**
-	 *	Create Price Fournisseur
-	 *
 	 *	@param		SupplierProposalLine	$product	Line of the price request with the price to save
 	 *	@param      User				$user		Object user
 	 *	@return     int								Return integer <0 if KO, >0 if OK
@@ -2706,7 +2700,6 @@ class SupplierProposal extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @since v18
 	 * @return array{picto?:string,ref?:string,refsupplier?:string,label?:string,date?:string,date_echeance?:string,amountht?:string,total_ht?:string,totaltva?:string,amountlt1?:string,amountlt2?:string,amountrevenustamp?:string,totalttc?:string}|array{optimize:string}
@@ -3176,7 +3169,6 @@ class SupplierProposalLine extends CommonObjectLine
 	 */
 	public $fk_product_type;
 	/**
-	 * Product type
 	 * @var int
 	 * @see Product::TYPE_PRODUCT, Product::TYPE_SERVICE
 	 */
@@ -3287,7 +3279,6 @@ class SupplierProposalLine extends CommonObjectLine
 	public $libelle;
 
 	/**
-	 *  Product label
 	 * @var string
 	 */
 	public $product_label;

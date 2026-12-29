@@ -47,8 +47,6 @@ class doc_generic_usergroup_odt extends ModelePDFUserGroup
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

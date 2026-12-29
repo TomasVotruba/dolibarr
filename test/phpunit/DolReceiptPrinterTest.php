@@ -94,8 +94,6 @@ class DolReceiptPrinterTest extends CommonClassTest
 	}
 
 	/**
-	 * testSendToPrinterTagWithoutText
-	 *
 	 * A tag directly followed by another tag has no text, so no 'value' key once the template is parsed.
 	 * It must print nothing and let the ticket go on, instead of sending null to the printer library.
 	 *

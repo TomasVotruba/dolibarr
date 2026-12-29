@@ -49,8 +49,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class CronjobTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -76,8 +74,6 @@ class CronjobTest extends CommonClassTest
 	}
 
 	/**
-	 * testCronjobCreate
-	 *
 	 * @return int
 	 */
 	public function testCronjobCreate()
@@ -107,8 +103,6 @@ class CronjobTest extends CommonClassTest
 	}
 
 	/**
-	 * testCronjobFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	Cronjob
 	 *
@@ -138,8 +132,6 @@ class CronjobTest extends CommonClassTest
 	}
 
 	/**
-	 * testCronjobUpdate
-	 *
 	 * @param	Cronjob	$localobject	Cron job
 	 * @return	Cronjob
 	 *
@@ -169,8 +161,6 @@ class CronjobTest extends CommonClassTest
 	}
 
 	/**
-	 * testCronjobDelete
-	 *
 	 * @param	Cronjob	$localobject	Cron job
 	 * @return	int
 	 *

@@ -47,8 +47,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class AccountancyCategoryTest extends CommonClassTest
 {
 	/**
-	 * testIsValidAccountRange
-	 *
 	 * @return	void
 	 */
 	public function testIsValidAccountRange()
@@ -68,8 +66,6 @@ class AccountancyCategoryTest extends CommonClassTest
 	}
 
 	/**
-	 * testIsAccountInRange
-	 *
 	 * @return	void
 	 */
 	public function testIsAccountInRange()

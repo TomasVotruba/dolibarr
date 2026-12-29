@@ -52,8 +52,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class HolidayTest extends CommonClassTest
 {
 	/**
-	 * testHolidayCreate
-	 *
 	 * @return	int
 	 */
 	public function testHolidayCreate()
@@ -75,8 +73,6 @@ class HolidayTest extends CommonClassTest
 	}
 
 	/**
-	 * testHolidayFetch
-	 *
 	 * @param	int		$id		Id of Holiday
 	 * @return	int
 	 * @depends	testHolidayCreate
@@ -100,8 +96,6 @@ class HolidayTest extends CommonClassTest
 	}
 
 	/**
-	 * testHolidayUpdate
-	 *
 	 * @param	Holiday		$localobject	Holiday
 	 * @return	int
 	 *
@@ -162,8 +156,6 @@ class HolidayTest extends CommonClassTest
 	}
 
 	/**
-	 * testHolidayOther
-	 *
 	 * @param	Holiday		$localobject		Holiday
 	 * @return	void
 	 *
@@ -194,8 +186,6 @@ class HolidayTest extends CommonClassTest
 	}
 
 	/**
-	 * testHolidayDelete
-	 *
 	 * @param	int		$id		Id of Holiday
 	 * @return	void
 	 *
@@ -221,8 +211,6 @@ class HolidayTest extends CommonClassTest
 	}
 
 	/**
-	 * testVerifDateHolidayCP
-	 *
 	 * @return void
 	 */
 	public function testVerifDateHolidayCP()
@@ -287,8 +275,6 @@ class HolidayTest extends CommonClassTest
 	}
 
 	/**
-	 * testUpdateBalance
-	 *
 	 * @return void
 	 */
 	public function testUpdateBalance()
@@ -303,8 +289,6 @@ class HolidayTest extends CommonClassTest
 	}
 
 	/**
-	 * testHolidayValidate
-	 *
 	 * @return void
 	 */
 	public function testHolidayValidate()

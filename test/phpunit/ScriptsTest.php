@@ -81,8 +81,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class ScriptsTest extends CommonClassTest
 {
 	/**
-	 * testBank
-	 *
 	 * @return string
 	 */
 	public function testBank()
@@ -110,8 +108,6 @@ class ScriptsTest extends CommonClassTest
 	}
 
 	/**
-	 * testCompany
-	 *
 	 * @depends	testBank
 	 * @return string
 	 */
@@ -139,8 +135,6 @@ class ScriptsTest extends CommonClassTest
 	}
 
 	/**
-	 * testContracts
-	 *
 	 * @depends	testCompany
 	 * @return string
 	 */
@@ -180,8 +174,6 @@ class ScriptsTest extends CommonClassTest
 	}
 
 	/**
-	 * testInvoices
-	 *
 	 * @depends	testContracts
 	 * @return string
 	 */

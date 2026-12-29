@@ -46,8 +46,6 @@ class doc_generic_ticket_odt extends ModelePDFTicket
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -428,8 +426,6 @@ class doc_generic_ticket_odt extends ModelePDFTicket
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * get substitution array for object
-	 *
 	 * @param CommonObject  $object         user
 	 * @param Translate     $outputlangs    translation object
 	 * @param string        $array_key      key for array

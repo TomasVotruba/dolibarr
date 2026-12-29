@@ -43,8 +43,6 @@ class pdf_standard_member extends CommonStickerGenerator
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

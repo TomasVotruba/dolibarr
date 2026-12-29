@@ -39,8 +39,6 @@ class box_shipments extends ModeleBoxes
 	public $depends = array("expedition");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

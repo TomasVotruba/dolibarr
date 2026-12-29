@@ -174,8 +174,6 @@ class DolSafeEval
 	}
 
 	/**
-	 * Constructor
-	 *
 	 * @param	string[]|null	$restrict	Names of functions and methods that are allowed (value of $dolibarr_main_restrict_eval_methods
 	 * 										as an array), or null to use the default allowlists.
 	 */

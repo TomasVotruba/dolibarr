@@ -203,8 +203,6 @@ class MoLine extends CommonObjectLine
 	public $fk_bom_child;
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

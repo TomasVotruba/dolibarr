@@ -207,8 +207,6 @@ class AiMcpSchemaTest extends CommonClassTest
 	}
 
 	/**
-	 * testCheckArgumentTypes
-	 *
 	 * @return void
 	 */
 	public function testCheckArgumentTypes()

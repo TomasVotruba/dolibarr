@@ -85,8 +85,6 @@ class Ccountry extends CommonDict
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -359,8 +357,6 @@ class CcountryExtended extends Ccountry
 	public $regions;
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

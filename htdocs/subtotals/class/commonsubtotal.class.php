@@ -22,9 +22,6 @@
 
 
 /**
- *
- * Trait CommonSubtotal
- *
  * Add subtotals lines
  */
 trait CommonSubtotal

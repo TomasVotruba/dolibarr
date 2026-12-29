@@ -40,8 +40,6 @@ class InterfaceNotification extends DolibarrTriggers
 	public $listofmanagedevents = array();
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct($db)

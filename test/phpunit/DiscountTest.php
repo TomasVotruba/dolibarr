@@ -54,8 +54,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class DiscountTest extends CommonClassTest
 {
 	/**
-	 * testDiscountCreate
-	 *
 	 * @return	int
 	 */
 	public function testDiscountCreate()
@@ -85,8 +83,6 @@ class DiscountTest extends CommonClassTest
 	}
 
 	/**
-	 * testDiscountFetch
-	 *
 	 * @param	int	$id		Id of discount
 	 * @return	int
 	 *
@@ -111,8 +107,6 @@ class DiscountTest extends CommonClassTest
 	}
 
 	/**
-	 * testDiscountDelete
-	 *
 	 * @param	int		$id		Id of discount
 	 * @return	int
 	 *
@@ -212,8 +206,6 @@ class DiscountTest extends CommonClassTest
 	}
 
 	/**
-	 * testDiscountSplitKeepsMulticurrencyAmounts
-	 *
 	 * Split a stored discount as remx.php does (fetch, splitAmount, create) and check the amounts in currency of the two parts.
 	 *
 	 * @return	void
@@ -315,8 +307,6 @@ class DiscountTest extends CommonClassTest
 	}
 
 	/**
-	 * testDiscountScenarioSetRemise
-	 *
 	 * test the scenario of function set_remise_exept of class Societe
 	 *
 	 * @return	int

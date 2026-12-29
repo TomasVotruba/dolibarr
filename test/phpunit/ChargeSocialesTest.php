@@ -49,8 +49,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class ChargeSocialesTest extends CommonClassTest
 {
 	/**
-	 * testChargeSocialesCreate
-	 *
 	 * @return	void
 	 */
 	public function testChargeSocialesCreate()
@@ -71,8 +69,6 @@ class ChargeSocialesTest extends CommonClassTest
 	}
 
 	/**
-	 * testChargeSocialesFetch
-	 *
 	 * @param	int		$id		Id of social contribution
 	 * @return	void
 	 *
@@ -96,8 +92,6 @@ class ChargeSocialesTest extends CommonClassTest
 	}
 
 	/**
-	 * testChargeSocialesValid
-	 *
 	 * @param	ChargeSociales		$localobject	Social contribution
 	 * @return	void
 	 *
@@ -120,8 +114,6 @@ class ChargeSocialesTest extends CommonClassTest
 	}
 
 	/**
-	 * testChargeSocialesOther
-	 *
 	 * @param	ChargeSociales	$localobject		Social contribution
 	 * @return	void
 	 *
@@ -148,8 +140,6 @@ class ChargeSocialesTest extends CommonClassTest
 	}
 
 	/**
-	 * testChargeSocialesDelete
-	 *
 	 * @param	int		$id			Social contribution
 	 * @return 	void
 	 *

@@ -79,8 +79,6 @@ class pdf_eagle_proforma extends ModelePDFStockTransfer
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

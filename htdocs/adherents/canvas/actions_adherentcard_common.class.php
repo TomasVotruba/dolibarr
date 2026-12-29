@@ -71,8 +71,6 @@ abstract class ActionsAdherentCardCommon
 
 
 	/**
-	 *  Get object
-	 *
 	 *  @param	int		$id		Object id
 	 *  @return	Adherent		Object loaded
 	 */

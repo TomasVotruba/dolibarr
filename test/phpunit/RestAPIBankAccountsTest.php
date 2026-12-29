@@ -35,8 +35,6 @@ require_once __DIR__."/AbstractRestAPITest.php";
 class RestAPIBankAccountsTest extends AbstractRestAPITest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -158,8 +156,6 @@ class RestAPIBankAccountsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestBankAccountReconcile
-	 *
 	 * @return array{account:int,other:int,lines:int[],otherline:int}
 	 */
 	public function testRestBankAccountReconcile()
@@ -189,8 +185,6 @@ class RestAPIBankAccountsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestBankAccountReconcileOtherAccount
-	 *
 	 * @depends testRestBankAccountReconcile
 	 *
 	 * @param array{account:int,other:int,lines:int[],otherline:int} $ids Ids created by the previous test
@@ -215,8 +209,6 @@ class RestAPIBankAccountsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestBankAccountReconcileOtherStatement
-	 *
 	 * @depends testRestBankAccountReconcileOtherAccount
 	 *
 	 * @param array{account:int,other:int,lines:int[],otherline:int} $ids Ids created by the previous test
@@ -236,8 +228,6 @@ class RestAPIBankAccountsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestBankAccountReconcileCategory
-	 *
 	 * @depends testRestBankAccountReconcileOtherStatement
 	 *
 	 * @param array{account:int,other:int,lines:int[],otherline:int} $ids Ids created by the previous test
@@ -267,8 +257,6 @@ class RestAPIBankAccountsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestBankAccountIdZero
-	 *
 	 * An account or a line with id 0 does not exist: every route must answer 404, as for any unknown id,
 	 * except GET /bankaccounts/0 that returns a specimen record, like the other API objects with id 0.
 	 * An existing line is used with the account 0, and an existing account with the line 0, so that the
@@ -312,8 +300,6 @@ class RestAPIBankAccountsTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestBankAccountDuplicateRef
-	 *
 	 * @return void
 	 */
 	public function testRestBankAccountDuplicateRef()

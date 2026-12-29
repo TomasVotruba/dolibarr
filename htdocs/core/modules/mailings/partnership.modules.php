@@ -61,8 +61,6 @@ class mailing_partnership extends MailingTargets
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

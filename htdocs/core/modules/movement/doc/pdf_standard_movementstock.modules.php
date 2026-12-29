@@ -92,8 +92,6 @@ class pdf_standard_movementstock extends ModelePDFMovement
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

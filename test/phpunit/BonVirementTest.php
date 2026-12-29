@@ -91,8 +91,6 @@ class BonVirementTest extends CommonClassTest
 	private $savedConstants = array();
 
 	/**
-	 * setUpBeforeClass
-	 *
 	 * Creates shared fixtures for all tests in this class:
 	 *   - COMPANY_A and COMPANY_B (French supplier third parties)
 	 *   - Two bank accounts per company (one default, one specific)
@@ -226,8 +224,6 @@ class BonVirementTest extends CommonClassTest
 	}
 
 	/**
-	 * testBonVirementCreate
-	 *
 	 * Non-regression test: verifies that create() in simulation mode
 	 * with no pending payment requests returns 0 (no requests processed, no error).
 	 *
@@ -251,8 +247,6 @@ class BonVirementTest extends CommonClassTest
 	}
 
 	/**
-	 * testTwoSuppliersSpecificRib
-	 *
 	 * Verifies that when two different suppliers each have one invoice with a
 	 * specific bank account forced in the bank transfer request, the generated
 	 * SEPA file contains the forced IBAN for each transaction (not the
@@ -306,8 +300,6 @@ class BonVirementTest extends CommonClassTest
 	}
 
 	/**
-	 * testTwoSuppliersDefaultRib
-	 *
 	 * Verifies that when two different suppliers each have one invoice with no
 	 * forced bank account in the bank transfer request (fk_societe_rib IS NULL),
 	 * the generated SEPA file contains each supplier's default IBAN (default_rib=1).
@@ -365,8 +357,6 @@ class BonVirementTest extends CommonClassTest
 	}
 
 	/**
-	 * testTwoSuppliersDefaultRibFilteredToFirst
-	 *
 	 * Verifies that when $dids is limited to only the first payment request,
 	 * only COMPANY_A's invoice appears in the SEPA file (even though a second
 	 * request exists in the database for COMPANY_B.)
@@ -418,8 +408,6 @@ class BonVirementTest extends CommonClassTest
 	}
 
 	/**
-	 * testOneSupplierTwoRibs
-	 *
 	 * Verifies that for the same supplier with two invoices, the bank account
 	 * selection is correct based on whether a specific account is forced:
 	 *   - A request with a forced bank account uses that specific IBAN.
@@ -476,8 +464,6 @@ class BonVirementTest extends CommonClassTest
 	}
 
 	/**
-	 * testOneSupplierTwoRibsSpecificOnly
-	 *
 	 * Verifies that when $dids contains only the request with the specific bank
 	 * account, only that invoice appears in the SEPA file (even though a second
 	 * request using the default RIB exists in the database.)
@@ -530,8 +516,6 @@ class BonVirementTest extends CommonClassTest
 	}
 
 	/**
-	 * testMixedOrderFourInvoices
-	 *
 	 * Verifies that bank account assignment remains correct when bank transfer
 	 * requests from two suppliers are interleaved (A1, B1, A2, B2).
 	 * The test guards against cross-contamination between suppliers or between
@@ -592,8 +576,6 @@ class BonVirementTest extends CommonClassTest
 	}
 
 	/**
-	 * testGenerateWithSepaSchemaVersion9
-	 *
 	 * With PAYMENTBYBANKTRANSFER_SEPA_SCHEMA_VERSION=9 the file is a pain.001.001.09 that passes the ISO and the
 	 * Swiss SPS schemas, a long street continues on a second AdrLine and an invoice paid to a QR-IBAN carries its
 	 * QR reference.
@@ -647,8 +629,6 @@ class BonVirementTest extends CommonClassTest
 	}
 
 	/**
-	 * testVersion9RefusesIncompleteAddress
-	 *
 	 * pain.001.001.09 needs the town and the country of every party: the order is not created and the error
 	 * links to the edit page of the supplier to complete.
 	 *
@@ -676,8 +656,6 @@ class BonVirementTest extends CommonClassTest
 	}
 
 	/**
-	 * testQRIBANNeedsQRReference
-	 *
 	 * A QR-IBAN only accepts payments with a QR reference, whatever the file format.
 	 *
 	 * @return void

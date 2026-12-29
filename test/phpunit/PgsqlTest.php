@@ -55,8 +55,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class PgsqlTest extends CommonClassTest
 {
 	/**
-	 * testConvertSQLFromMysql
-	 *
 	 * @return	int
 	 */
 	public function testConvertSQLFromMysql()

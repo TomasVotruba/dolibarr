@@ -78,7 +78,6 @@ class WebPortalTheme
 
 
 	/**
-	 * Constructor
 	 * @param	bool	$init	Init theme properties
 	 */
 	public function __construct($init = true)

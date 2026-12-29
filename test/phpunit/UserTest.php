@@ -51,8 +51,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class UserTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -70,8 +68,6 @@ class UserTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserCreate
-	 *
 	 * @return  void
 	 */
 	public function testUserCreate()
@@ -94,8 +90,6 @@ class UserTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserFetch
-	 *
 	 * @param   int $id             Id of user
 	 * @return  void
 	 * @depends testUserCreate
@@ -118,8 +112,6 @@ class UserTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserUpdate
-	 *
 	 * @param   User  $localobject     User
 	 * @return  void
 	 * @depends testUserFetch
@@ -180,8 +172,6 @@ class UserTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserUpdateEmptyGeneralAccount
-	 *
 	 * The empty option of the select of accounting accounts posts '-1'. It must be stored as an empty general account.
 	 *
 	 * @param   User  $localobject     User
@@ -220,8 +210,6 @@ class UserTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserDisable
-	 *
 	 * @param   User  $localobject     User
 	 * @return  void
 	 * @depends testUserUpdate
@@ -244,8 +232,6 @@ class UserTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserOther
-	 *
 	 * @param   User  $localobject     User
 	 * @return  void
 	 * @depends testUserDisable
@@ -272,7 +258,6 @@ class UserTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserHasRight
 	 * @param	User  $localobject		 User
 	 * @return  User  $localobject		 User
 	 * @depends testUserOther
@@ -302,8 +287,6 @@ class UserTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserSetPassword
-	 *
 	 * @param   User  $localobject     User
 	 * @return  void
 	 * @depends testUserHasRight
@@ -415,8 +398,6 @@ class UserTest extends CommonClassTest
 
 
 	/**
-	 * testUserDelete
-	 *
 	 * @param   int  $id      User id
 	 * @return  void
 	 * @depends testUserSetPassword
@@ -440,8 +421,6 @@ class UserTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserUpdateRemovesRedundantClearPassword
-	 *
 	 * A clear password left in database is removed by update() when the encryption of passwords
 	 * is enabled and it matches the encrypted password, and only then.
 	 *
@@ -513,8 +492,6 @@ class UserTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserAddPermission
-	 *
 	 * @param   int  $id      User id
 	 * @return  void
 	 * @depends testUserDelete

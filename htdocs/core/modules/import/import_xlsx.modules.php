@@ -112,8 +112,6 @@ class ImportXlsx extends ModeleImports
 
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param	DoliDB		$db				Database handler
 	 *	@param	string		$datatoimport	String code describing import set (ex: 'societe_1')
 	 */

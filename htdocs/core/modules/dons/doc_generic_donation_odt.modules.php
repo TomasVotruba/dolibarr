@@ -51,8 +51,6 @@ class doc_generic_donation_odt extends ModeleDon
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

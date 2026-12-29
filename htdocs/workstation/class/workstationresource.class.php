@@ -56,8 +56,6 @@ class WorkstationResource extends CommonObject
 
 
 	/**
-	 * WorkstationResource constructor.
-	 *
 	 * @param DoliDB    $db    Database connector
 	 */
 	public function __construct($db)

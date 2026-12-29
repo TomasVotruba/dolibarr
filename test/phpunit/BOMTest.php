@@ -51,8 +51,6 @@ $langs->load("main");
 class BOMTest extends CommonClassTest
 {
 	/**
-	 * testBOMCreate
-	 *
 	 * @return int
 	 */
 	public function testBOMCreate()
@@ -74,8 +72,6 @@ class BOMTest extends CommonClassTest
 	}
 
 	/**
-	 * testBOMDelete
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	void
 	 *

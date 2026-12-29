@@ -62,8 +62,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class DAVLibTest extends CommonClassTest
 {
 	/**
-	 * testDavAdminPrepareHead
-	 *
 	 * @return	void
 	 */
 	public function testDavAdminPrepareHead()
@@ -106,8 +104,6 @@ class DAVLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testCdavConstants
-	 *
 	 * @return	void
 	 */
 	public function testCdavConstants()
@@ -138,7 +134,6 @@ class DAVLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testCdavUriKeyGeneration
 	 * Test that CDAV_URI_KEY is generated correctly from different HTTP_HOST values
 	 *
 	 * @return	void
@@ -179,7 +174,6 @@ class DAVLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testCdavContactTag
 	 * Test CDAV_CONTACT_TAG constant values
 	 *
 	 * @return	void
@@ -207,7 +201,6 @@ class DAVLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDavAdminPrepareHeadStructure
 	 * Test the structure of dav_admin_prepare_head return value in detail
 	 *
 	 * @return	void

@@ -49,8 +49,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class FormAdminTest extends CommonClassTest
 {
 	/**
-	 * testSelectPaperFormat
-	 *
 	 * @return int
 	 */
 	public function testSelectPaperFormat()

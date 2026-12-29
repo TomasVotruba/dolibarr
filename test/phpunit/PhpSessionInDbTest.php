@@ -92,8 +92,6 @@ class PhpSessionInDbTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolSessionsLimitForUser
-	 *
 	 * @return	void
 	 */
 	public function testDolSessionsLimitForUser()

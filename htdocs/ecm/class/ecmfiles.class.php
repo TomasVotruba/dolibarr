@@ -192,8 +192,6 @@ class EcmFiles extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -962,8 +960,6 @@ class EcmFiles extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
-	 *
 	 * @param 	array<string,mixed> 	$params 		params to construct tooltip data
 	 * @return 	array{picto?:string,ref?:string,gen_or_upload?:string}|array{optimize:string}
 	 * @since v21

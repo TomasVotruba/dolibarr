@@ -255,8 +255,6 @@ class ModeleImports
 	}
 
 	/**
-	 * getDriverId
-	 *
 	 * @return string		Code of driver
 	 */
 	public function getDriverId()
@@ -265,8 +263,6 @@ class ModeleImports
 	}
 
 	/**
-	 *	getDriverLabel
-	 *
 	 *	@return string	Label
 	 */
 	public function getDriverLabel()
@@ -275,8 +271,6 @@ class ModeleImports
 	}
 
 	/**
-	 *	getDriverDesc
-	 *
 	 *	@return string	Description
 	 */
 	public function getDriverDesc()
@@ -285,8 +279,6 @@ class ModeleImports
 	}
 
 	/**
-	 * getDriverExtension
-	 *
 	 * @return string	Driver suffix
 	 */
 	public function getDriverExtension()
@@ -295,8 +287,6 @@ class ModeleImports
 	}
 
 	/**
-	 *	getDriverVersion
-	 *
 	 *	@return string	Driver version
 	 */
 	public function getDriverVersion()
@@ -315,8 +305,6 @@ class ModeleImports
 	}
 
 	/**
-	 * getLibVersion
-	 *
 	 *	@return string	Version of external lib
 	 */
 	public function getLibVersion()

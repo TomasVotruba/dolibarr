@@ -107,8 +107,6 @@ class LangTest extends CommonClassTest
 	}
 
 	/**
-	 * testTransWithHTMLInParam
-	 *
 	 * @return 	void
 	 */
 	public function testTransWithHTMLInParam(): void
@@ -142,8 +140,6 @@ class LangTest extends CommonClassTest
 	}
 
 	/**
-	 * testTransWithPercent
-	 *
 	 * @return 	void
 	 */
 	public function testTransWithPercent(): void
@@ -180,8 +176,6 @@ class LangTest extends CommonClassTest
 	}
 
 	/**
-	 * testLang
-	 *
 	 * @return 	void
 	 * @depends testTransWithHTMLInParam
 	 */
@@ -303,8 +297,6 @@ class LangTest extends CommonClassTest
 
 
 	/**
-	 * testTrans
-	 *
 	 * @return void
 	 */
 	public function testTrans(): void

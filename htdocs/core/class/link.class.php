@@ -86,8 +86,6 @@ class Link extends CommonObject
 	public $share_pass;
 
 	/**
-	 *    Constructor
-	 *
 	 *    @param	DoliDB		$db		Database handler
 	 */
 	public function __construct($db)

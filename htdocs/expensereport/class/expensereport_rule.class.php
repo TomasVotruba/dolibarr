@@ -59,7 +59,6 @@ class ExpenseReportRule extends CommonObject
 	public $datee;
 
 	/**
-	 * amount
 	 * @var double
 	 */
 	public $amount;
@@ -101,7 +100,6 @@ class ExpenseReportRule extends CommonObject
 	public $is_for_all;
 
 	/**
-	 * entity
 	 * @var int
 	 */
 	public $entity;
@@ -128,8 +126,6 @@ class ExpenseReportRule extends CommonObject
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB		$db      Database handler
 	 */
 	public function __construct(DoliDB $db)

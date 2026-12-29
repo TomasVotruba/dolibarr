@@ -42,8 +42,6 @@ $langs->load("main");
 
 
 /**
- * Class MyObjectTest
- *
  * @backupGlobals disabled
  * @backupStaticAttributes enabled
  * @remarks	backupGlobals must be disabled to have db,conf,user and lang not erased.
@@ -74,7 +72,6 @@ class MyObjectTest extends PHPUnit\Framework\TestCase  // @phan-suppress-current
 	protected $savmysoc;
 
 	/**
-	 * Constructor
 	 * We save global variables into local variables
 	 *
 	 * @param 	string	$name		Name
@@ -174,8 +171,6 @@ class MyObjectTest extends PHPUnit\Framework\TestCase  // @phan-suppress-current
 	}
 
 	/**
-	 * testMyObjectCreate
-	 *
 	 * @return int
 	 * @phan-suppress PhanUndeclaredMethod
 	 */
@@ -199,8 +194,6 @@ class MyObjectTest extends PHPUnit\Framework\TestCase  // @phan-suppress-current
 	}
 
 	/**
-	 * testMyObjectDelete
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	int
 	 *

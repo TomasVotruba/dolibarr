@@ -53,8 +53,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class GetUrlLibTest extends CommonClassTest
 {
 	/**
-	 * testResolveDNS
-	 *
 	 * @return	int
 	 */
 	public function testResolveDNS()
@@ -121,8 +119,6 @@ class GetUrlLibTest extends CommonClassTest
 
 
 	/**
-	 * testGetRootURLFromURL
-	 *
 	 * @depends	testResolveDNS
 	 * @return	int
 	 */
@@ -170,8 +166,6 @@ class GetUrlLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetDomainFromURL
-	 *
 	 * @depends	testGetRootURLFromURL
 	 * @return	int
 	 */
@@ -258,8 +252,6 @@ class GetUrlLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testRemoveHtmlComment
-	 *
 	 * @depends	testGetDomainFromURL
 	 * @return	int
 	 */
@@ -284,8 +276,6 @@ class GetUrlLibTest extends CommonClassTest
 
 
 	/**
-	 * testGetURLContentHostParsing
-	 *
 	 * How getURLContent() reads the host of the URL before the anti SSRF check: numeric forms, host names that look numeric,
 	 * malformed URLs, IPv6.
 	 *
@@ -364,8 +354,6 @@ class GetUrlLibTest extends CommonClassTest
 
 
 	/**
-	 * testGetURLContent
-	 *
 	 * @return int
 	 */
 	public function testGetURLContent()
@@ -470,8 +458,6 @@ class GetUrlLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testRemoveCredentialHeaders
-	 *
 	 * @return	void
 	 */
 	public function testRemoveCredentialHeaders()
@@ -502,8 +488,6 @@ class GetUrlLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testMaskSecretsForLog
-	 *
 	 * @return	void
 	 */
 	public function testMaskSecretsForLog()

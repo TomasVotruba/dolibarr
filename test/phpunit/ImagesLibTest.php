@@ -79,8 +79,6 @@ class ImagesLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolImageResizeOrCrop
-	 *
 	 * @return 	int
 	 */
 	public function testDolImageResizeOrCrop()

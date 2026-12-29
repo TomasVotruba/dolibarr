@@ -44,8 +44,6 @@ class Client extends Societe
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param	DoliDB	$db		Database handler
 	 */
 	public function __construct($db)

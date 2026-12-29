@@ -69,8 +69,6 @@ class ExportCsv extends ModeleExports
 	public $handle; // Handle fichier
 
 	/**
-	 * getDriverId
-	 *
 	 * @return string
 	 */
 	public function getDriverId()
@@ -79,8 +77,6 @@ class ExportCsv extends ModeleExports
 	}
 
 	/**
-	 * getDriverLabel
-	 *
 	 * @return 	string			Return driver label
 	 */
 	public function getDriverLabel()
@@ -89,8 +85,6 @@ class ExportCsv extends ModeleExports
 	}
 
 	/**
-	 * getDriverDesc
-	 *
 	 * @return string
 	 */
 	public function getDriverDesc()
@@ -99,8 +93,6 @@ class ExportCsv extends ModeleExports
 	}
 
 	/**
-	 * getDriverExtension
-	 *
 	 * @return string
 	 */
 	public function getDriverExtension()
@@ -109,8 +101,6 @@ class ExportCsv extends ModeleExports
 	}
 
 	/**
-	 * getDriverVersion
-	 *
 	 * @return string
 	 */
 	public function getDriverVersion()
@@ -119,8 +109,6 @@ class ExportCsv extends ModeleExports
 	}
 
 	/**
-	 * getLibLabel
-	 *
 	 * @return string
 	 */
 	public function getLibLabel()
@@ -129,8 +117,6 @@ class ExportCsv extends ModeleExports
 	}
 
 	/**
-	 * getLibVersion
-	 *
 	 * @return string
 	 */
 	public function getLibVersion()

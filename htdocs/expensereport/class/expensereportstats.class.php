@@ -70,8 +70,6 @@ class ExpenseReportStats extends Stats
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param 	DoliDB		$db		   Database handler
 	 * @param 	int			$socid	   Id third party
 	 * @param   int			$userid    Id user for filter

@@ -213,8 +213,6 @@ class OrderLine extends CommonOrderLine
 
 
 	/**
-	 *      Constructor
-	 *
 	 *      @param     DoliDB	$db      handler d'acces base de donnee
 	 */
 	public function __construct($db)

@@ -33,8 +33,6 @@ class SocieteStats extends Stats
 	public $where;
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB    $db   Database handler
 	 * @param User|null $user User used to apply row level restrictions
 	 */

@@ -35,8 +35,6 @@ class box_bookmarks extends ModeleBoxes
 	public $depends = array("bookmark");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

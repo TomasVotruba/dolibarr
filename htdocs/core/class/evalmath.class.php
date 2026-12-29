@@ -152,8 +152,6 @@ class EvalMath
 	}
 
 	/**
-	 * Evaluate
-	 *
 	 * @param string $expr 	String
 	 * @return boolean|int|float|NULL|mixed Result
 	 */
@@ -514,8 +512,6 @@ class EvalMathStack
 	public $count = 0;
 
 	/**
-	 * push
-	 *
 	 * @param 	string 	$val		Val
 	 * @return 	void
 	 */
@@ -526,8 +522,6 @@ class EvalMathStack
 	}
 
 	/**
-	 * pop
-	 *
 	 * @return ?mixed	Stack element
 	 */
 	public function pop()
@@ -540,8 +534,6 @@ class EvalMathStack
 	}
 
 	/**
-	 * last
-	 *
 	 * @param 	int 	$n		N
 	 * @return 	mixed 			Stack
 	 */

@@ -33,8 +33,6 @@ require_once DOL_DOCUMENT_ROOT.'/core/class/commonobject.class.php';
 
 
 /**
- * Class ProductStockEntrepot
- *
  * @see CommonObject
  */
 class ProductStockEntrepot extends CommonObject
@@ -74,8 +72,6 @@ class ProductStockEntrepot extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

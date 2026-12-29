@@ -163,8 +163,6 @@ class Menubase
 	public $newmenu;
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param		DoliDB		$db 		    Database handler
 	 *  @param     	string		$menu_handler	Menu handler
 	 */

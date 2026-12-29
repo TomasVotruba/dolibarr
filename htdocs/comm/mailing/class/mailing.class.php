@@ -224,8 +224,6 @@ class Mailing extends CommonObject
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB      $db      Database handler
 	 */
 	public function __construct($db)
@@ -983,7 +981,6 @@ class Mailing extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @since v18
 	 * @return array{picto?:string,ref?:string,refsupplier?:string,label?:string,date?:string,date_echeance?:string,amountht?:string,total_ht?:string,totaltva?:string,amountlt1?:string,amountlt2?:string,amountrevenustamp?:string,totalttc?:string}|array{optimize:string}

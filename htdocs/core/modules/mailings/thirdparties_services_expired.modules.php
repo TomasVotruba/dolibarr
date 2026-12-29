@@ -56,8 +56,6 @@ class mailing_thirdparties_services_expired extends MailingTargets
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

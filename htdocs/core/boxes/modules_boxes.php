@@ -28,8 +28,6 @@
 
 
 /**
- * Class ModeleBoxes
- *
  * Boxes parent class
  */
 class ModeleBoxes // Can't be abstract as it is instantiated to build "empty" boxes
@@ -170,8 +168,6 @@ class ModeleBoxes // Can't be abstract as it is instantiated to build "empty" bo
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param   DoliDB  $db     Database handler
 	 * @param   string  $param  More parameters
 	 */

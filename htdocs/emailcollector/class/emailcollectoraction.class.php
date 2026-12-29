@@ -125,8 +125,6 @@ class EmailCollectorAction extends CommonObject
 	// END MODULEBUILDER PROPERTIES
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

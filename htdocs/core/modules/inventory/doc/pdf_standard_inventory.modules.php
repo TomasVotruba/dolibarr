@@ -108,8 +108,6 @@ class pdf_standard_inventory extends ModelePDFInventory
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

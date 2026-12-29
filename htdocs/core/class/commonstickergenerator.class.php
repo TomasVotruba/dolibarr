@@ -173,8 +173,6 @@ abstract class CommonStickerGenerator extends CommonDocGenerator
 	// phpcs:enable
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

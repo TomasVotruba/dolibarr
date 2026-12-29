@@ -26,8 +26,6 @@ use DebugBar\DataCollector\DataCollector;
 use DebugBar\DataCollector\Renderable;
 
 /**
- * Class PhpCollector
- *
  * This class collects all PHP errors, notices, advice, trigger_error,...
  * Supports 15 different types included.
  */
@@ -50,8 +48,6 @@ class PhpCollector extends DataCollector implements Renderable
 	protected $messages = [];
 
 	/**
-	 * PHPCollector constructor.
-	 *
 	 * @param string $name The name used by this collector widget.
 	 */
 	public function __construct($name = 'Error handler')

@@ -182,8 +182,6 @@ class ConferenceOrBooth extends ActionComm
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -254,8 +252,6 @@ class ConferenceOrBooth extends ActionComm
 	}
 
 	/**
-	 * Set action comm fields
-	 *
 	 * @param User $user User
 	 * @return void
 	 */
@@ -269,8 +265,6 @@ class ConferenceOrBooth extends ActionComm
 	}
 
 	/**
-	 * Get action comm fields
-	 *
 	 * @return void
 	 */
 	protected function getActionCommFields()

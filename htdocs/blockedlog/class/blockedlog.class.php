@@ -44,13 +44,11 @@ class BlockedLog
 	public $id;
 
 	/**
-	 * Entity
 	 * @var int
 	 */
 	public $entity;
 
 	/**
-	 * Picto
 	 * @var string
 	 */
 	public $picto = 'blockedlog';
@@ -207,8 +205,6 @@ class BlockedLog
 
 
 	/**
-	 *      Constructor
-	 *
 	 *      @param		DoliDB		$db      Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -2024,7 +2020,6 @@ class BlockedLog
 
 
 	/**
-	 * Get the encoded HMAC secret key.
 	 * Use a memory cache to avoid repeated db access.
 	 *
 	 * @param	int 	$nocache		Use 1 to force to not use cache.

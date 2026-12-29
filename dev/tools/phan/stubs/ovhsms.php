@@ -36,16 +36,12 @@ namespace {
 		// New API
 		public $endpoint;
 		/**
-		 *	Constructor
-		 *
 		 * 	@param	DoliDB	$db		Database handler
 		 */
 		public function __construct($db)
 		{
 		}
 		/**
-		 * Logout
-		 *
 		 * @return	void
 		 */
 		public function logout()

@@ -163,8 +163,6 @@ class AssetDepreciationOptions extends CommonObject
 	public $total_amount_last_depreciation_ht;
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -615,8 +613,6 @@ class AssetDepreciationOptions extends CommonObject
 	}
 
 	/**
-	 *  Get rate
-	 *
 	 * @param	string			$mode		Depreciation mode (economic, accelerated_depreciation, ...)
 	 * @return	string						Rate of the provided mode option
 	 */

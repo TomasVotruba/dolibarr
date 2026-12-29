@@ -40,8 +40,6 @@ class InterfacePhpunitBookKeeping extends DolibarrTriggers
 	public static $refuse = '';
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct($db)

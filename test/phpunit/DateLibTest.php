@@ -53,8 +53,6 @@ print "\n";
 class DateLibTest extends CommonClassTest
 {
 	/**
-	 * testNumBetweenDay
-	 *
 	 * @return	void
 	 */
 	public function testNumBetweenDay()
@@ -105,8 +103,6 @@ class DateLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testNumPublicHoliday
-	 *
 	 * @return	void
 	 */
 	public function testNumPublicHoliday()
@@ -173,8 +169,6 @@ class DateLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testNumOpenDay
-	 *
 	 * @return	void
 	 */
 	public function testNumOpenDay()
@@ -272,8 +266,6 @@ class DateLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testConvertTime2Seconds
-	 *
 	 * @return	void
 	 */
 	public function testConvertTime2Seconds()
@@ -292,8 +284,6 @@ class DateLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testConvertSecondToTime
-	 *
 	 * @return void
 	 */
 	public function testConvertSecondToTime()
@@ -316,8 +306,6 @@ class DateLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolPrintDate
-	 *
 	 * @return void
 	 */
 	public function testDolPrintDate()
@@ -416,8 +404,6 @@ class DateLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolTimePlusDuree
-	 *
 	 * @return int
 	 */
 	public function testDolTimePlusDuree()
@@ -533,8 +519,6 @@ class DateLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolStringToTime
-	 *
 	 * @return int
 	 */
 	public function testDolStringToTime()
@@ -574,8 +558,6 @@ class DateLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolGetFirstDayWeek
-	 *
 	 * @return int
 	 */
 	public function testDolGetFirstDayWeek()
@@ -638,8 +620,6 @@ class DateLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetFirstDayOfEachWeek
-	 *
 	 * @return int
 	 */
 	public function testGetFirstDayOfEachWeek()
@@ -665,8 +645,6 @@ class DateLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetLastDayOfEachWeek
-	 *
 	 * @return int
 	 */
 	public function testGetLastDayOfEachWeek()
@@ -687,8 +665,6 @@ class DateLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolGetFirstHour
-	 *
 	 * @return int
 	 */
 	public function testDolGetFirstHour()
@@ -707,8 +683,6 @@ class DateLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolSqlDateFilter
-	 *
 	 * @return int
 	 */
 	public function testDolSqlDateFilter()

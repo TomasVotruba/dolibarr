@@ -91,8 +91,6 @@ class RestAPIMoTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestMoCreate
-	 *
 	 * @return int
 	 */
 	public function testRestMoCreate()
@@ -117,8 +115,6 @@ class RestAPIMoTest extends AbstractRestAPITest
 
 
 	/**
-	 * testRestMoList
-	 *
 	 * @depends testRestMoCreate
 	 *
 	 * @param int $mos_id 	Id of MO that was created
@@ -141,8 +137,6 @@ class RestAPIMoTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestMoCategoriesOfUnknownMo
-	 *
 	 * @return void
 	 */
 	public function testRestMoCategoriesOfUnknownMo()
@@ -153,8 +147,6 @@ class RestAPIMoTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestMoProduceAndConsume
-	 *
 	 * @depends testRestMoList
 	 *
 	 * @param int $mos_id Id of MO that was created

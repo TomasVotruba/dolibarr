@@ -32,8 +32,6 @@
 
 
 /**
- * Class DolibarrModules
- *
  * Parent class for module descriptor class files
  */
 class DolibarrModules // Can not be abstract, because we need to instantiate it into unActivateModule to be able to disable a module whose files were removed.

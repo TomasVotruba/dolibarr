@@ -49,8 +49,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class NumberingModulesTest extends CommonClassTest
 {
 	/**
-	 * testFactureMercure
-	 *
 	 * @return int
 	 */
 	public function testFactureMercure()
@@ -627,8 +625,6 @@ class NumberingModulesTest extends CommonClassTest
 
 
 	/**
-	 * testShipmentSafor
-	 *
 	 * @return int
 	 */
 	public function testShipmentSafor()
@@ -655,8 +651,6 @@ class NumberingModulesTest extends CommonClassTest
 	}
 
 	/**
-	 * testContractNumberingSharing
-	 *
 	 * @return void
 	 */
 	public function testContractNumberingSharing()

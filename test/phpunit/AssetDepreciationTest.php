@@ -54,8 +54,6 @@ class AssetDepreciationTest extends CommonClassTest
 	const PERIOD_AMOUNT = 2600;
 
 	/**
-	 * testNumDaysInYear
-	 *
 	 * @return	void
 	 */
 	public function testNumDaysInYear()
@@ -67,8 +65,6 @@ class AssetDepreciationTest extends CommonClassTest
 	}
 
 	/**
-	 * testNumBetweenDay30360
-	 *
 	 * @return	void
 	 */
 	public function testNumBetweenDay30360()
@@ -443,8 +439,6 @@ class AssetDepreciationTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetAssetDepreciationDayCountConvention
-	 *
 	 * @return	void
 	 */
 	public function testGetAssetDepreciationDayCountConvention()

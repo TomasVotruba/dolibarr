@@ -96,8 +96,6 @@ class pdf_eagle extends ModelePDFStockTransfer
 	public $atLeastOneBatch;
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param	DoliDB	$db		Database handler
 	 */
 	public function __construct(DoliDB $db)

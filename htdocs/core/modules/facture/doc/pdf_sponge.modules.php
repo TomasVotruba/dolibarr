@@ -127,8 +127,6 @@ class pdf_sponge extends ModelePDFFactures
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

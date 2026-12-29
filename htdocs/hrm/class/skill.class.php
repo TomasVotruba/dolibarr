@@ -191,8 +191,6 @@ class Skill extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -256,8 +254,6 @@ class Skill extends CommonObject
 	}
 
 	/**
-	 * createSkills
-	 *
 	 * @param int 	$i 		Rank from which we want to create skilldets (level $i to HRM_MAXRANK will be created)
 	 * @return int          Return integer <0 if KO, Id of created object if OK
 	 */

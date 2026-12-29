@@ -106,8 +106,6 @@ class AssetAccountancyCodes extends CommonObject
 	public $accountancy_codes = array();
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

@@ -73,8 +73,6 @@ class MenuManager
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param	DoliDB		$db     	Database handler
 	 *  @param	int<0,1>	$type_user	Type of user
 	 */

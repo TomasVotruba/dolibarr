@@ -55,8 +55,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class ActionCommTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -74,8 +72,6 @@ class ActionCommTest extends CommonClassTest
 
 
 	/**
-	 * testActionCommCreate
-	 *
 	 * @return  int		Id of created object
 	 */
 	public function testActionCommCreate()
@@ -124,8 +120,6 @@ class ActionCommTest extends CommonClassTest
 	}
 
 	/**
-	 * testActionCommFetch
-	 *
 	 * @param   int $id     Id action comm
 	 * @return  ActionComm
 	 *
@@ -150,8 +144,6 @@ class ActionCommTest extends CommonClassTest
 	}
 
 	/**
-	 * testActionCommGetTranslatedCompanyCreateLabel
-	 *
 	 * @return void
 	 */
 	public function testActionCommGetTranslatedCompanyCreateLabel()
@@ -199,8 +191,6 @@ class ActionCommTest extends CommonClassTest
 	}
 
 	/**
-	 * testActionCommUpdate
-	 *
 	 * @param	ActionComm		$localobject	ActionComm
 	 * @return	int							Id action comm updated
 	 *
@@ -229,8 +219,6 @@ class ActionCommTest extends CommonClassTest
 	}
 
 	/**
-	 * testActionCommDelete
-	 *
 	 * @param   int $id         Id of action comm
 	 * @return  int				Result of delete
 	 *
@@ -255,8 +243,6 @@ class ActionCommTest extends CommonClassTest
 	}
 
 	/**
-	 * testActionCommUid
-	 *
 	 * Checks that an event gets a uid when it is created, that fetch() reads it back, and that an
 	 * event predating the uid column (uid left NULL by the migration) has one written on the first
 	 * fetch, without its modification date being touched.
@@ -316,8 +302,6 @@ class ActionCommTest extends CommonClassTest
 	}
 
 	/**
-	 * testActionCommUidOfClone
-	 *
 	 * Checks that a clone of an event (createFromClone(), used by the Clone button of the event
 	 * card) gets its own uid instead of the one of the source event, so it can be created at all
 	 * (the uid column is unique).

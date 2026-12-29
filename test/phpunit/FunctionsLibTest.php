@@ -82,8 +82,6 @@ print "\n";
 class FunctionsLibTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -111,8 +109,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testGetExdirForObject
-	 *
 	 * get_exdir() with $level = 0 and $withoutslash = 1 is the reference implementation used to forge the
 	 * directory where the documents of an object are stored. FileUpload (the drag and drop of a file on a
 	 * card) relies on it to store the file into the directory read by the "Attached files" tab.
@@ -200,8 +196,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetElementPropertiesDirOutput
-	 *
 	 * The 'dir_output' returned for an element must be the directory read by the "Attached files" tab of
 	 * this element, otherwise a file uploaded by drag and drop is stored but never shown to the user.
 	 *
@@ -380,8 +374,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolCheckFilters
-	 *
 	 * @return boolean
 	 */
 	public function testDolCheckFilters()
@@ -441,8 +433,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolForgeExplodeAnd
-	 *
 	 * @return boolean
 	 */
 	public function testDolForgeExplodeAnd()
@@ -480,8 +470,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolForgeSQLCriteriaCallback
-	 *
 	 * @return boolean
 	 */
 	public function testDolForgeSQLCriteriaCallback()
@@ -657,8 +645,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolClone
-	 *
 	 * @return void
 	 */
 	public function testDolClone()
@@ -682,8 +668,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolCloneInArray
-	 *
 	 * @return void
 	 */
 	public function testDolCloneInArray()
@@ -701,8 +685,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testNum2Alpha
-	 *
 	 * @return void
 	 */
 	public function testNum2Alpha()
@@ -721,8 +703,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testIsValidEmail
-	 *
 	 * @return void
 	 */
 	public function testIsValidEmail()
@@ -756,8 +736,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testIsValidMXRecord
-	 *
 	 * @return void
 	 */
 	public function testIsValidMXRecord()
@@ -788,8 +766,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolGetFirstLineOfText
-	 *
 	 * @return void
 	 */
 	public function testDolGetFirstLineOfText()
@@ -853,8 +829,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolBuildPath
-	 *
 	 * @return void
 	 */
 	public function testDolBuildPath()
@@ -878,8 +852,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolGetThemeFilePath
-	 *
 	 * @return void
 	 */
 	public function testDolGetThemeFilePath()
@@ -920,8 +892,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testGetBrowserInfo
-	 *
 	 * @return void
 	 */
 	public function testGetBrowserInfo()
@@ -1036,8 +1006,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testGetLanguageCodeFromCountryCode
-	 *
 	 * @return void
 	 */
 	public function testGetLanguageCodeFromCountryCode()
@@ -1087,8 +1055,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testIsModEnabled
-	 *
 	 * @return void
 	 */
 	public function testIsModEnabled()
@@ -1119,8 +1085,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolTextIsHtml
-	 *
 	 * @return void
 	 */
 	public function testDolTextIsHtml()
@@ -1220,8 +1184,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolHtmlCleanLastBr
-	 *
 	 * @return boolean
 	 */
 	public function testDolHtmlCleanLastBr()
@@ -1263,8 +1225,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolConcat
-	 *
 	 * @return boolean
 	 */
 	public function testDolConcat()
@@ -1289,8 +1249,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolStringNoSpecial
-	 *
 	 * @return boolean
 	 */
 	public function testDolStringNoSpecial()
@@ -1313,8 +1271,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolStringNohtmltag
-	 *
 	 * @return boolean
 	 */
 	public function testDolStringNohtmltag()
@@ -1373,8 +1329,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolHtmlEntitiesBr
-	 *
 	 * @return boolean
 	 */
 	public function testDolHtmlEntitiesBr()
@@ -1422,8 +1376,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolNbOfLinesBis
-	 *
 	 * @return boolean
 	 */
 	public function testDolNbOfLinesBis()
@@ -1448,8 +1400,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolUnaccent
-	 *
 	 * @return boolean
 	 */
 	public function testDolUnaccent()
@@ -1463,8 +1413,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolUtf8Check
-	 *
 	 * @return void
 	 */
 	public function testDolUtf8Check()
@@ -1485,8 +1433,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolAsciiCheck
-	 *
 	 * @return void
 	 */
 	public function testDolAsciiCheck()
@@ -1505,8 +1451,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolTrunc
-	 *
 	 * @return boolean
 	 */
 	public function testDolTrunc()
@@ -1561,8 +1505,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolMkTime
-	 *
 	 * @return	void
 	 */
 	public function testDolMkTime()
@@ -1618,8 +1560,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolEscapeJs
-	 *
 	 * @return	void
 	 */
 	public function testDolEscapeJs()
@@ -1650,8 +1590,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testSanitizeVal
-	 *
 	 * @return	void
 	 */
 	public function testSanitizeVal()
@@ -1663,8 +1601,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolEscapeHtmlTag
-	 *
 	 * @return	void
 	 */
 	public function testDolEscapeHtmlTag()
@@ -1733,8 +1669,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolFormatAddress
-	 *
 	 * @return	void
 	 */
 	public function testDolFormatAddress()
@@ -1774,8 +1708,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolPrintPhone
-	 *
 	 * @return	void
 	 */
 	public function testDolPrintPhone()
@@ -1827,8 +1759,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testImgPicto
-	 *
 	 * @return	void
 	 */
 	public function testImgPicto()
@@ -1856,8 +1786,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolNow
-	 *
 	 * @return	void
 	 */
 	public function testDolNow()
@@ -1889,8 +1817,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testVerifCond
-	 *
 	 * @return	void
 	 */
 	public function testVerifCond()
@@ -1907,8 +1833,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testVerifCondOnMethods
-	 *
 	 * @return	void
 	 */
 	public function testVerifCondOnMethods()
@@ -1921,8 +1845,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testVerifCondFastPath
-	 *
 	 * verifCond() evaluates the simple conditions with dolEvalSimpleCondition() instead of dol_eval(): both must give the same
 	 * result, and the conditions that are not simple must be left to dol_eval().
 	 *
@@ -1987,8 +1909,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testGetDefaultTva
-	 *
 	 * @return	void
 	 */
 	public function testGetDefaultTva()
@@ -2097,8 +2017,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetDefaultTvaForBuyerState
-	 *
 	 * Covers VATRULE 2: when the buyer department (state/province) has a VAT rule in the
 	 * dictionary, it becomes the default VAT rate. Also checks that only active rates of the
 	 * current entity are considered (an inactive rate must never be selected).
@@ -2171,8 +2089,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetDefaultLocalTax
-	 *
 	 * @return	void
 	 */
 	public function testGetDefaultLocalTax()
@@ -2260,8 +2176,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testGetLocalTaxByThird
-	 *
 	 * @return	void
 	 */
 	public function testGetLocalTaxByThird()
@@ -2281,8 +2195,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolExplodeIntoArray
-	 *
 	 * @return	void
 	 */
 	public function testDolExplodeIntoArray()
@@ -2324,8 +2236,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolPrice2Num
-	 *
 	 * @return boolean
 	 */
 	public function testDolPrice2Num()
@@ -2428,8 +2338,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolGetDate
-	 *
 	 * @return boolean
 	 */
 	public function testDolGetDate()
@@ -2517,8 +2425,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testMakeSubstitutions
-	 *
 	 * @return boolean
 	 */
 	public function testMakeSubstitutions()
@@ -2561,8 +2467,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolStringIsGoodIso
-	 *
 	 * @return boolean
 	 */
 	public function testDolStringIsGoodIso()
@@ -2581,8 +2485,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testUtf8Check
-	 *
 	 * @return boolean
 	 */
 	public function testUtf8Check()
@@ -2601,8 +2503,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testUtf8Valid
-	 *
 	 * @return boolean
 	 */
 	public function testUtf8Valid()
@@ -2621,8 +2521,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetUserRemoteIP
-	 *
 	 * @return boolean
 	 */
 	public function testGetUserRemoteIP()
@@ -2648,8 +2546,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testFetchObjectByElement
-	 *
 	 * @return boolean
 	 */
 	public function testFetchObjectByElement()
@@ -2693,8 +2589,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testRoundUpToNextMultiple
-	 *
 	 * @return void
 	 */
 	public function testRoundUpToNextMultiple()
@@ -2717,8 +2611,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testNaturalSearch
-	 *
 	 * @return void
 	 */
 	public function testNaturalSearch()
@@ -2777,8 +2669,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolExplodeKeepIfQuotes
-	 *
 	 * @return void
 	 */
 	public function testDolExplodeKeepIfQuotes()
@@ -2819,8 +2709,6 @@ class FunctionsLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolSanitizePathName
-	 *
 	 * @return void
 	 */
 	public function testDolSanitizePathName()
@@ -2857,8 +2745,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testPrice
-	 *
 	 * @return void
 	 */
 	public function testPrice()
@@ -2902,8 +2788,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolPrintDate
-	 *
 	 * @return void
 	 */
 	public function testDolPrintDate()
@@ -2931,8 +2815,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolStrlenDolSubstr
-	 *
 	 * @return void
 	 */
 	public function testDolStrlenDolSubstr()
@@ -2950,8 +2832,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testVatrate
-	 *
 	 * @return void
 	 */
 	public function testVatrate()
@@ -2985,8 +2865,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testYn
-	 *
 	 * @return void
 	 */
 	public function testYn()
@@ -3026,8 +2904,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testColorIsLight
-	 *
 	 * @return void
 	 */
 	public function testColorIsLight()
@@ -3041,8 +2917,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetExdir
-	 *
 	 * @return void
 	 */
 	public function testGetExdir()
@@ -3068,8 +2942,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolPrintSize
-	 *
 	 * @return void
 	 */
 	public function testDolPrintSize()
@@ -3098,8 +2970,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolGetFirstLastname
-	 *
 	 * @return void
 	 */
 	public function testDolGetFirstLastname()
@@ -3117,8 +2987,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testJsonOrUnserialize
-	 *
 	 * @return void
 	 */
 	public function testJsonOrUnserialize()
@@ -3135,8 +3003,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testPictoFromLangcode
-	 *
 	 * @return void
 	 */
 	public function testPictoFromLangcode()
@@ -3164,8 +3030,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetElementProperties
-	 *
 	 * @return void
 	 */
 	public function testGetElementProperties()
@@ -3278,8 +3142,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testFetchObjectByElementNeverInstantiatesInternalClass
-	 *
 	 * @return void
 	 */
 	public function testFetchObjectByElementNeverInstantiatesInternalClass()
@@ -3311,8 +3173,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testFetchObjectByElementOfTheOldCategorieName
-	 *
 	 * @return void
 	 */
 	public function testFetchObjectByElementOfTheOldCategorieName()
@@ -3334,8 +3194,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolGetFicheHeadMoreTabsIsAccessible
-	 *
 	 * @return void
 	 */
 	public function testDolGetFicheHeadMoreTabsIsAccessible()
@@ -3378,8 +3236,6 @@ class FunctionsLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolGetButtonActionDeleteAddsTokenWhateverTheButtonStyle
-	 *
 	 * @return void
 	 */
 	public function testDolGetButtonActionDeleteAddsTokenWhateverTheButtonStyle()

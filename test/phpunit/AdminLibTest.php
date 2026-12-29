@@ -51,8 +51,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class AdminLibTest extends CommonClassTest
 {
 	/**
-	 * testVersionCompare
-	 *
 	 * @return	void
 	 */
 	public function testVersionCompare()
@@ -112,8 +110,6 @@ class AdminLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testEnableModule
-	 *
 	 * @return  void
 	 */
 	public function testEnableModule()
@@ -144,8 +140,6 @@ class AdminLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolModuleBuilderSqlIdentifier
-	 *
 	 * @return  void
 	 */
 	public function testDolModuleBuilderSqlIdentifier()

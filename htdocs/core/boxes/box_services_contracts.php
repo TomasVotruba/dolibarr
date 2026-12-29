@@ -39,8 +39,6 @@ class box_services_contracts extends ModeleBoxes
 	public $depends = array("service", "contract");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

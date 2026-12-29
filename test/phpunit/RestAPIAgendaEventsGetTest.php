@@ -35,8 +35,6 @@ require_once __DIR__."/AbstractRestAPITest.php";
 class RestAPIAgendaEventsGetTest extends AbstractRestAPITest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -113,8 +111,6 @@ class RestAPIAgendaEventsGetTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestAgendaEventGet
-	 *
 	 * @return void
 	 */
 	public function testRestAgendaEventGet()
@@ -132,8 +128,6 @@ class RestAPIAgendaEventsGetTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestAgendaEventGetNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestAgendaEventGetNotFound()
@@ -144,8 +138,6 @@ class RestAPIAgendaEventsGetTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestAgendaEventGetSpecimen
-	 *
 	 * The id 0 returns a specimen event
 	 *
 	 * @return void

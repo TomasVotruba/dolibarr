@@ -52,8 +52,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class FilesLibTest extends CommonClassTest
 {
 	/**
-	 * testDolBasename
-	 *
 	 * @return	void
 	 */
 	public function testDolBasename()
@@ -83,8 +81,6 @@ class FilesLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolCountNbOfLine
-	 *
 	 * @return	int
 	 */
 	public function testDolCountNbOfLine()
@@ -104,8 +100,6 @@ class FilesLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolIsFileDir
-	 *
 	 * @return	int
 	 */
 	public function testDolIsFileDir()
@@ -130,8 +124,6 @@ class FilesLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolOther
-	 *
 	 * @return boolean
 	*/
 	public function testDolOther()
@@ -161,8 +153,6 @@ class FilesLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolMimeType
-	 *
 	 * @return	void
 	 */
 	public function testDolMimeType()
@@ -207,8 +197,6 @@ class FilesLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolDeleteDir
-	 *
 	 * @return	void
 	 */
 	public function testDolDeleteDir()
@@ -245,8 +233,6 @@ class FilesLibTest extends CommonClassTest
 
 
 	/**
-	 * testDolCopyMoveDelete
-	 *
 	 * @return	void
 	 * @group WindowsWaitingForFix
 	 */
@@ -331,8 +317,6 @@ class FilesLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolCompressUnCompress
-	 *
 	 * @return	void
 	 */
 	public function testDolCompressUnCompress()
@@ -419,8 +403,6 @@ class FilesLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolCheckSecureAccessDocument
-	 *
 	 * @return void
 	 */
 	public function testDolCheckSecureAccessDocument()
@@ -518,8 +500,6 @@ class FilesLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolCheckSecureAccessDocumentAliases
-	 *
 	 * The aliases of modulepart used by the REST API must use the permissions and the directory of the module they are an alias of.
 	 *
 	 * @return void
@@ -577,8 +557,6 @@ class FilesLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolCheckSecureAccessDocumentHook
-	 *
 	 * A module using the hook checkSecureAccess can grant access, and can also refuse it.
 	 *
 	 * @return void
@@ -654,8 +632,6 @@ class FilesLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolCheckSecureAccessDocumentEntity
-	 *
 	 * @return void
 	 */
 	public function testDolCheckSecureAccessDocumentEntity()
@@ -683,8 +659,6 @@ class FilesLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolCheckSecureAccessDocumentAgendaAliases
-	 *
 	 * The aliases of modulepart used by the REST API for events must use the permissions and the directory of the agenda.
 	 *
 	 * @return void
@@ -752,8 +726,6 @@ class FilesLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolDirMove
-	 *
 	 * @return void
 	 * @group WindowsWaitingForFix
 	 */
@@ -855,8 +827,6 @@ class FilesLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testDolConvertFile
-	 *
 	 * @return void
 	 */
 	public function testDolConvertFile()
@@ -893,8 +863,6 @@ class FilesLibTest extends CommonClassTest
 	}
 
 	/**
-	 * testCompleteFileArrayWithDatabaseInfoIndexesWithTableElement
-	 *
 	 * @return	void
 	 */
 	public function testCompleteFileArrayWithDatabaseInfoIndexesWithTableElement()

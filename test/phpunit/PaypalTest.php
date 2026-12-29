@@ -50,8 +50,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class PaypalTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -70,8 +68,6 @@ class PaypalTest extends CommonClassTest
 
 
 	/**
-	 * testPaypalOk
-	 *
 	 * @return	void
 	 */
 	public function testPaypalOk()

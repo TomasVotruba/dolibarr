@@ -33,8 +33,6 @@ use Luracast\Restler\Data\Validator;
 
 
 /**
- * Class RestlerValidatorTest
- *
  * Fails if the patch is lost on the next update of the vendored library.
  *
  * @backupGlobals disabled

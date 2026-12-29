@@ -71,8 +71,6 @@ if (! defined("NOLOGIN")) {
 class ImportTest extends CommonClassTest
 {
 	/**
-	 * testImportSample1
-	 *
 	 * @return boolean
 	 */
 	public function testImportSample1()
@@ -92,8 +90,6 @@ class ImportTest extends CommonClassTest
 	}
 
 	/**
-	 * testImportCsvReadRecord
-	 *
 	 * Check that the BOM is not part of the first value, that a long line is not cut, and that a separator
 	 * or an enclosure of more than one char is refused (and does not throw a ValueError)
 	 *

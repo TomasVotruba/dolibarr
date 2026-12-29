@@ -81,8 +81,6 @@ class RestAPICronJobTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCronJobCreate
-	 *
 	 * @return int	Id of created cron job
 	 */
 	public function testRestCronJobCreate()
@@ -111,8 +109,6 @@ class RestAPICronJobTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCronJobGet
-	 *
 	 * @depends testRestCronJobCreate
 	 *
 	 * @param int $cronjob_id Id of cron job that was created
@@ -131,8 +127,6 @@ class RestAPICronJobTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCronJobGetNotFound
-	 *
 	 * @depends testRestCronJobGet
 	 *
 	 * @param int $cronjob_id Id of cron job that was created
@@ -148,8 +142,6 @@ class RestAPICronJobTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCronJobList
-	 *
 	 * @depends testRestCronJobGetNotFound
 	 *
 	 * @param int $cronjob_id Id of cron job that was created
@@ -176,8 +168,6 @@ class RestAPICronJobTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCronJobUpdate
-	 *
 	 * @depends testRestCronJobList
 	 *
 	 * @param int $cronjob_id Id of cron job that was created
@@ -199,8 +189,6 @@ class RestAPICronJobTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCronJobRun
-	 *
 	 * @depends testRestCronJobUpdate
 	 *
 	 * @param int $cronjob_id Id of cron job that was created
@@ -227,8 +215,6 @@ class RestAPICronJobTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCronJobDelete
-	 *
 	 * @depends testRestCronJobRun
 	 *
 	 * @param int $cronjob_id Id of cron job that was created

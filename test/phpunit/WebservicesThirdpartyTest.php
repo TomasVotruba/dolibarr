@@ -85,8 +85,6 @@ class WebservicesThirdpartyTest extends CommonClassTest
 
 
 	/**
-	 * testWSThirdpartycreateThirdParty
-	 *
 	 * @return array thirdparty created
 	 */
 	public function testWSThirdpartycreateThirdParty()
@@ -174,8 +172,6 @@ class WebservicesThirdpartyTest extends CommonClassTest
 	}
 
 	/**
-	 * testWSThirdpartygetThirdPartyById
-	 *
 	 * Use id to retrieve thirdparty
 	 * @depends testWSThirdpartycreateThirdParty
 	 *
@@ -234,8 +230,6 @@ class WebservicesThirdpartyTest extends CommonClassTest
 	}
 
 	/**
-	 * testWSThirdpartygetThirdPartyByRefExt
-	 *
 	 * Use ref_ext to retrieve thirdparty
 	 *
 	 * @depends testWSThirdpartycreateThirdParty

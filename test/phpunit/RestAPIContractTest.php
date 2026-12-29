@@ -36,8 +36,6 @@ require_once __DIR__."/../../htdocs/contrat/class/contrat.class.php";
 class RestAPIContractTest extends AbstractRestAPITest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -173,8 +171,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractValidate
-	 *
 	 * @return void
 	 */
 	public function testRestContractValidate()
@@ -205,8 +201,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractPutStatusRejected
-	 *
 	 * @return void
 	 */
 	public function testRestContractPutStatusRejected()
@@ -234,8 +228,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractPutUnchangedStatus
-	 *
 	 * @return void
 	 */
 	public function testRestContractPutUnchangedStatus()
@@ -262,8 +254,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractDeleteLineUnknownLine
-	 *
 	 * @return void
 	 */
 	public function testRestContractDeleteLineUnknownLine()
@@ -280,8 +270,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractDeleteLine
-	 *
 	 * @return void
 	 */
 	public function testRestContractDeleteLine()
@@ -306,8 +294,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractActivateLineUnknownLine
-	 *
 	 * @return void
 	 */
 	public function testRestContractActivateLineUnknownLine()
@@ -324,8 +310,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractActivateLineOfAnotherContract
-	 *
 	 * @return void
 	 */
 	public function testRestContractActivateLineOfAnotherContract()
@@ -350,8 +334,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractActivateLineKeepsPlannedEndDate
-	 *
 	 * @return void
 	 */
 	public function testRestContractActivateLineKeepsPlannedEndDate()
@@ -378,8 +360,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractUnactivateLineUnknownLine
-	 *
 	 * @return void
 	 */
 	public function testRestContractUnactivateLineUnknownLine()
@@ -396,8 +376,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractUnactivateLineOfAnotherContract
-	 *
 	 * @return void
 	 */
 	public function testRestContractUnactivateLineOfAnotherContract()
@@ -422,8 +400,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractUnactivateLine
-	 *
 	 * @return void
 	 */
 	public function testRestContractUnactivateLine()
@@ -509,8 +485,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractPutLineUnknownLine
-	 *
 	 * @return void
 	 */
 	public function testRestContractPutLineUnknownLine()
@@ -527,8 +501,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractPutLineKeepsPosition
-	 *
 	 * @return void
 	 */
 	public function testRestContractPutLineKeepsPosition()
@@ -561,8 +533,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractPaginationLimitZero
-	 *
 	 * @return void
 	 */
 	public function testRestContractPaginationLimitZero()
@@ -623,8 +593,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractPostLineHT
-	 *
 	 * @return void
 	 */
 	public function testRestContractPostLineHT()
@@ -648,8 +616,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractPostLineTTC
-	 *
 	 * @return void
 	 */
 	public function testRestContractPostLineTTC()
@@ -673,8 +639,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractPostLineError
-	 *
 	 * @return void
 	 */
 	public function testRestContractPostLineError()
@@ -691,8 +655,6 @@ class RestAPIContractTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestContractPostExtrafieldHtml
-	 *
 	 * @return void
 	 */
 	public function testRestContractPostExtrafieldHtml()

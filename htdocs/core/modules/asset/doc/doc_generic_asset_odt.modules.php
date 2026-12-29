@@ -59,8 +59,6 @@ class doc_generic_asset_odt extends ModelePDFAsset
 	public $version = 'dolibarr';
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

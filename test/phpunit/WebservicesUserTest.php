@@ -52,8 +52,6 @@ $conf->global->MAIN_UMASK = '0666';
 class WebservicesUserTest extends CommonClassTest
 {
 	/**
-	 * testWSUserGetUser
-	 *
 	 * @return int
 	 */
 	public function testWSUserGetUser()

@@ -35,8 +35,6 @@ require_once __DIR__."/AbstractRestAPITest.php";
 class RestAPIAgendaEventsPutTest extends AbstractRestAPITest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -113,8 +111,6 @@ class RestAPIAgendaEventsPutTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestAgendaEventPutPartial
-	 *
 	 * Update only the label, without sending userownerid
 	 *
 	 * @return void
@@ -136,8 +132,6 @@ class RestAPIAgendaEventsPutTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestAgendaEventPutNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestAgendaEventPutNotFound()

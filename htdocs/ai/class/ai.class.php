@@ -72,8 +72,6 @@ class Ai
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param	DoliDB	$db		 Database handler
 	 */
 	public function __construct($db)
@@ -86,8 +84,6 @@ class Ai
 	}
 
 	/**
-	 * get API Service
-	 *
 	 * @return	string		API service
 	 */
 	public function getApiService()
@@ -755,8 +751,6 @@ class Ai
 	}
 
 	/**
-	 * Decode JSON into array
-	 *
 	 * @param array<string,mixed>		$json 		JSON (The structure of this var can't be guess, it change at each call, depending on AI, so we must se a strict type for it)
 	 * @param string					$type		Type of document to get ('supplier_invoice', 'salary', 'social_contribution', 'expense', 'thirdparty', ...)
 	 * @return array<string,mixed>	Array of values

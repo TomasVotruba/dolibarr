@@ -104,8 +104,6 @@ class pdf_paiement extends CommonDocGenerator
 	public $day;
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

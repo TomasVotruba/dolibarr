@@ -29,7 +29,6 @@
  */
 
 /**
- * Class ProductCombination
  * Used to represent the relation between a product and one of its variants.
  *
  * Example: a product "shirt" has two variants "shirt XL white" and "shirt XL grey".
@@ -144,8 +143,6 @@ class ProductCombination
 	public $errors = array();
 
 	/**
-	 * Constructor
-	 *
 	 * @param   DoliDB $db     Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -1518,7 +1515,6 @@ class ProductCombination
 
 
 /**
- * Class ProductCombinationLevel
  * Used to represent a product combination Level
  */
 class ProductCombinationLevel
@@ -1590,8 +1586,6 @@ class ProductCombinationLevel
 	public $errors = array();
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -1746,8 +1740,6 @@ class ProductCombinationLevel
 
 
 	/**
-	 * delete
-	 *
 	 * @return int Return integer <0 KO, >0 OK
 	 */
 	public function delete()

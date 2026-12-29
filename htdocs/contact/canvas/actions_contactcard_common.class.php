@@ -73,8 +73,6 @@ abstract class ActionsContactCardCommon
 
 
 	/**
-	 *  Get object
-	 *
 	 *  @param	int		$id		Object id
 	 *  @return	object			Object loaded
 	 */

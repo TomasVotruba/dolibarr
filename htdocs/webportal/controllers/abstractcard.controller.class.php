@@ -35,8 +35,6 @@ abstract class AbstractCardController extends Controller
 	public $formCard;
 
 	/**
-	 * Display
-	 *
 	 * @return  void
 	 */
 	public function display()

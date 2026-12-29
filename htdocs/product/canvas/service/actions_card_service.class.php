@@ -141,8 +141,6 @@ class ActionsCardService
 
 
 	/**
-	 *    Constructor
-	 *
 	 *    @param	DoliDB	$db             Database handler
 	 *    @param	string	$dirmodule		Name of directory of module
 	 *    @param	string	$targetmodule	Name of directory where canvas is stored

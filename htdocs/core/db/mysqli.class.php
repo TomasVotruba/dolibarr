@@ -49,7 +49,6 @@ class DoliDBMysqli extends DoliDB
 	private $_results;
 
 	/**
-	 *	Constructor.
 	 *	This create an opened connection to a database server and eventually to a database
 	 *
 	 *	@param      string	$type		Type of database (mysql, pgsql...). Not used.
@@ -1488,7 +1487,6 @@ if (class_exists('mysqli')) {
 	class mysqliDoli extends mysqli
 	{
 		/**
-		 *	Constructor.
 		 *	This create an opened connection to a database server and eventually to a database
 		 *
 		 *	@param	    string	$host		Address of database server

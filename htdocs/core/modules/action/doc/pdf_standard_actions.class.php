@@ -139,8 +139,6 @@ class pdf_standard_actions
 	public $result;
 
 	/**
-	 * Constructor
-	 *
 	 * @param 	DoliDB	$db		Database handler
 	 * @param	int		$month	Month
 	 * @param	int		$year	Year

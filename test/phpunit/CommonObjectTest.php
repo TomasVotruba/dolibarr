@@ -82,8 +82,6 @@ class DefaultValuesTriggerSpy extends DefaultValues
 class CommonObjectTest extends CommonClassTest
 {
 	/**
-	 *  testFetchUser
-	 *
 	 *  @return void
 	 */
 	public function testFetchUser()
@@ -105,8 +103,6 @@ class CommonObjectTest extends CommonClassTest
 	}
 
 	/**
-	 *  testFetchProject
-	 *
 	 *  @return void
 	 */
 	public function testFetchProject()
@@ -127,7 +123,6 @@ class CommonObjectTest extends CommonClassTest
 	}
 
 	/**
-	 *  testGetRightsForUserWhenModuleIsSet
 	 *  The module of the object is set by fetchObjectByElement(). A core permission named like the element
 	 *  (commande->commande->export) must not be returned as the permissions of the object, else hasUserPermission() is false.
 	 *
@@ -167,8 +162,6 @@ class CommonObjectTest extends CommonClassTest
 	}
 
 	/**
-	 *  testFetchThirdParty
-	 *
 	 *  @return void
 	 */
 	public function testFetchThirdParty()
@@ -190,8 +183,6 @@ class CommonObjectTest extends CommonClassTest
 	}
 
 	/**
-	 *  testShowOutputFieldAndValidateFieldWithDoublePrecision
-	 *
 	 *  Type double(xx,yy), used by amounts of documents, must be managed like double.
 	 *
 	 *  @return void
@@ -220,8 +211,6 @@ class CommonObjectTest extends CommonClassTest
 	}
 
 	/**
-	 *  testIsInt
-	 *
 	 *  @return void
 	 */
 	public function testIsInt()
@@ -287,8 +276,6 @@ class CommonObjectTest extends CommonClassTest
 			);
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -349,8 +336,6 @@ class CommonObjectTest extends CommonClassTest
 			);
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -405,8 +390,6 @@ class CommonObjectTest extends CommonClassTest
 			public $total_ttc = 0.0;
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -475,8 +458,6 @@ class CommonObjectTest extends CommonClassTest
 			public $hookCallCount = 0;
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -568,8 +549,6 @@ class CommonObjectTest extends CommonClassTest
 			public $statut = 0;
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db      Database handler
 			 * @param string $oldProp Old property name
 			 * @param string $newProp New property name
@@ -653,8 +632,6 @@ class CommonObjectTest extends CommonClassTest
 			 */
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -771,8 +748,6 @@ class CommonObjectTest extends CommonClassTest
 			public $statut = 0;
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db          Database handler
 			 * @param string $fieldName   Field name
 			 * @param array  $fieldConfig Field configuration
@@ -819,8 +794,6 @@ class CommonObjectTest extends CommonClassTest
 			public $statut = 0;
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -847,8 +820,6 @@ class CommonObjectTest extends CommonClassTest
 			public $statut = 0;
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -871,8 +842,6 @@ class CommonObjectTest extends CommonClassTest
 			public $statut = 1;
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -895,8 +864,6 @@ class CommonObjectTest extends CommonClassTest
 			public $statut = 1;
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -921,8 +888,6 @@ class CommonObjectTest extends CommonClassTest
 			public $statut = 1;
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -944,8 +909,6 @@ class CommonObjectTest extends CommonClassTest
 			public $statut = 1;
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -966,8 +929,6 @@ class CommonObjectTest extends CommonClassTest
 			public $status = 1;
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -1005,8 +966,6 @@ class CommonObjectTest extends CommonClassTest
 			);
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -1032,8 +991,6 @@ class CommonObjectTest extends CommonClassTest
 			);
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -1055,8 +1012,6 @@ class CommonObjectTest extends CommonClassTest
 			);
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -1111,8 +1066,6 @@ class CommonObjectTest extends CommonClassTest
 				public $lastValue = null;
 
 				/**
-				 * Constructor
-				 *
 				 * @param DoliDB $db Database handler
 				 */
 				public function __construct($db)
@@ -1262,8 +1215,6 @@ class CommonObjectTest extends CommonClassTest
 			public $hasRight;
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB              $db          Database handler
 			 * @param array<string,mixed> $fieldConfig Field configuration
 			 * @param int                 $status      Object status
@@ -1430,8 +1381,6 @@ class CommonObjectTest extends CommonClassTest
 			public $fields = array();
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB              $db          Database handler
 			 * @param string              $fieldName   Field name
 			 * @param array<string,mixed> $fieldConfig Field configuration
@@ -1505,8 +1454,6 @@ class CommonObjectTest extends CommonClassTest
 			);
 
 			/**
-			 * Constructor
-			 *
 			 * @param DoliDB $db Database handler
 			 */
 			public function __construct($db)
@@ -1777,8 +1724,6 @@ class CommonObjectTest extends CommonClassTest
 	}
 
 	/**
-	 *  testCrudCommonTriggerCodesUseTriggerPrefix
-	 *
 	 *  @return void
 	 */
 	public function testCrudCommonTriggerCodesUseTriggerPrefix()
@@ -1801,8 +1746,6 @@ class CommonObjectTest extends CommonClassTest
 	}
 
 	/**
-	 *  testCrudCommonTriggerCodesFallBackToClassName
-	 *
 	 *  @return void
 	 */
 	public function testCrudCommonTriggerCodesFallBackToClassName()
@@ -1824,7 +1767,6 @@ class CommonObjectTest extends CommonClassTest
 	}
 
 	/**
-	 *  testGetObjectLineHtml
 	 *  The HTML of a line must be the same as the one printed by printObjectLines() in the card
 	 *
 	 *  @return void
@@ -1882,7 +1824,6 @@ class CommonObjectTest extends CommonClassTest
 	}
 
 	/**
-	 *  testGetObjectLinesDisplayContextSupplier
 	 *  On supplier documents, the supplier is the seller
 	 *
 	 *  @return void
@@ -1937,8 +1878,6 @@ class CommonObjectTest extends CommonClassTest
 	}
 
 	/**
-	 *  testRoundQtyToPackaging
-	 *
 	 *  @return void
 	 */
 	public function testRoundQtyToPackaging()
@@ -1970,7 +1909,6 @@ class CommonObjectTest extends CommonClassTest
 	}
 
 	/**
-	 *  testFetchCount
 	 *  fetchCount() must return the same number of records than a direct SQL count, with or without a USF filter.
 	 *
 	 *  @return void
@@ -2010,8 +1948,6 @@ class CommonObjectTest extends CommonClassTest
 	}
 
 	/**
-	 *  testCallTriggerDocPreviewNoPrefixError
-	 *
 	 *  DOC_PREVIEW and DOC_DOWNLOAD are called on invoices (BlockedLog) and must not log a trigger prefix error.
 	 *
 	 *  @return void

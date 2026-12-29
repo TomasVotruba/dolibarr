@@ -50,8 +50,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class TicketTest extends CommonClassTest
 {
 	/**
-	 * testTicketCreate
-	 *
 	 * @return	int
 	 */
 	public function testTicketCreate()
@@ -114,8 +112,6 @@ class TicketTest extends CommonClassTest
 	}
 
 	/**
-	 * testTicketFetch
-	 *
 	 * @param	int		$id		Id of ticket
 	 * @return	int
 	 *
@@ -140,8 +136,6 @@ class TicketTest extends CommonClassTest
 	}
 
 	/**
-	 * testTicketmarkAsRead
-	 *
 	 * @param	Ticket		$localobject		Ticket
 	 * @return	int
 	 *
@@ -164,8 +158,6 @@ class TicketTest extends CommonClassTest
 	}
 
 	/**
-	 * testTicketsetProject
-	 *
 	 * @param	Ticket		$localobject		Ticket
 	 * @return	int
 	 *
@@ -190,8 +182,6 @@ class TicketTest extends CommonClassTest
 	}
 
 	/**
-	 * testTicketsetContract
-	 *
 	 * @param	Ticket		$localobject		Ticket
 	 * @return	int
 	 *
@@ -216,8 +206,6 @@ class TicketTest extends CommonClassTest
 	}
 
 	/**
-	 * testTicketsetProgression
-	 *
 	 * @param	Ticket		$localobject		Ticket
 	 * @return	int
 	 *
@@ -242,8 +230,6 @@ class TicketTest extends CommonClassTest
 	}
 
 	/**
-	 * testTicketassignUser
-	 *
 	 * @param	Ticket		$localobject		Ticket
 	 * @return	int
 	 *
@@ -269,8 +255,6 @@ class TicketTest extends CommonClassTest
 	}
 
 	/**
-	 * testTicketassignUserOther
-	 *
 	 * @param	Ticket		$localobject		Ticket
 	 * @return	int
 	 *
@@ -296,8 +280,6 @@ class TicketTest extends CommonClassTest
 	}
 
 	/**
-	 * testTicketclose
-	 *
 	 * @param	Ticket		$localobject		Ticket
 	 * @return	int
 	 *
@@ -321,8 +303,6 @@ class TicketTest extends CommonClassTest
 
 
 	/**
-	 * testTicketDelete
-	 *
 	 * @param	int		$id		Id of ticket
 	 * @return	int
 	 *

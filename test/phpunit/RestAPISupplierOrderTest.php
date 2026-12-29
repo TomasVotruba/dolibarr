@@ -36,8 +36,6 @@ require_once __DIR__."/../../htdocs/fourn/class/fournisseur.commande.class.php";
 class RestAPISupplierOrderTest extends AbstractRestAPITest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -113,8 +111,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderRefuse
-	 *
 	 * @return int	Id of the refused supplier order
 	 */
 	public function testRestSupplierOrderRefuse()
@@ -138,8 +134,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderRefuseAgain
-	 *
 	 * @depends testRestSupplierOrderRefuse
 	 *
 	 * @param int $order_id	Id of the refused supplier order
@@ -153,8 +147,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderRefuseNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierOrderRefuseNotFound()
@@ -165,8 +157,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderIdZero
-	 *
 	 * Id 0 returns a specimen order, as for members, thirdparties or users.
 	 *
 	 * @return void
@@ -180,8 +170,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderMakeOrder
-	 *
 	 * @return int	Id of the ordered supplier order
 	 */
 	public function testRestSupplierOrderMakeOrder()
@@ -213,8 +201,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderMakeOrderAgain
-	 *
 	 * @depends testRestSupplierOrderMakeOrder
 	 *
 	 * @param int $order_id	Id of the ordered supplier order
@@ -228,8 +214,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderMakeOrderNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierOrderMakeOrderNotFound()
@@ -240,8 +224,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderCancel
-	 *
 	 * @return int	Id of the canceled supplier order
 	 */
 	public function testRestSupplierOrderCancel()
@@ -269,8 +251,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderCancelAgain
-	 *
 	 * @depends testRestSupplierOrderCancel
 	 *
 	 * @param int $order_id	Id of the canceled supplier order
@@ -284,8 +264,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderCancelNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierOrderCancelNotFound()
@@ -296,8 +274,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderSetToDraftValidated
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierOrderSetToDraftValidated()
@@ -319,8 +295,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderSetToDraftApproved
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierOrderSetToDraftApproved()
@@ -346,8 +320,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderSetToDraftNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierOrderSetToDraftNotFound()
@@ -358,8 +330,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderSetInvoiced
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierOrderSetInvoiced()
@@ -390,8 +360,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderSetInvoicedNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierOrderSetInvoicedNotFound()
@@ -402,8 +370,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderCreateKeepsDate
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierOrderCreateKeepsDate()
@@ -419,8 +385,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderUpdate
-	 *
 	 * @return int	Id of the updated supplier order
 	 */
 	public function testRestSupplierOrderUpdate()
@@ -439,8 +403,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderUpdateError
-	 *
 	 * @depends testRestSupplierOrderUpdate
 	 *
 	 * @param int $order_id	Id of the supplier order
@@ -458,8 +420,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderDeleteContact
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierOrderDeleteContact()
@@ -478,8 +438,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderAddContactRejected
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierOrderAddContactRejected()
@@ -499,8 +457,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderSetUninvoiced
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierOrderSetUninvoiced()
@@ -529,8 +485,6 @@ class RestAPISupplierOrderTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierOrderSetUninvoicedNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierOrderSetUninvoicedNotFound()

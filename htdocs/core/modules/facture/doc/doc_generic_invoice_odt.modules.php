@@ -54,8 +54,6 @@ class doc_generic_invoice_odt extends ModelePDFFactures
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

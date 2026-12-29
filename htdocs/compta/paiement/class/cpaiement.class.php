@@ -69,8 +69,6 @@ class Cpaiement extends CommonDict
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

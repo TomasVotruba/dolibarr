@@ -347,8 +347,6 @@ class CompanyBankAccount extends Account
 	const STATUS_CLOSED = 1;
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB		$db      Database handler
 	 */
 	public function __construct(DoliDB $db)

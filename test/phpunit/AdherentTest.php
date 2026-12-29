@@ -51,8 +51,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class AdherentTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -78,8 +76,6 @@ class AdherentTest extends CommonClassTest
 
 
 	/**
-	 * testAdherentTypeCreate
-	 *
 	 * @return void
 	 */
 	public function testAdherentTypeCreate()
@@ -105,8 +101,6 @@ class AdherentTest extends CommonClassTest
 	}
 
 	/**
-	 * testAdherentCreate
-	 *
 	 * @param   int $fk_adherent_type       Id type of member
 	 * @return  int
 	 *
@@ -135,8 +129,6 @@ class AdherentTest extends CommonClassTest
 	}
 
 	/**
-	 * testAdherentFetch
-	 *
 	 * @param   int     $id     Id of object to fetch
 	 * @return  object          Fetched object
 	 *
@@ -163,8 +155,6 @@ class AdherentTest extends CommonClassTest
 	}
 
 	/**
-	 * testAdherentFetchLogin
-	 *
 	 * @param   Adherent    $localobject    Member instance
 	 * @return  Adherent
 	 *
@@ -188,8 +178,6 @@ class AdherentTest extends CommonClassTest
 	}
 
 	/**
-	 * testAdherentUpdate
-	 *
 	 * @param   Adherent    $localobject    Member instance
 	 * @return  Adherent
 	 *
@@ -268,8 +256,6 @@ class AdherentTest extends CommonClassTest
 	}
 
 	/**
-	 * testAdherentMakeSubstitution
-	 *
 	 * @param   Adherent    $localobject    Member instance
 	 * @return  Adherent
 	 *
@@ -302,8 +288,6 @@ class AdherentTest extends CommonClassTest
 	}
 
 	/**
-	* testAdherentSetUserId
-	*
 	* @param   Adherent    $localobject    Member instance
 	* @return  Adherent
 	*
@@ -344,8 +328,6 @@ class AdherentTest extends CommonClassTest
 	}
 
 	/**
-	 * testAdherentSetThirdPartyId
-	 *
 	 * @param   Adherent    $localobject    Member instance
 	 * @return  Adherent
 	 *
@@ -417,8 +399,6 @@ class AdherentTest extends CommonClassTest
 	}
 
 	/**
-	 * testAdherentOther
-	 *
 	 * @param   Adherent    $localobject    Member instance
 	 * @return  int                         Id of object
 	 *
@@ -446,8 +426,6 @@ class AdherentTest extends CommonClassTest
 	}
 
 	/**
-	 * testAdherentResiliate
-	 *
 	 * @param   Adherent    $localobject    Member instance
 	 * @return  Adherent
 	 *
@@ -483,8 +461,6 @@ class AdherentTest extends CommonClassTest
 	}
 
 	/**
-	 * testAdherentDelete
-	 *
 	 * @param   Adherent    $localobject    Member instance
 	 * @return	Adherent
 	 *
@@ -508,8 +484,6 @@ class AdherentTest extends CommonClassTest
 
 
 	/**
-	 * testAdherentTypeDelete
-	 *
 	 * @param   Adherent    $localobject    Member instance
 	 * @return void
 	 *

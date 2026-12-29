@@ -94,8 +94,6 @@ class Bookmark extends CommonObject
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

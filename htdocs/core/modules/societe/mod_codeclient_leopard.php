@@ -46,8 +46,6 @@ class mod_codeclient_leopard extends ModeleThirdPartyCode
 
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param DoliDB		$db		Database object
 	 */
 	public function __construct($db)

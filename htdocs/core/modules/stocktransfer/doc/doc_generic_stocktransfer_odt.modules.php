@@ -61,8 +61,6 @@ class doc_generic_stocktransfer_odt extends ModelePDFStockTransfer
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

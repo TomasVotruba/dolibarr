@@ -56,8 +56,6 @@ class mod_codeclient_elephant extends ModeleThirdPartyCode
 
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param DoliDB		$db		Database object
 	 */
 	public function __construct($db)

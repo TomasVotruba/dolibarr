@@ -121,8 +121,6 @@ class pdf_standard_expensereport extends ModeleExpenseReport
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB      $db      Database handler
 	 */
 	public function __construct($db)

@@ -443,8 +443,6 @@ class Commande extends CommonOrder
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -4123,8 +4121,6 @@ class Commande extends CommonOrder
 	}
 
 	/**
-	 * getTooltipContentArray
-	 *
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @since v18
 	 * @return array{picto?:string,ref?:string,refsupplier?:string,label?:string,date?:string,date_echeance?:string,amountht?:string,total_ht?:string,totaltva?:string,amountlt1?:string,amountlt2?:string,amountrevenustamp?:string,totalttc?:string}|array{optimize:string}
@@ -4617,8 +4613,6 @@ class Commande extends CommonOrder
 	}
 
 	/**
-	 * Set signed status
-	 *
 	 * @param  User		$user        Object user that modify
 	 * @param  int		$status      Newsigned  status to set (often a constant like self::STATUS_XXX)
 	 * @param  int<0,1>	$notrigger   1 = Does not execute triggers, 0 = Execute triggers

@@ -379,8 +379,6 @@ class Product extends CommonObject
 	public $stock_theorique;
 
 	/**
-	 * Cost price
-	 *
 	 * @var ?float
 	 */
 	public $cost_price;
@@ -919,8 +917,6 @@ class Product extends CommonObject
 	const ENABLED_STOCK = 1;
 
 	/**
-	 *  Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct($db)
@@ -1358,8 +1354,6 @@ class Product extends CommonObject
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 *  Check barcode
-	 *
 	 * @param  string $valuetotest Value to test
 	 * @param  string $typefortest Type of barcode (ISBN, EAN, ...)
 	 * @return int                        0 if OK
@@ -6183,8 +6177,6 @@ class Product extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
-	 *
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @return array<string,string> Data to show in tooltip
 	 * @since v18

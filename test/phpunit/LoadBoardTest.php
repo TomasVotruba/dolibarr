@@ -122,8 +122,6 @@ class LoadBoardTest extends CommonClassTest
 	}
 
 	/**
-	 * testLoadBoards
-	 *
 	 * @return void
 	 */
 	public function testLoadBoards()

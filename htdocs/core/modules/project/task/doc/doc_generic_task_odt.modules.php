@@ -83,8 +83,6 @@ class doc_generic_task_odt extends ModelePDFTask
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

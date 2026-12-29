@@ -53,8 +53,6 @@ abstract class McpTool
 	protected $conf;
 
 	/**
-	 * Constructor.
-	 *
 	 * @param DoliDB $db   Database handler object
 	 * @param User   $user User object
 	 * @param Conf   $conf Configuration object

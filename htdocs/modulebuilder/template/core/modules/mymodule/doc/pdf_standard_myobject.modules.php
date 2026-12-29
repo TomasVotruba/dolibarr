@@ -109,8 +109,6 @@ class pdf_standard_myobject extends ModelePDFMyObject
 
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param	DoliDB	$db      Database handler
 	 */
 	public function __construct($db)

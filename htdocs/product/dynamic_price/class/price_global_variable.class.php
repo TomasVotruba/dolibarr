@@ -72,8 +72,6 @@ class PriceGlobalVariable
 	public $table_element = "c_price_global_variable";
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param	DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

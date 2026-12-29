@@ -218,8 +218,6 @@ class TriggerHistory extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param	DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -509,8 +507,6 @@ class TriggerHistory extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
-	 *
 	 * @param	array<string,string> 	$params 	Params to construct tooltip data
 	 * @since 	v18
 	 * @return	array{optimize?:string,picto?:string,ref?:string}
@@ -910,8 +906,6 @@ class HistoryLine extends CommonObjectLine
 	public $fk_parent_attribute = '';	// Example: '' or 'fk_history'
 
 	/**
-	 * Constructor
-	 *
 	 * @param	DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

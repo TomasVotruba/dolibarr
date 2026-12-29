@@ -52,8 +52,6 @@ class MultiCurrencyTest extends CommonClassTest
 	const TEST_CODE = 'XTS';
 
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -79,8 +77,6 @@ class MultiCurrencyTest extends CommonClassTest
 	}
 
 	/**
-	 * testMultiCurrencyCreate
-	 *
 	 * MultiCurrency has no initAsSpecimen(), so the object is built by hand.
 	 *
 	 * @return int
@@ -113,8 +109,6 @@ class MultiCurrencyTest extends CommonClassTest
 	}
 
 	/**
-	 * testMultiCurrencyFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	MultiCurrency
 	 *
@@ -146,8 +140,6 @@ class MultiCurrencyTest extends CommonClassTest
 	}
 
 	/**
-	 * testMultiCurrencyAddRate
-	 *
 	 * addRate() (and its updateRate() alias) always append a new rate row instead of modifying an
 	 * existing one: getRate() must then resolve to the most recently added one.
 	 *
@@ -189,8 +181,6 @@ class MultiCurrencyTest extends CommonClassTest
 	}
 
 	/**
-	 * testMultiCurrencyStaticHelpers
-	 *
 	 * @param	MultiCurrency	$localobject	Currency
 	 * @return	MultiCurrency
 	 *
@@ -228,8 +218,6 @@ class MultiCurrencyTest extends CommonClassTest
 	}
 
 	/**
-	 * testMultiCurrencyUpdate
-	 *
 	 * @param	MultiCurrency	$localobject	Currency
 	 * @return	MultiCurrency
 	 *
@@ -257,8 +245,6 @@ class MultiCurrencyTest extends CommonClassTest
 	}
 
 	/**
-	 * testMultiCurrencyDelete
-	 *
 	 * @param	MultiCurrency	$localobject	Currency
 	 * @return	int
 	 *

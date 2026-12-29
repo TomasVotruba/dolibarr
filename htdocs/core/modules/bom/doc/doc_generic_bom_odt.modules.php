@@ -54,8 +54,6 @@ class doc_generic_bom_odt extends ModelePDFBom
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

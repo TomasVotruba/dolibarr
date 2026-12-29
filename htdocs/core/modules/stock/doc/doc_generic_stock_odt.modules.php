@@ -45,8 +45,6 @@ class doc_generic_stock_odt extends ModelePDFStock
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

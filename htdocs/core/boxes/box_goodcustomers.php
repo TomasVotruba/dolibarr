@@ -42,8 +42,6 @@ class box_goodcustomers extends ModeleBoxes
 	public $enabled = 1;
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB	$db      	Database handler
 	 *  @param	string	$param		More parameters
 	 */

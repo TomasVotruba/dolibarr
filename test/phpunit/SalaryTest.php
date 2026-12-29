@@ -45,8 +45,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class SalaryTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -72,8 +70,6 @@ class SalaryTest extends CommonClassTest
 	}
 
 	/**
-	 * testSalaryCreate
-	 *
 	 * Salary has no initAsSpecimen(), so the object is built by hand. fk_user is the paid employee:
 	 * reuse the test admin user, it is a real existing user.
 	 *
@@ -102,8 +98,6 @@ class SalaryTest extends CommonClassTest
 	}
 
 	/**
-	 * testSalaryFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	Salary
 	 *
@@ -132,8 +126,6 @@ class SalaryTest extends CommonClassTest
 	}
 
 	/**
-	 * testSalaryFetchNotFound
-	 *
 	 * An id that matches no salary gives 0 (not found), not 1: the API then answers 404 instead of an empty object.
 	 *
 	 * @return void
@@ -152,8 +144,6 @@ class SalaryTest extends CommonClassTest
 	}
 
 	/**
-	 * testSalaryUpdate
-	 *
 	 * @param	Salary	$localobject	Salary
 	 * @return	Salary
 	 *
@@ -183,8 +173,6 @@ class SalaryTest extends CommonClassTest
 	}
 
 	/**
-	 * testSalaryDelete
-	 *
 	 * @param	Salary	$localobject	Salary
 	 * @return	int
 	 *

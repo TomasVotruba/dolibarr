@@ -87,8 +87,6 @@ class AccountancyReport // extends CommonObject
 	public $active;
 
 	/**
-	 *  Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct($db)

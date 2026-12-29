@@ -145,8 +145,6 @@ class AccountancyCategory // extends CommonObject
 	public $sdcperaccount;
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

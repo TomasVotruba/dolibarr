@@ -41,8 +41,6 @@ class box_members_last_subscriptions extends ModeleBoxes
 	public $enabled = 1;
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB	$db      	Database handler
 	 *  @param	string	$param		More parameters
 	 */

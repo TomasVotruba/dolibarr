@@ -96,8 +96,6 @@ class Translate
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param	string	$dir            Force directory that contains /langs subdirectory (value is sometimes '..' like into install/* pages or support/* pages). Use '' by default.
 	 *  @param  Conf	$conf			Object with Dolibarr configuration
 	 */

@@ -43,8 +43,6 @@ class GoogleAPI
 	public $key;
 
 	/**
-	 * Constructor
-	 *
 	 * @param 	DoliDB		$db			Database handler
 	 * @param	string		$key		Google key
 	 */

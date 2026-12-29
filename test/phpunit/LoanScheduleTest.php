@@ -46,8 +46,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class LoanScheduleTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -73,8 +71,6 @@ class LoanScheduleTest extends CommonClassTest
 	}
 
 	/**
-	 * testLoanScheduleCreate
-	 *
 	 * @return int
 	 */
 	public function testLoanScheduleCreate()
@@ -108,8 +104,6 @@ class LoanScheduleTest extends CommonClassTest
 	}
 
 	/**
-	 * testLoanScheduleFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	LoanSchedule
 	 *
@@ -138,8 +132,6 @@ class LoanScheduleTest extends CommonClassTest
 	}
 
 	/**
-	 * testLoanScheduleUpdate
-	 *
 	 * @param	LoanSchedule	$localobject	Loan schedule line
 	 * @return	LoanSchedule
 	 *
@@ -169,8 +161,6 @@ class LoanScheduleTest extends CommonClassTest
 	}
 
 	/**
-	 * testLoanScheduleCalcMonthlyPayments
-	 *
 	 * Pure calculation, no database access.
 	 *
 	 * @return void
@@ -197,8 +187,6 @@ class LoanScheduleTest extends CommonClassTest
 	}
 
 	/**
-	 * testLoanCalcMonthlyPaymentWithGracePeriod
-	 *
 	 * Pure calculation testing grace period and amortization handling.
 	 *
 	 * @return void
@@ -247,8 +235,6 @@ class LoanScheduleTest extends CommonClassTest
 	}
 
 	/**
-	 * testLoanScheduleDelete
-	 *
 	 * @param	LoanSchedule	$localobject	Loan schedule line
 	 * @return	int
 	 *

@@ -88,8 +88,6 @@ class ODFTest extends CommonClassTest
 
 
 	/**
-	 * test ODF convertVarToOdf
-	 *
 	 * @return int
 	 */
 	public function testODFconvertVarToOdf()

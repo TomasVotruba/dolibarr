@@ -74,8 +74,6 @@ class FormProductOptionTest extends Form
 class FormTest extends CommonClassTest
 {
 	/**
-	 * testSelectProduitsList
-	 *
 	 * @return int
 	 */
 	public function testSelectProduitsList()
@@ -103,8 +101,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testProductOptionUsesFullEscapedTextForSearch
-	 *
 	 * @return void
 	 */
 	public function testProductOptionUsesFullEscapedTextForSearch()
@@ -153,8 +149,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testSelectDolusersFilterKey
-	 *
 	 * select_dolusers() must restrict the returned users to those whose
 	 * firstname, lastname or login matches the $filterkey search string
 	 * (used by the user/ajax/users.php autocomplete endpoint).
@@ -197,8 +191,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testSelectDolusersLimit
-	 *
 	 * select_dolusers() must cap the number of returned users to the $limit
 	 * argument (used by the user/ajax/users.php endpoint in "infinite list" mode).
 	 *
@@ -240,8 +232,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testSelectDolusersMultipleSearchToSelect
-	 *
 	 * When USER_USE_SEARCH_TO_SELECT is enabled, select_dolusers() in multiple
 	 * mode must render an ajax select2 bound to user/ajax/users.php with only
 	 * the preselected users as <option>, instead of loading the whole llx_user
@@ -300,8 +290,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testUserComboMorefilterAllowlist
-	 *
 	 * Only the known-safe expressions of Form::$user_combo_allowed_morefilters may be
 	 * forwarded to the user/ajax/users.php endpoint; any other $morefilter is rejected.
 	 *
@@ -323,8 +311,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testSelectDolusersAjaxMorefilterForwarded
-	 *
 	 * In "search to select" mode, an allow-listed $morefilter is forwarded to the ajax
 	 * endpoint URL; a non allow-listed one is dropped (not exposed in the page).
 	 *
@@ -358,8 +344,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testSelectDolusersLimitOffset
-	 *
 	 * select_dolusers() must offset the result set by the $limitoffset argument, so the
 	 * user/ajax/users.php endpoint can page through the list (select2 infinite scroll).
 	 *
@@ -402,8 +386,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testSelectDolusersAjaxMultiplePagination
-	 *
 	 * The multiple "search to select" combo must let select2 page through the endpoint:
 	 * the data callback sends the page number and processResults reports whether more
 	 * rows are available.
@@ -432,8 +414,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testSelectDolusersSingleSearchToSelectUsesSelect2Pagination
-	 *
 	 * The single-select "search to select" combo must use select2 bound to
 	 * user/ajax/users.php with the same page/pagination.more wiring as the multiple
 	 * combo, instead of the old jQuery UI ajax_autocompleter() (which has no
@@ -468,8 +448,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testSelectDolusersSingleSearchToSelectPreselectedOption
-	 *
 	 * The single-select "search to select" combo must render the preselected user as
 	 * an <option selected> of the select2-backed <select>, like the multiple combo does
 	 * for its preselected users.
@@ -508,8 +486,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testSelectcontactsLimitOffset
-	 *
 	 * selectcontacts() must cap the number of returned contacts to the $limit argument and
 	 * offset the result set by $limitoffset, so the contact/ajax/contact.php endpoint can page
 	 * through the list (select2 infinite scroll), the same way select_dolusers() already does.
@@ -561,8 +537,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testSelectContactSingleSearchToSelectUsesSelect2Pagination
-	 *
 	 * Like select_dolusers(), select_contact()'s single-select "search to select" combo must use
 	 * select2 bound to contact/ajax/contact.php with page/pagination.more wiring, instead of the
 	 * old jQuery UI ajax_autocompleter() which has no pagination concept.
@@ -595,8 +569,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testSelectContactMultipleSearchToSelect
-	 *
 	 * When CONTACT_USE_SEARCH_TO_SELECT is enabled, select_contact() in multiple mode must render
 	 * an ajax select2 bound to contact/ajax/contact.php with only the preselected contacts as
 	 * <option>, instead of loading the whole contact list - mirroring select_dolusers($multiple=true).
@@ -652,8 +624,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testSelectContactAjaxMultiplePagination
-	 *
 	 * The multiple contact "search to select" combo must let select2 page through the endpoint,
 	 * like select_dolusers($multiple=true) already does.
 	 *
@@ -835,8 +805,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testFormMailTemplateTranslatedInRecipientLanguage
-	 *
 	 * The language keys of the subject and of the body of an email template are translated in the language of the recipient,
 	 * also the keys of main.lang and of the language files of the documents.
 	 *
@@ -871,8 +839,6 @@ class FormTest extends CommonClassTest
 	}
 
 	/**
-	 * testFormconfirmCloseButtonBehavesLikeNo
-	 *
 	 * With useajax=2, the button No reloads the page with confirm=no. Closing the dialog with the close
 	 * button of the title bar must do the same, otherwise the page stays on action=xxx (that may hide
 	 * the action buttons). With useajax=1, the button No only closes the dialog, so nothing is added.

@@ -110,8 +110,6 @@ class Localtax extends CommonObject
 	public $ismultientitymanaged = 1;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

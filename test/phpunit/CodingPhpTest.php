@@ -125,8 +125,6 @@ class CodingPhpTest extends CommonClassTest
 	}
 
 	/**
-	 * testPHP
-	 *
 	 * @return void
 	 */
 	public function testPHP()

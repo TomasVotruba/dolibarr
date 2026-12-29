@@ -99,8 +99,6 @@ class PriceGlobalVariableUpdater
 	public $table_element = "c_price_global_variable_updater";
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB      $db      Database handler
 	 */
 	public function __construct($db)

@@ -84,8 +84,6 @@ class DoliDBTest extends CommonClassTest
 	}
 
 	/**
-	 * testDDLUpdateField
-	 *
 	 * @return	int
 	 */
 	public function testDDLUpdateField()

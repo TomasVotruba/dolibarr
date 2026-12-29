@@ -47,8 +47,6 @@ class FormWebPortal extends Form
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct($db)
@@ -57,8 +55,6 @@ class FormWebPortal extends Form
 	}
 
 	/**
-	 * Input for date
-	 *
 	 * @param	string		$name			Name of html input
 	 * @param	string|int	$value			[=''] Value of input (format : YYYY-MM-DD)
 	 * @param	string		$placeholder	[=''] Placeholder for input (keep empty for no label)

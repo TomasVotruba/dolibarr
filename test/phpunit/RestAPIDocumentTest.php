@@ -386,8 +386,6 @@ class RestAPIDocumentTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testAgendaModulepartAliases
-	 *
 	 * The aliases of modulepart for events must return a REST error on a file that does not exist, and not stop on an HTML error page.
 	 *
 	 * @return void
@@ -414,8 +412,6 @@ class RestAPIDocumentTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testPushDocument.
-	 *
 	 * @return int
 	 */
 	public function testPushDocument()
@@ -738,8 +734,6 @@ class RestAPIDocumentTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testModulepartAliases
-	 *
 	 * The aliases of modulepart must return a REST error on a file that does not exist, and not stop on an HTML error page.
 	 *
 	 * @return void

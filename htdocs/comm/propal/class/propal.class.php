@@ -454,8 +454,6 @@ class Propal extends CommonObject
 
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param      DoliDB	$db         Database handler
 	 *	@param      int		$socid		Id third party
 	 *	@param      int		$propalid   Id proposal
@@ -2436,8 +2434,6 @@ class Propal extends CommonObject
 	}
 
 	/**
-	 *	Set delivery date
-	 *
 	 *	@param      User 	$user        		Object user that modify
 	 *	@param      int		$delivery_date     Delivery date
 	 *  @param  	int		$notrigger			1=Does not execute triggers, 0= execute triggers
@@ -3915,7 +3911,6 @@ class Propal extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @since v18
 	 * @return array{picto?:string,ref?:string,refsupplier?:string,label?:string,date?:string,date_echeance?:string,amountht?:string,total_ht?:string,totaltva?:string,amountlt1?:string,amountlt2?:string,amountrevenustamp?:string,totalttc?:string}|array{optimize:string}

@@ -131,8 +131,6 @@ class Delivery extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param	DoliDB	$db		Database handler
 	 */
 	public function __construct($db)
@@ -286,8 +284,6 @@ class Delivery extends CommonObject
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 *	Create a line
-	 *
 	 *	@param	int 	$origin_id				Id of order
 	 *	@param	float	$qty					Quantity
 	 *	@param	int 	$fk_product				Id of predefined product
@@ -654,8 +650,6 @@ class Delivery extends CommonObject
 
 
 	/**
-	 * 	Add line
-	 *
 	 *	@param	int					$origin_id				Origin id
 	 *	@param	float				$qty					Qty
 	 *  @param	array<string,mixed>	$array_options			Array options
@@ -675,8 +669,6 @@ class Delivery extends CommonObject
 	}
 
 	/**
-	 *	Delete line
-	 *
 	 *	@param	int		$lineid		Line id
 	 *	@return	integer				Return integer <0 if KO, 0 if nothing done, >0 if OK
 	 */
@@ -774,7 +766,6 @@ class Delivery extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @since v18
 	 * @return array{picto?:string,ref?:string,refsupplier?:string,label?:string,date?:string,date_echeance?:string,amountht?:string,total_ht?:string,totaltva?:string,amountlt1?:string,amountlt2?:string,amountrevenustamp?:string,totalttc?:string}|array{optimize:string}
@@ -1316,8 +1307,6 @@ class DeliveryLine extends CommonObjectLine
 
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param	DoliDB	$db		Database handler
 	 */
 	public function __construct($db)

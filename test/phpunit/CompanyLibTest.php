@@ -52,8 +52,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class CompanyLibTest extends CommonClassTest
 {
 	/**
-	 * testNameCurrency
-	 *
 	 * @return	void
 	 */
 	public function testNameCurrency()

@@ -75,8 +75,6 @@ class pdf_canelle extends ModelePDFSuppliersInvoices
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param	DoliDB		$db     	Database handler
 	 */
 	public function __construct($db)

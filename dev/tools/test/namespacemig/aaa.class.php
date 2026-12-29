@@ -23,8 +23,6 @@ class Aaa
 	const AAA='aaa';
 
 	/**
-	 * do
-	 *
 	 * @return void
 	 */
 	public function do()

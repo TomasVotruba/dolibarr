@@ -158,8 +158,6 @@ class ProductCustomerPrice extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db handler
 	 */
 	public function __construct($db)

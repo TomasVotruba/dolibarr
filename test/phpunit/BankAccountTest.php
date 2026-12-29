@@ -78,8 +78,6 @@ class BankAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testBankAccountCreate
-	 *
 	 * @return  int
 	 */
 	public function testBankAccountCreate()
@@ -102,8 +100,6 @@ class BankAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testBankAccountFetch
-	 *
 	 * @param   int $id     Id of contract
 	 * @return  int
 	 *
@@ -128,8 +124,6 @@ class BankAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testBankAccountOther
-	 *
 	 * @param   Account  $localobject    Account
 	 * @return  int
 	 *
@@ -172,8 +166,6 @@ class BankAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testCheckSwiftForAccount
-	 *
 	 * @param   Account  $localobject    Account
 	 * @return  int
 	 *
@@ -205,8 +197,6 @@ class BankAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testBankAccountDelete
-	 *
 	 * @param   int $id     Id of contract
 	 * @return  int
 	 *
@@ -231,8 +221,6 @@ class BankAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testInternalTransferIntegrity
-	 *
 	 * Check that a line of an internal transfer can not be deleted alone,
 	 * that a line whose counterpart is missing can not be reconciled,
 	 * and that deleteTransferPair() deletes both lines of the pair.

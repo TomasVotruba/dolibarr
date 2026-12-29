@@ -39,8 +39,6 @@ class box_graph_invoices_permonth extends ModeleBoxes
 
 
 	/**
-	 *  Constructor
-	 *
 	 * 	@param	DoliDB	$db			Database handler
 	 *  @param	string	$param		More parameters
 	 */

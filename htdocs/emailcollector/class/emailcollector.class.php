@@ -278,8 +278,6 @@ class EmailCollector extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -753,8 +751,6 @@ class EmailCollector extends CommonObject
 	}
 
 	/**
-	 * Fetch filters
-	 *
 	 * @return 	int		Return integer <0 if KO, >0 if OK
 	 * @see fetchActions()
 	 */
@@ -785,8 +781,6 @@ class EmailCollector extends CommonObject
 	}
 
 	/**
-	 * Fetch actions
-	 *
 	 * @return 	int		Return integer <0 if KO, >0 if OK
 	 * @see fetchFilters()
 	 */
@@ -4213,8 +4207,6 @@ class EmailCollector extends CommonObject
 	// Loop to get part html and plain. Code found on PHP imap_fetchstructure documentation
 
 	/**
-	 * getmsg
-	 *
 	 * @param 	IMAP\Connection|resource 	$mbox   	Structure
 	 * @param 	int							$mid		Message Id / Message Number  Email
 	 * @param 	string						$destdir    Target dir for attachments. Leave blank to parse without writing to disk.
@@ -4599,8 +4591,6 @@ class EmailCollector extends CommonObject
 	}
 
 	/**
-	 * saveAttachment
-	 *
 	 * @param  string 		$destdir	destination
 	 * @param  string 		$filename 	filename
 	 * @param  string 		$content  	content

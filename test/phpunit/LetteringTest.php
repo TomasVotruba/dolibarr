@@ -400,8 +400,6 @@ class LetteringTest extends CommonClassTest
 	}
 
 	/**
-	 * Fetch a bookkeeping line
-	 *
 	 * @param	int		$id		Rowid of the bookkeeping line
 	 * @return	object
 	 */
@@ -419,8 +417,6 @@ class LetteringTest extends CommonClassTest
 	}
 
 	/**
-	 * Delete bookkeeping lines
-	 *
 	 * @param	int[]	$ids	Rowids of the bookkeeping lines
 	 * @return	void
 	 */

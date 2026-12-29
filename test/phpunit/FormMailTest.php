@@ -38,8 +38,6 @@ require_once dirname(__FILE__).'/../../htdocs/core/class/html.formmail.class.php
 class FormMailTest extends CommonClassTest
 {
 	/**
-	 * testGetHtmlForToNewRendersFreetagSelect2
-	 *
 	 * @return void
 	 */
 	public function testGetHtmlForToNewRendersFreetagSelect2()
@@ -62,8 +60,6 @@ class FormMailTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetHtmlForToOldHasNoFreetagScript
-	 *
 	 * @return void
 	 */
 	public function testGetHtmlForToOldHasNoFreetagScript()
@@ -83,8 +79,6 @@ class FormMailTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetHtmlForCcNewRendersFreetagSelect2
-	 *
 	 * @return void
 	 */
 	public function testGetHtmlForCcNewRendersFreetagSelect2()
@@ -105,8 +99,6 @@ class FormMailTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetHtmlForWithCccNewRendersFreetagSelect2
-	 *
 	 * @return void
 	 */
 	public function testGetHtmlForWithCccNewRendersFreetagSelect2()
@@ -129,8 +121,6 @@ class FormMailTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetFormDispatchesToFreetagRenderersWhenConstantIsOn
-	 *
 	 * get_form() itself contains the ternaries that pick between the old and new To/CC/CCC
 	 * renderers based on MAIL_ENABLE_FREETAG_RECIPIENT_INPUT. The 4 tests above only call the
 	 * individual getHtmlForTo()/getHtmlForToNew()/... methods directly and never exercise that
@@ -231,8 +221,6 @@ class FormMailTest extends CommonClassTest
 	}
 
 	/**
-	 * testGetEMailTemplateFindsTemplatesForNotificationObjectTypes
-	 *
 	 * Notifications look for the email template of an event with the object type of the event. For an event of the
 	 * agenda that type is 'action' but the templates are of type 'actioncomm_send'; for a shipping it is 'shipping'
 	 * and the templates are of type 'shipping_send'.

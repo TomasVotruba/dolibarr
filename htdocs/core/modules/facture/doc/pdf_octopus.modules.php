@@ -167,8 +167,6 @@ class pdf_octopus extends ModelePDFFactures
 	public $tplidx;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -3181,8 +3179,6 @@ class pdf_octopus extends ModelePDFFactures
 	}
 
 	/**
-	 * Display retained Warranty
-	 *
 	 * @param   Facture $object  Facture
 	 * @return	bool
 	 */

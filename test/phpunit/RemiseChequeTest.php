@@ -59,8 +59,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class RemiseChequeTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -121,8 +119,6 @@ class RemiseChequeTest extends CommonClassTest
 	}
 
 	/**
-	 * testRemiseChequeCreate
-	 *
 	 * @param	array{accountid:int,banklineid:int,amount:float}	$data	Data from previous test
 	 * @return	array{id:int,amount:float}	Id of the created receipt and the amount it must carry
 	 *
@@ -154,8 +150,6 @@ class RemiseChequeTest extends CommonClassTest
 	}
 
 	/**
-	 * testRemiseChequeFetch
-	 *
 	 * @param	array{id:int,amount:float}	$data	Id of the receipt and the amount it must carry
 	 * @return	RemiseCheque
 	 *
@@ -184,8 +178,6 @@ class RemiseChequeTest extends CommonClassTest
 	}
 
 	/**
-	 * testRemiseChequeValidate
-	 *
 	 * @param	RemiseCheque	$localobject	Cheque receipt
 	 * @return	RemiseCheque
 	 *
@@ -214,8 +206,6 @@ class RemiseChequeTest extends CommonClassTest
 	}
 
 	/**
-	 * testRemiseChequeDelete
-	 *
 	 * Unlike most other classes in this suite, delete() returns an "errno" convention: 0 on success.
 	 *
 	 * @param	RemiseCheque	$localobject	Cheque receipt

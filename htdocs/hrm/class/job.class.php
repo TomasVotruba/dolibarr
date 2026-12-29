@@ -163,8 +163,6 @@ class Job extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -1065,8 +1063,6 @@ class JobLine extends CommonObjectLine
 	// We should have a field rowid, fk_job and position
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

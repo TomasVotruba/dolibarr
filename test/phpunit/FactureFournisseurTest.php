@@ -86,8 +86,6 @@ class FactureFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureFournisseurCreate
-	 *
 	 * @return int
 	 */
 	public function testFactureFournisseurCreate()
@@ -108,8 +106,6 @@ class FactureFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureFournisseurFetch
-	 *
 	 * @param	int		$id		If supplier invoice
 	 * @return	void
 	 *
@@ -133,8 +129,6 @@ class FactureFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureFournisseurUpdate
-	 *
 	 * @param	FactureFournisseur	$localobject	Supplier invoice
 	 * @return	int
 	 *
@@ -158,8 +152,6 @@ class FactureFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureFournisseurValid
-	 *
 	 * @param	FactureFournisseur	$localobject	Supplier invoice
 	 * @return	void
 	 *
@@ -220,8 +212,6 @@ class FactureFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureFournisseurOther
-	 *
 	 * @param	FactureFournisseur	$localobject		Supplier invoice
 	 * @return	void
 	 *
@@ -249,8 +239,6 @@ class FactureFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureFournisseurDelete
-	 *
 	 * @param	int		$id		Id of supplier invoice
 	 * @return	void
 	 *
@@ -275,8 +263,6 @@ class FactureFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureFournisseurPointOfTaxLockedAfterValidation
-	 *
 	 * The point of tax date of a validated supplier invoice can't be changed by update(), other updates still work,
 	 * and it can be changed again once the invoice is back to draft.
 	 *
@@ -335,8 +321,6 @@ class FactureFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testSendEmailsRemindersOncePerDay
-	 *
 	 * The reminder of a supplier invoice already sent today is not sent again, even if the label of its event is longer than 128 characters
 	 * (it is truncated when saved). A job that differs only by the recipient has its own memory.
 	 *
@@ -403,8 +387,6 @@ class FactureFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureFournisseurPaymentReference
-	 *
 	 * The payment reference given by the supplier is checked (QR reference or RF), then stored and read back.
 	 *
 	 * @return void
@@ -436,8 +418,6 @@ class FactureFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureFournisseurRecGetNextDate
-	 *
 	 * @return	void
 	 */
 	public function testFactureFournisseurRecGetNextDate()
@@ -530,8 +510,6 @@ class FactureFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testUpdatePriceKeepsSupplierInvoiceLineEnteredIncludingTax
-	 *
 	 * @return	void
 	 */
 	public function testUpdatePriceKeepsSupplierInvoiceLineEnteredIncludingTax()
@@ -555,8 +533,6 @@ class FactureFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testUpdatePriceStillFixesCorruptedSupplierInvoiceLine
-	 *
 	 * @return	void
 	 */
 	public function testUpdatePriceStillFixesCorruptedSupplierInvoiceLine()
@@ -585,8 +561,6 @@ class FactureFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testUpdatePriceKeepsSupplierInvoiceTemplateLineEnteredIncludingTax
-	 *
 	 * @return	void
 	 */
 	public function testUpdatePriceKeepsSupplierInvoiceTemplateLineEnteredIncludingTax()

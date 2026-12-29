@@ -52,8 +52,6 @@ class doc_generic_order_odt extends ModelePDFCommandes
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

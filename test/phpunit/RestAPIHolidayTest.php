@@ -46,8 +46,6 @@ class RestAPIHolidayTest extends AbstractRestAPITest
 	private $userstodelete = array();
 
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void

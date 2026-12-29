@@ -97,8 +97,6 @@ class OpensurveyquestionTest extends CommonClassTest
 	}
 
 	/**
-	 * testParseAnswers
-	 *
 	 * @return void
 	 */
 	public function testParseAnswers()
@@ -109,8 +107,6 @@ class OpensurveyquestionTest extends CommonClassTest
 	}
 
 	/**
-	 * testCheck
-	 *
 	 * @return void
 	 */
 	public function testCheck()
@@ -143,8 +139,6 @@ class OpensurveyquestionTest extends CommonClassTest
 	}
 
 	/**
-	 * testBuildList
-	 *
 	 * @return void
 	 */
 	public function testBuildList()
@@ -171,8 +165,6 @@ class OpensurveyquestionTest extends CommonClassTest
 	}
 
 	/**
-	 * testCheckAnswer
-	 *
 	 * @return void
 	 */
 	public function testCheckAnswer()
@@ -214,8 +206,6 @@ class OpensurveyquestionTest extends CommonClassTest
 	}
 
 	/**
-	 * testCrud
-	 *
 	 * @return void
 	 */
 	public function testCrud()
@@ -280,8 +270,6 @@ class OpensurveyquestionTest extends CommonClassTest
 	}
 
 	/**
-	 * testRespondentsAndCountAnswers
-	 *
 	 * @return void
 	 */
 	public function testRespondentsAndCountAnswers()
@@ -341,8 +329,6 @@ class OpensurveyquestionTest extends CommonClassTest
 	}
 
 	/**
-	 * testDeleteSurveyDeletesQuestionsAndAnswers
-	 *
 	 * @return void
 	 */
 	public function testDeleteSurveyDeletesQuestionsAndAnswers()

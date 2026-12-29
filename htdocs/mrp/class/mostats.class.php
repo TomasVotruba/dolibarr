@@ -47,8 +47,6 @@ class MoStats extends Stats
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param 	DoliDB	$db		    	Database handler
 	 * @param   int		$userid     	Id user for filter (creation user)
 	 * @param   int		$productid     	Id product for filter (product to produce or disassemble)

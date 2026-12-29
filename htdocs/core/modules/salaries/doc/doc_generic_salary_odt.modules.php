@@ -52,8 +52,6 @@ class doc_generic_salary_odt extends ModelePDFSalary
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

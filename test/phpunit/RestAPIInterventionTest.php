@@ -41,8 +41,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	private $objectstodelete = array();
 
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -170,8 +168,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * Validate an intervention
-	 *
 	 * @param string	$test				Text to be added to output
 	 * @param int		$intervention_id	Id of the intervention
 	 * @return void
@@ -254,8 +250,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionPostLine
-	 *
 	 * @return int	Id of the draft intervention
 	 */
 	public function testRestInterventionPostLine()
@@ -279,8 +273,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionPostLineKeepsHeader
-	 *
 	 * @depends testRestInterventionPostLine
 	 *
 	 * @param int $intervention_id	Id of the draft intervention
@@ -297,8 +289,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionPostLineMissingField
-	 *
 	 * @depends testRestInterventionPostLine
 	 *
 	 * @param int $intervention_id	Id of the draft intervention
@@ -314,8 +304,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionPostLineNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionPostLineNotFound()
@@ -326,8 +314,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionPostLineValidated
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionPostLineValidated()
@@ -348,8 +334,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionPutLine
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionPutLine()
@@ -375,8 +359,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionPutLineReadOnlyUser
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionPutLineReadOnlyUser()
@@ -398,8 +380,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionPutLineValidated
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionPutLineValidated()
@@ -418,8 +398,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionPutLineNoAccessToIntervention
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionPutLineNoAccessToIntervention()
@@ -444,8 +422,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionDeleteLine
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionDeleteLine()
@@ -472,8 +448,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionDeleteLineValidated
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionDeleteLineValidated()
@@ -491,8 +465,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionDeleteLineOfOtherIntervention
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionDeleteLineOfOtherIntervention()
@@ -511,8 +483,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionDeleteLineNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionDeleteLineNotFound()
@@ -529,8 +499,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionDeleteLineNoAccessToIntervention
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionDeleteLineNoAccessToIntervention()
@@ -554,8 +522,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionDelete
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionDelete()
@@ -576,8 +542,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionDeleteWithoutPermission
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionDeleteWithoutPermission()
@@ -596,8 +560,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionDeleteNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionDeleteNotFound()
@@ -608,8 +570,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionRoutesNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionRoutesNotFound()
@@ -630,8 +590,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionPut
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionPut()
@@ -650,8 +608,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionPutEmptyBody
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionPutEmptyBody()
@@ -675,8 +631,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * Close an intervention
-	 *
 	 * @param string	$test				Text to be added to output
 	 * @param int		$intervention_id	Id of the intervention
 	 * @return void
@@ -710,8 +664,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionValidateAndClose
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionValidateAndClose()
@@ -734,8 +686,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionValidateAlreadyValidated
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionValidateAlreadyValidated()
@@ -753,8 +703,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionCloseDraft
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionCloseDraft()
@@ -772,8 +720,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionCloseAlreadyClosed
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionCloseAlreadyClosed()
@@ -792,8 +738,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionValidateClosed
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionValidateClosed()
@@ -869,8 +813,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionContacts
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionContacts()
@@ -900,8 +842,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionAddContactTwice
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionAddContactTwice()
@@ -917,8 +857,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionAddContactWrongType
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionAddContactWrongType()
@@ -933,8 +871,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionDeleteContactNotLinked
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionDeleteContactNotLinked()
@@ -947,8 +883,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionSetToDraft
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionSetToDraft()
@@ -967,8 +901,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionSetToDraftAlreadyDraft
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionSetToDraftAlreadyDraft()
@@ -985,8 +917,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionSetToDraftClosed
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionSetToDraftClosed()
@@ -1006,8 +936,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionPostWithoutProject
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionPostWithoutProject()
@@ -1025,8 +953,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionPostWithoutSocid
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionPostWithoutSocid()
@@ -1038,8 +964,6 @@ class RestAPIInterventionTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestInterventionPostExtrafieldHtml
-	 *
 	 * @return void
 	 */
 	public function testRestInterventionPostExtrafieldHtml()

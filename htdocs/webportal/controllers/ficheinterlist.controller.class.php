@@ -166,8 +166,6 @@ class FicheinterListController extends AbstractListController
 	}
 
 	/**
-	 * Display
-	 *
 	 * @return  void
 	 */
 	public function display()

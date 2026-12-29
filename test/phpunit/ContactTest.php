@@ -58,8 +58,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class ContactTest extends CommonClassTest
 {
 	/**
-	 * testContactCreate
-	 *
 	 * @return	int
 	 */
 	public function testContactCreate()
@@ -81,8 +79,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactFetch
-	 *
 	 * @param	int		$id		Id of contact
 	 * @return	int
 	 * @depends	testContactCreate
@@ -106,8 +102,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactUpdate
-	 *
 	 * @param	Contact		$localobject	Contact
 	 * @return	int
 	 *
@@ -197,8 +191,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactOther
-	 *
 	 * @param	Contact		$localobject		Contact
 	 * @return	void
 	 *
@@ -231,8 +223,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactDelete
-	 *
 	 * @param	int		$id		Id of contact
 	 * @return	void
 	 *
@@ -258,8 +248,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactGetFullAddress
-	 *
 	 * @return	int		$id				Id of company
 	 */
 	public function testContactGetFullAddress()
@@ -349,8 +337,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMerge
-	 *
 	 * Check that two contacts can be merged: the empty fields of the target contact are filled from
 	 * the merged one, the notes are concatenated and the merged contact is deleted.
 	 *
@@ -386,8 +372,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeKeepsInternalElementContact
-	 *
 	 * llx_element_contact.fk_socpeople references llx_socpeople when c_type_contact.source is
 	 * 'external' but llx_user when it is 'internal'. Check that merging contacts never touches the
 	 * internal (user) assignments, which would silently corrupt them.
@@ -433,8 +417,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeDoesNotWipeRoles
-	 *
 	 * updateRoles(), called by update(), deletes then reinserts every societe_contacts row of the
 	 * contact from $this->roles. Check that merging does not lose the roles of the target contact.
 	 *
@@ -478,8 +460,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeDeduplicatesElementContact
-	 *
 	 * llx_element_contact has a unique key on (element_id, fk_c_type_contact, fk_socpeople). Check
 	 * that merging two contacts sharing the same role on the same object does not fail.
 	 *
@@ -520,8 +500,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeMovesActioncommResources
-	 *
 	 * The contacts assigned to an event are stored into llx_actioncomm_resources with an element_type
 	 * of 'socpeople', llx_actioncomm.fk_contact being deprecated.
 	 *
@@ -556,8 +534,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeRemapsChildren
-	 *
 	 * llx_socpeople.fk_parent has neither a foreign key nor an index. Check that the children of the
 	 * merged contact are moved, and that no dangling pointer is left when the target contact is a
 	 * child of the merged one.
@@ -601,8 +577,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeUnionOfCategories
-	 *
 	 * @return	void
 	 */
 	public function testContactMergeUnionOfCategories()
@@ -643,8 +617,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeRejectsInvalidInput
-	 *
 	 * fetch() returns the id when found, 2 when several records were found, 0 when not found and -1
 	 * on error, so the return value must be compared to the requested id.
 	 *
@@ -669,8 +641,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeRefusesUnloadedTarget
-	 *
 	 * A contact that was not loaded has an id of 0, and update() would silently update no row while
 	 * the satellite data would be moved to the contact id 0. This must be refused.
 	 *
@@ -694,8 +664,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeDeduplicatesPolymorphicRefs
-	 *
 	 * llx_links has a unique index on (objectid, objecttype, label), so moving the links of the merged
 	 * contact must not violate it when both contacts share a link of the same label.
 	 *
@@ -732,8 +700,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeMovesUserLink
-	 *
 	 * llx_user.fk_socpeople and llx_user_alert.fk_contact are moved by User::replaceContact().
 	 *
 	 * @return	void
@@ -774,8 +740,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeDeduplicatesSocieteContacts
-	 *
 	 * llx_societe_contacts has a unique key on (entity, fk_soc, fk_c_type_contact, fk_socpeople), so
 	 * two contacts holding the same role on the same third party must not make the merge fail.
 	 *
@@ -822,8 +786,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeRemovesSelfLink
-	 *
 	 * If the two contacts were linked to each other, moving both ends of the link in llx_element_element
 	 * leaves a link of the target contact to itself, which no unique key forbids.
 	 *
@@ -857,8 +819,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeRefusesToHideDataIntoPrivate
-	 *
 	 * A private contact is visible to its creator only, administrators included, so absorbing a shared
 	 * contact into a private one would hide its data from everybody and cannot be undone.
 	 *
@@ -882,8 +842,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeMovesFiles
-	 *
 	 * The documents are moved once the transaction is committed, because dol_move() is not
 	 * transactional, and the merged contact is deleted with $nodelete so that its documents are
 	 * kept. Check that the tree is preserved, that a name collision renames the moved file instead
@@ -936,8 +894,6 @@ class ContactTest extends CommonClassTest
 	}
 
 	/**
-	 * testContactMergeThirdPartyOfTheTarget
-	 *
 	 * socid is among the fields filled when empty, so merging a contact of a third party into a
 	 * contact that has none attaches the target to that third party, while a target that already has
 	 * one keeps it. Both directions are checked because the second one is not reversible.

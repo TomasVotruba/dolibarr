@@ -31,8 +31,6 @@ include_once DOL_DOCUMENT_ROOT.'/contact/canvas/actions_contactcard_common.class
 class ActionsContactCardDefault extends ActionsContactCardCommon
 {
 	/**
-	 *  Constructor
-	 *
 	 *	@param	DoliDB	$db				Handler access base de donnees
 	 *	@param	string	$dirmodule		Name of directory of module
 	 *	@param	string	$targetmodule	Name of directory of module where canvas is stored

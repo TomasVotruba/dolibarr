@@ -49,8 +49,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class EntrepotTest extends CommonClassTest
 {
 	/**
-	 * testEntrepotCreate
-	 *
 	 * @return	void
 	 */
 	public function testEntrepotCreate()
@@ -72,8 +70,6 @@ class EntrepotTest extends CommonClassTest
 	}
 
 	/**
-	 * testEntrepotFetch
-	 *
 	 * @param	int		$id		Id entrepot
 	 * @return	Entrepot
 	 *
@@ -97,8 +93,6 @@ class EntrepotTest extends CommonClassTest
 	}
 
 	/**
-	 * testEntrepotUpdate
-	 *
 	 * @param	Entrepot	$localobject	Entrepot
 	 * @return	void
 	 *
@@ -122,8 +116,6 @@ class EntrepotTest extends CommonClassTest
 	}
 
 	/**
-	 * testEntrepotOther
-	 *
 	 * @param	Entrepot	$localobject	Entrepot
 	 * @return	void
 	 *
@@ -145,8 +137,6 @@ class EntrepotTest extends CommonClassTest
 	}
 
 	/**
-	 * testEntrepotDelete
-	 *
 	 * @param		int		$id		Id of entrepot
 	 * @return		void
 	 *

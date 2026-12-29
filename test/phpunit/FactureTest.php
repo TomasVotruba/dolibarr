@@ -88,8 +88,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -106,8 +104,6 @@ class FactureTest extends CommonClassTest
 
 
 	/**
-	 * testFactureCreate
-	 *
 	 * @return int
 	 */
 	public function testFactureCreate()
@@ -128,8 +124,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testSendEmailsRemindersTemplateNotFound
-	 *
 	 * @return  void
 	 */
 	public function testSendEmailsRemindersTemplateNotFound()
@@ -233,8 +227,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureFetch
-	 *
 	 * @param   int $id     Id invoice
 	 * @return  int
 	 *
@@ -291,8 +283,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureAddLine
-	 *
 	 * @param	Facture	$localobject	Invoice
 	 * @return	array{0:Facture,1:int}	Invoice and id of the line added
 	 *
@@ -326,8 +316,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureUpdateLine
-	 *
 	 * @param	array{0:Facture,1:int}	$params	Invoice and id of the line to update
 	 * @return	array{0:Facture,1:int}			Invoice and id of the line updated
 	 *
@@ -362,8 +350,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureDeleteLine
-	 *
 	 * @param	array{0:Facture,1:int}	$params	Invoice and id of the line to delete
 	 * @return	Facture
 	 *
@@ -399,8 +385,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureValid
-	 *
 	 * @param   Facture $localobject Invoice
 	 * @return  Facture
 	 *
@@ -449,8 +433,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureValidPointOfTaxMandatory
-	 *
 	 * With option INVOICE_POINTOFTAX_DATE_MANDATORY, an invoice without point of tax date can't be validated,
 	 * a deposit invoice can.
 	 *
@@ -512,8 +494,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureOther
-	 *
 	 * @param   Facture $localobject Invoice
 	 * @return  int
 	 *
@@ -541,8 +521,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testSendEmailsRemindersSkipSettled
-	 *
 	 * @return  void
 	 */
 	public function testSendEmailsRemindersSkipSettled()
@@ -611,8 +589,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testFactureDelete
-	 *
 	 * @param   int $id     Id of invoice
 	 * @return  int
 	 *
@@ -669,8 +645,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testFacturePointOfTaxLockedAfterValidation
-	 *
 	 * The point of tax date of a validated invoice can't be changed by update(), other updates still work,
 	 * and it can be changed again once the invoice is back to draft.
 	 *
@@ -892,8 +866,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testSendEmailsRemindersOncePerDay
-	 *
 	 * @return  void
 	 */
 	public function testSendEmailsRemindersOncePerDay()
@@ -958,8 +930,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testSendEmailsRemindersSeveralLevels
-	 *
 	 * @return  void
 	 */
 	public function testSendEmailsRemindersSeveralLevels()
@@ -995,8 +965,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testSendEmailsRemindersSeveralLevelsError
-	 *
 	 * @return  void
 	 */
 	public function testSendEmailsRemindersSeveralLevelsError()
@@ -1039,8 +1007,6 @@ class FactureTest extends CommonClassTest
 	}
 
 	/**
-	 * testSendEmailsRemindersSeveralLevelsTemplates
-	 *
 	 * @return  void
 	 */
 	public function testSendEmailsRemindersSeveralLevelsTemplates()

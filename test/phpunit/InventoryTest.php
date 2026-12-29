@@ -50,8 +50,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class InventoryTest extends CommonClassTest
 {
 	/**
-	 * testInventoryCreate
-	 *
 	 * @return int
 	 */
 	public function testInventoryCreate()
@@ -71,8 +69,6 @@ class InventoryTest extends CommonClassTest
 	}
 
 	/**
-	 * testInventoryFetch
-	 *
 	 * @param   int $id     Id invoice
 	 * @return  int
 	 *
@@ -96,8 +92,6 @@ class InventoryTest extends CommonClassTest
 	}
 
 	/**
-	 * testInventoryUpdate
-	 *
 	 * @param   Inventory $localobject Invoice
 	 * @return  int
 	 *
@@ -122,8 +116,6 @@ class InventoryTest extends CommonClassTest
 
 
 	/**
-	 * testInventoryValidate
-	 *
 	 * @param   Inventory $localobject Invoice
 	 * @return  void
 	 *
@@ -147,8 +139,6 @@ class InventoryTest extends CommonClassTest
 	}
 
 	/**
-	 * testInventorySetDraft
-	 *
 	 * @param   Inventory $localobject Invoice
 	 * @return  void
 	 *
@@ -172,8 +162,6 @@ class InventoryTest extends CommonClassTest
 	}
 
 	/**
-	 * testInventorySetRecorded
-	 *
 	 * @param   Inventory $localobject Invoice
 	 * @return  void
 	 *
@@ -197,8 +185,6 @@ class InventoryTest extends CommonClassTest
 	}
 
 	/**
-	 * testInventoryLockAndGetStatus
-	 *
 	 * @param   Inventory $localobject Inventory
 	 * @return  Inventory
 	 *
@@ -230,8 +216,6 @@ class InventoryTest extends CommonClassTest
 	}
 
 	/**
-		 * testInventorySetCanceled
-		 *
 		 * @param   Inventory $localobject Invoice
 		 * @return  void
 		 *
@@ -255,8 +239,6 @@ class InventoryTest extends CommonClassTest
 	}
 
 	/**
-	 * testInventoryOther
-	 *
 	 * @param   Inventory $localobject Invoice
 	 * @return  int
 	 * @depends testInventorySetRecorded
@@ -277,8 +259,6 @@ class InventoryTest extends CommonClassTest
 	}
 
 	/**
-	 * testInventoryDelete
-	 *
 	 * @param   int $id     Id of invoice
 	 * @return  int
 	 * @depends testInventoryOther

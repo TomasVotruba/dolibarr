@@ -52,8 +52,6 @@ $conf->global->MAIN_UMASK = '0666';
 class WebservicesOrdersTest extends CommonClassTest
 {
 	/**
-	 * testWSOrderGetOrder
-	 *
 	 * @return int
 	 */
 	public function testWSOrderGetOrder()

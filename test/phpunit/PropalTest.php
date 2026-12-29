@@ -49,8 +49,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class PropalTest extends CommonClassTest
 {
 	/**
-	 * testPropalCreate
-	 *
 	 * @return	void
 	 */
 	public function testPropalCreate()
@@ -72,8 +70,6 @@ class PropalTest extends CommonClassTest
 	}
 
 	/**
-	 * testPropalFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	Propal
 	 *
@@ -103,8 +99,6 @@ class PropalTest extends CommonClassTest
 	}
 
 	/**
-	 * testPropalUpdate
-	 *
 	 * @param	Propal		$localobject	Proposal
 	 * @return	Propal
 	 *
@@ -128,8 +122,6 @@ class PropalTest extends CommonClassTest
 	}
 
 	/**
-	 * testPropalAddLine
-	 *
 	 * @param	Propal	$localobject	Proposal
 	 * @return	array{0:Propal,1:int}	Proposal and id of the line added
 	 *
@@ -162,8 +154,6 @@ class PropalTest extends CommonClassTest
 	}
 
 	/**
-	 * testPropalUpdateLine
-	 *
 	 * @param	array{0:Propal,1:int}	$params	Proposal and id of the line to update
 	 * @return	array{0:Propal,1:int}			Proposal and id of the line updated
 	 *
@@ -197,8 +187,6 @@ class PropalTest extends CommonClassTest
 	}
 
 	/**
-	 * testPropalDeleteLine
-	 *
 	 * @param	array{0:Propal,1:int}	$params	Proposal and id of the line to delete
 	 * @return	Propal
 	 *
@@ -233,8 +221,6 @@ class PropalTest extends CommonClassTest
 	}
 
 	/**
-	 * testPropalValid
-	 *
 	 * @param	Propal	$localobject	Proposal
 	 * @return	Propal
 	 *
@@ -280,8 +266,6 @@ class PropalTest extends CommonClassTest
 	}
 
 	/**
-	 * testPropalOther
-	 *
 	 * @param	Propal	$localobject	Proposal
 	 * @return	int
 	 *
@@ -304,8 +288,6 @@ class PropalTest extends CommonClassTest
 	}
 
 	/**
-	 * testPropalDelete
-	 *
 	 * @param	int		$id		Id of proposal
 	 * @return	void
 	 *
@@ -330,8 +312,6 @@ class PropalTest extends CommonClassTest
 	}
 
 	/**
-	 * testPropalAddlinePackaging
-	 *
 	 * With PRODUCT_USE_CUSTOMER_PACKAGING, a quantity already multiple of the packaging must not be rounded
 	 * to the next multiple.
 	 *
@@ -380,8 +360,6 @@ class PropalTest extends CommonClassTest
 	}
 
 	/**
-	 * testPropalCloneUpdatePricesOnLineEnteredIncludingTax
-	 *
 	 * With PRODUIT_CUSTOMER_PRICES, a clone with "update prices" must also use the new price on a line
 	 * entered including tax (subprice_ttc set), not only on a line entered excluding tax.
 	 *
@@ -485,8 +463,6 @@ class PropalTest extends CommonClassTest
 	}
 
 	/**
-	 * testPropalCloneUpdatePricesUsesDiscountedSupplierPrice
-	 *
 	 * @return	void
 	 */
 	public function testPropalCloneUpdatePricesUsesDiscountedSupplierPrice()
@@ -543,8 +519,6 @@ class PropalTest extends CommonClassTest
 	}
 
 	/**
-	 * testPropalCloneUpdatePricesUsesCustomerPrice
-	 *
 	 * With PRODUIT_CUSTOMER_PRICES, a clone with "update prices" must use the numeric customer price,
 	 * including amounts with a thousands separator once formatted (1500).
 	 *

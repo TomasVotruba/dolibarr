@@ -74,8 +74,6 @@ if (! defined("NOLOGIN")) {
 class CoreTest extends CommonClassTest
 {
 	/**
-	 * testDetectURLROOT
-	 *
 	 * @return	void
 	 */
 	public function testDetectURLROOT()

@@ -97,8 +97,6 @@ class AccountingJournal extends CommonObject
 	);
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handle
 	 */
 	public function __construct($db)

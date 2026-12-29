@@ -93,8 +93,6 @@ class Lettering extends BookKeeping
 	);
 
 	/**
-	 * letteringThirdparty
-	 *
 	 * @param int $socid Thirdparty id
 	 * @return int 1 OK, <0 error
 	 */

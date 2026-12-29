@@ -60,8 +60,6 @@ class mailing_contacts1 extends MailingTargets
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB      $db      Database handler
 	 */
 	public function __construct($db)

@@ -36,8 +36,6 @@ class box_graph_invoices_peryear extends ModeleBoxes
 	public $depends  = array("facture");
 
 	/**
-	 *  Constructor
-	 *
 	 * 	@param	DoliDB	$db			Database handler
 	 *  @param	string	$param		More parameters
 	 */

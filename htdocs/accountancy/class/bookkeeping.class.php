@@ -214,8 +214,6 @@ class BookKeeping extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -2306,8 +2304,6 @@ class BookKeeping extends CommonObject
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Export bookkeeping
-	 *
 	 * @param	string	$model	Model
 	 * @return	int				Result
 	 */
@@ -2371,8 +2367,6 @@ class BookKeeping extends CommonObject
 	}
 
 	/**
-	 * Transform transaction
-	 *
 	 * @param  int      $direction      If 0: tmp => real, if 1: real => tmp
 	 * @param  string   $piece_num      Piece num = Transaction ref
 	 * @param  int      $notrigger      0=launch triggers after, 1=disable triggers
@@ -3159,8 +3153,6 @@ class BookKeeping extends CommonObject
 	}
 
 	/**
-	 *  Close fiscal period
-	 *
 	 * @param 	int		$fiscal_period_id				Fiscal year ID
 	 * @param 	int		$new_fiscal_period_id			New fiscal year ID
 	 * @param	bool	$separate_auxiliary_account		Separate auxiliary account

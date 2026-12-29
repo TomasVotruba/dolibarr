@@ -86,8 +86,6 @@ class pdf_standard_stock extends ModelePDFStock
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

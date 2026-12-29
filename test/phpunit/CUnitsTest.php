@@ -48,8 +48,6 @@ $langs->load("main");
 class CUnitsTest extends CommonClassTest
 {
 	/**
-	 * testUnitConverterSameTypeInsideTimeUnits
-	 *
 	 * @return void
 	 */
 	public function testUnitConverterSameTypeInsideTimeUnits()
@@ -82,8 +80,6 @@ class CUnitsTest extends CommonClassTest
 	}
 
 	/**
-	 * testUnitConverterSameTypeRefusesTwoDifferentUnitTypes
-	 *
 	 * @return void
 	 */
 	public function testUnitConverterSameTypeRefusesTwoDifferentUnitTypes()
@@ -115,8 +111,6 @@ class CUnitsTest extends CommonClassTest
 	}
 
 	/**
-	 * testUnitConverterSameTypeRefusesUnknownUnit
-	 *
 	 * @return void
 	 */
 	public function testUnitConverterSameTypeRefusesUnknownUnit()

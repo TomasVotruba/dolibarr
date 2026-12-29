@@ -44,8 +44,6 @@ class doc_generic_odt extends ModeleThirdPartyDoc
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

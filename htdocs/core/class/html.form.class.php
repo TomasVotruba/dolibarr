@@ -108,8 +108,6 @@ class Form
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct($db)
@@ -9403,8 +9401,6 @@ class Form
 	}
 
 	/**
-	 * selectTypeDuration
-	 *
 	 * @param 	string 		$prefix 		Prefix
 	 * @param 	string 		$selected 		Selected duration type
 	 * @param 	string[] 	$excludetypes 	Array of duration types to exclude. Example array('y', 'm')
@@ -9730,7 +9726,6 @@ class Form
 	}
 
 	/**
-	 * constructTicketListOption.
 	 * This define value for &$opt and &$optJson.
 	 *
 	 * @param object 	$objp 		Result set of fetch
@@ -9954,7 +9949,6 @@ class Form
 	}
 
 	/**
-	 * constructProjectListOption.
 	 * This define value for &$opt and &$optJson.
 	 *
 	 * @param stdClass 	$objp 		Result set of fetch
@@ -10196,7 +10190,6 @@ class Form
 	}
 
 	/**
-	 * constructMemberListOption.
 	 * This define value for &$opt and &$optJson.
 	 *
 	 * @param object 	$objp 			Result set of fetch
@@ -11599,8 +11592,6 @@ class Form
 	}
 
 	/**
-	 *  Show linked object block.
-	 *
 	 * @param 	CommonObject 		$object 						Object we want to show links to
 	 * @param 	string 				$morehtmlright 					More html to show on right of title
 	 * @param 	array<int,string>	$compatibleImportElementsList 	Array of compatibles elements object for "import from" action
@@ -14116,8 +14107,6 @@ class Form
 	}
 
 	/**
-	 * selectModelMail
-	 *
 	 * @param	string		$prefix			Prefix
 	 * @param	string		$modelType		Model type
 	 * @param	int<0,1>	$default		1=Show also Default mail template

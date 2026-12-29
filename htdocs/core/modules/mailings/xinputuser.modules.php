@@ -54,8 +54,6 @@ class mailing_xinputuser extends MailingTargets
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

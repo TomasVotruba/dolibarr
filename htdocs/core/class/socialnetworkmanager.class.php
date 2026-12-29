@@ -56,8 +56,6 @@ class SocialNetworkManager
 	private $lastFetchDate;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param	string		$platform      name of social network
 	 *  @param	array{username?:string,password?:string,name_app?:string,client_id?:string,client_secret?:string,redirect_uri?:string,access_token?:string}	$authParams    other parameters
 	 */
@@ -142,8 +140,6 @@ class SocialNetworkManager
 	}
 
 	/**
-	 * Get the last fetch date.
-	 *
 	 * @return int Timestamp of the last successful fetch.
 	 */
 	public function getLastFetchDate()

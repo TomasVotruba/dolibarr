@@ -51,8 +51,6 @@ class doc_generic_expensereport_odt extends ModeleExpenseReport
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

@@ -41,8 +41,6 @@ class box_fediverse extends ModeleBoxes
 	public $paramdef;
 
 	/**
-	 *  Constructor
-	 *
 	 * 	@param	DoliDB	$db			Database handler
 	 *  @param	string	$param		More parameters
 	 */

@@ -37,8 +37,6 @@ class ActionsAi extends CommonHookActions
 	public $db;
 
 	/**
-	 * Constructor.
-	 *
 	 * @param DoliDB|null $db Database handler
 	 */
 	public function __construct($db = null)

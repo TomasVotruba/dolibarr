@@ -120,8 +120,6 @@ class EcmDirectory extends CommonObject
 	public $full_arbo_loaded;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

@@ -83,8 +83,6 @@ class pdf_bookkeeping extends ModelePdfAccountancy
 	public $toDate;
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param	DoliDB	$db		Database handler
 	 */
 	public function __construct(DoliDB $db)

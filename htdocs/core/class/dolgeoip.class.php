@@ -51,8 +51,6 @@ class DolGeoIP
 	public $errorlabel;
 
 	/**
-	 * Constructor
-	 *
 	 * @param 	'country'|'city'	$type		'country' or 'city'
 	 * @param	string	$datfile	Data file
 	 */

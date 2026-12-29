@@ -49,8 +49,6 @@ class doc_generic_shipment_odt extends ModelePdfExpedition
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

@@ -47,8 +47,6 @@ class doc_generic_holiday_odt extends ModelePDFHoliday
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

@@ -88,8 +88,6 @@ class pdf_balance extends ModelePdfAccountancy
 	public $balanceType;
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param	DoliDB	$db		Database handler
 	 */
 	public function __construct(DoliDB $db)

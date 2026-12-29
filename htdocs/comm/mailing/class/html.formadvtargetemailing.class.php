@@ -39,8 +39,6 @@ class FormAdvTargetEmailing extends Form
 	public $error = '';
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db handler
 	 */
 	public function __construct($db)

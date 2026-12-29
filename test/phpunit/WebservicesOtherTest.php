@@ -52,8 +52,6 @@ $conf->global->MAIN_UMASK = '0666';
 class WebservicesOtherTest extends CommonClassTest
 {
 	/**
-	 * testWSOtherGetVersions
-	 *
 	 * @return int
 	 */
 	public function testWSOtherGetVersions()

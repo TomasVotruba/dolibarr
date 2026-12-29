@@ -52,8 +52,6 @@ class pdf_standard_donation extends ModeleDon
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param	DoliDB	$db		Database handler
 	 */
 	public function __construct($db)

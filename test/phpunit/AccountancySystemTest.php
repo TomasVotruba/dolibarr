@@ -44,8 +44,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class AccountancySystemTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -55,8 +53,6 @@ class AccountancySystemTest extends CommonClassTest
 	}
 
 	/**
-	 * testAccountancySystemCreate
-	 *
 	 * @return int		the ID of the created object
 	 */
 	public function testAccountancySystemCreate(): int
@@ -78,8 +74,6 @@ class AccountancySystemTest extends CommonClassTest
 	}
 
 	/**
-	 * testAccountancySystemFetch
-	 *
 	 * @param	int		$id			 Id of accountancySystem entry
 	 * @return	AccountancySystem    AccountancySystem record object
 	 *

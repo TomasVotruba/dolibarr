@@ -49,8 +49,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class FichinterTest extends CommonClassTest
 {
 	/**
-	 * testFichinterCreate
-	 *
 	 * @return	int
 	 */
 	public function testFichinterCreate()
@@ -78,8 +76,6 @@ class FichinterTest extends CommonClassTest
 	}
 
 	/**
-	 * testFichinterFetch
-	 *
 	 * @param	int		$id		Id of intervention
 	 * @return	int
 	 *
@@ -104,8 +100,6 @@ class FichinterTest extends CommonClassTest
 	}
 
 	/**
-	 * testFichinterUpdate
-	 *
 	 * Check that a intervention object can be updated.
 	 *
 	 * @param 	Object		$localobject 	An existing intervention object to update.
@@ -127,8 +121,6 @@ class FichinterTest extends CommonClassTest
 	}
 
 	/**
-	 * testFichinterValid
-	 *
 	 * @param	Fichinter		$localobject		Intervention
 	 * @return	int
 	 *
@@ -180,8 +172,6 @@ class FichinterTest extends CommonClassTest
 	}
 
 	/**
-	 * testFichinterDelete
-	 *
 	 * @param	int		$id		Id of intervention
 	 * @return	int
 	 *
@@ -206,8 +196,6 @@ class FichinterTest extends CommonClassTest
 	}
 
 	/**
-	 * testFichinterSetValidSetCloseStatusGuards
-	 *
 	 * setValid() and setClose() must do nothing, and return 0, when the intervention
 	 * does not have a status allowed for the action.
 	 *
@@ -269,8 +257,6 @@ class FichinterTest extends CommonClassTest
 	}
 
 	/**
-	 * testFichinterSetDraftStatusGuard
-	 *
 	 * setDraft() must only put back to draft a validated intervention, and must do nothing,
 	 * and return 0, for any other status.
 	 *
@@ -329,8 +315,6 @@ class FichinterTest extends CommonClassTest
 	}
 
 	/**
-	 * testFichinterUpdateExtrafieldError
-	 *
 	 * update() must return an error when the extra fields can not be saved.
 	 *
 	 * @return	void

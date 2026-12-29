@@ -27,7 +27,6 @@
 require_once DOL_DOCUMENT_ROOT.'/core/class/commonobject.class.php';
 
 /**
- * Class ProductAttribute
  * Used to represent a Product attribute
  * Examples:
  * - Attribute 'color' (of type ProductAttribute) with values 'white', 'blue' or 'red' (each of type ProductAttributeValue).
@@ -161,8 +160,6 @@ class ProductAttribute extends CommonObject
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -726,8 +723,6 @@ class ProductAttribute extends CommonObject
 
 
 	/**
-	 *  Update a line
-	 *
 	 * @param	int		$lineid       	Id of line
 	 * @param	string	$ref			Ref of the value
 	 * @param	string	$value			Value
@@ -775,8 +770,6 @@ class ProductAttribute extends CommonObject
 	}
 
 	/**
-	 *  Delete a line
-	 *
 	 * @param   User    $user      Object user
 	 * @param	int		$lineid			Id of line to delete
 	 * @param	int		$notrigger		disable line update trigger
@@ -1031,8 +1024,6 @@ class ProductAttribute extends CommonObject
 	}
 
 	/**
-	 * 	Get position of attribute
-	 *
 	 * @param	int		$rowid		Id of line
 	 * @return	int     			Value of position in table of attributes
 	 */

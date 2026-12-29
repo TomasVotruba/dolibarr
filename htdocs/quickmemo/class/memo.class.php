@@ -230,8 +230,6 @@ class Memo extends CommonObject
 	public $shared_on_element;
 
 	/**
-	 * Constructor
-	 *
 	 * @param	DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)
@@ -851,8 +849,6 @@ class Memo extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
-	 *
 	 * @param	array<string,string> 	$params 	Params to construct tooltip data
 	 * @since 	v18
 	 * @return	array{optimize?:string,picto?:string,ref?:string}
@@ -1256,8 +1252,6 @@ class Memo extends CommonObject
 	}
 
 	/**
-	 * Get color preset
-	 *
 	 * @return string[]
 	 */
 	public static function getColorPreset()
@@ -1281,8 +1275,6 @@ class Memo extends CommonObject
 	}
 
 	/**
-	 * Get memo context
-	 *
 	 * @param string|array<string> $context Context
 	 * @param CommonObject|null    $object the common Dolibarr object
 	 *
@@ -1452,8 +1444,6 @@ class Memo extends CommonObject
 
 
 	/**
-	 * Get available memo context
-	 *
 	 * @return string[]
 	 */
 	public static function getAvailableMemoContext()
@@ -1650,8 +1640,6 @@ class Memo extends CommonObject
 
 
 	/**
-	 * Count archived memo query
-	 *
 	 * @param     string $element_type  Type of element
 	 * @param     int    $element_id    Id of element
 	 * @param     string $context       Context
@@ -1686,8 +1674,6 @@ class Memo extends CommonObject
 	}
 
 	/**
-	 * Get memos query
-	 *
 	 * @param     string $element_type  Type of element
 	 * @param     int    $element_id    Id of element
 	 * @param     string $context       Context
@@ -1723,8 +1709,6 @@ class Memo extends CommonObject
 
 
 	/**
-	 * Get template memos query
-	 *
 	 * @param     string $element_type  Type of element
 	 * @param     string $context_tab       Context tab
 	 * @param     int    $id            Id
@@ -1876,8 +1860,6 @@ class Memo extends CommonObject
 	}
 
 	/**
-	 * Get JS memo
-	 *
 	 * @param User $currentUser Current user
 	 *
 	 * @return stdClass
@@ -1960,8 +1942,6 @@ class Memo extends CommonObject
 	}
 
 	/**
-	 * Get JS memo default
-	 *
 	 * @return stdClass
 	 */
 	public static function getJsMemoDefault()

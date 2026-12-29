@@ -72,8 +72,6 @@ class MCPServer
 	private $requestId = null;
 
 	/**
-	 * Constructor.
-	 *
 	 * @param DoliDB $db   Database handler object
 	 * @param Conf   $conf Configuration object
 	 * @param User   $user User object

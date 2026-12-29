@@ -81,8 +81,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class CodingSqlTest extends CommonClassTest
 {
 	/**
-	 * testEscape
-	 *
 	 * @return string
 	 */
 	public function testEscape()
@@ -108,8 +106,6 @@ class CodingSqlTest extends CommonClassTest
 	}
 
 	/**
-	 * testEscapeForLike
-	 *
 	 * @return string
 	 */
 	public function testEscapeForLike()
@@ -127,8 +123,6 @@ class CodingSqlTest extends CommonClassTest
 	}
 
 	/**
-	 * testSql
-	 *
 	 * @return string
 	 */
 	public function testSql()
@@ -225,8 +219,6 @@ class CodingSqlTest extends CommonClassTest
 	}
 
 	/**
-	 * testInitData
-	 *
 	 * @return string
 	 */
 	public function testInitData()

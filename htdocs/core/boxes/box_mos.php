@@ -39,8 +39,6 @@ class box_mos extends ModeleBoxes
 	public $depends  = array("mrp");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

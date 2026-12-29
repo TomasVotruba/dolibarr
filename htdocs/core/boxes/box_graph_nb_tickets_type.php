@@ -42,7 +42,6 @@ class box_graph_nb_tickets_type extends ModeleBoxes
 	public $widgettype = 'graph';
 
 	/**
-	 * Constructor
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

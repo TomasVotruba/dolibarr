@@ -51,8 +51,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class CompanyBankAccountTest extends CommonClassTest
 {
 	/**
-	 * testCompanyBankAccountCreate
-	 *
 	 * @return	int
 	 */
 	public function testCompanyBankAccountCreate()
@@ -79,8 +77,6 @@ class CompanyBankAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testCompanyBankAccountFetch
-	 *
 	 * @param	int		$id			Id of bank account
 	 * @return	CompanyBankAccount  Bank account object
 	 *
@@ -148,8 +144,6 @@ class CompanyBankAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testCompanyBankAccountSetAsDefault
-	 *
 	 * @param   CompanyBankAccount  $localobject    Bank account
 	 * @return  int
 	 *
@@ -170,8 +164,6 @@ class CompanyBankAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testCompanyBankAccountUpdate
-	 *
 	 * @param	CompanyBankAccount	$localobject	Bank account object
 	 * @return	int
 	 *
@@ -195,8 +187,6 @@ class CompanyBankAccountTest extends CommonClassTest
 	}
 
 	/**
-	 * testCompanyBankAccountOther
-	 *
 	 * @param	CompanyBankAccount	$localobject	Bank account
 	 * @return	int
 	 *

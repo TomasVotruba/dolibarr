@@ -46,8 +46,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class OpensurveysondageTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -73,8 +71,6 @@ class OpensurveysondageTest extends CommonClassTest
 	}
 
 	/**
-	 * testOpensurveysondageCreate
-	 *
 	 * The primary key (id_sondage) is a random string chosen by the caller before create(), like
 	 * the real usage in opensurvey/lib/opensurvey.lib.php::ajouter_sondage(). It is used instead of
 	 * the create() return value to identify the record: Opensurveysondage::create() returns
@@ -110,8 +106,6 @@ class OpensurveysondageTest extends CommonClassTest
 	}
 
 	/**
-	 * testOpensurveysondageFetch
-	 *
 	 * @param	Opensurveysondage	$localobject	Poll created by the previous test
 	 * @return	Opensurveysondage
 	 *
@@ -142,8 +136,6 @@ class OpensurveysondageTest extends CommonClassTest
 	}
 
 	/**
-	 * testOpensurveysondageUpdate
-	 *
 	 * @param	Opensurveysondage	$localobject	Poll
 	 * @return	Opensurveysondage
 	 *
@@ -173,8 +165,6 @@ class OpensurveysondageTest extends CommonClassTest
 	}
 
 	/**
-	 * testOpensurveysondageDelete
-	 *
 	 * @param	Opensurveysondage	$localobject	Poll
 	 * @return	int
 	 *

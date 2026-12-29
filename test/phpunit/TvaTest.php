@@ -52,8 +52,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class TvaTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -79,8 +77,6 @@ class TvaTest extends CommonClassTest
 	}
 
 	/**
-	 * testTvaCreate
-	 *
 	 * @return int
 	 */
 	public function testTvaCreate()
@@ -102,8 +98,6 @@ class TvaTest extends CommonClassTest
 	}
 
 	/**
-	 * testTvaFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	Tva
 	 *
@@ -131,8 +125,6 @@ class TvaTest extends CommonClassTest
 	}
 
 	/**
-	 * testTvaUpdate
-	 *
 	 * @param	Tva	$localobject	VAT declaration
 	 * @return	Tva
 	 *
@@ -162,8 +154,6 @@ class TvaTest extends CommonClassTest
 	}
 
 	/**
-	 * testTvaSetPaidUnpaid
-	 *
 	 * @param	Tva	$localobject	VAT declaration
 	 * @return	Tva
 	 *
@@ -192,8 +182,6 @@ class TvaTest extends CommonClassTest
 	}
 
 	/**
-	 * testTvaDelete
-	 *
 	 * @param	Tva	$localobject	VAT declaration
 	 * @return	int
 	 *

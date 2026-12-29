@@ -136,8 +136,6 @@ class Functions2LibTest extends CommonClassTest
 	}
 
 	/**
-	 * testIsValidMailDomain
-	 *
 	 * @return void
 	 */
 	public function testIsValidMailDomain()
@@ -154,8 +152,6 @@ class Functions2LibTest extends CommonClassTest
 	}
 
 	/**
-	 * testIsValidURL
-	 *
 	 * @return	void
 	 */
 	public function testIsValidUrl()
@@ -221,8 +217,6 @@ class Functions2LibTest extends CommonClassTest
 	}
 
 	/**
-	 * testIsIP
-	 *
 	 * @return	void
 	 */
 	public function testIsIP()

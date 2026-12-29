@@ -54,8 +54,6 @@ class pdf_ban extends ModeleBankAccountDoc
 	public $posxdateend;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

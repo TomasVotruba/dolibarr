@@ -138,8 +138,6 @@ class LoanSchedule extends CommonObject
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -557,8 +555,6 @@ class LoanSchedule extends CommonObject
 	}
 
 	/**
-	 *  transPayment
-	 *
 	 *  @return void
 	 */
 	private function transPayment() // @phpstan-ignore-line
@@ -599,8 +595,6 @@ class LoanSchedule extends CommonObject
 
 
 	/**
-	 *  lastpayment
-	 *
 	 *  @param  int    $loanid     Loan id
 	 *  @return int                Return integer < 0 if KO, Date > 0 if OK
 	 */
@@ -623,8 +617,6 @@ class LoanSchedule extends CommonObject
 	}
 
 	/**
-	 *  paimenttorecord
-	 *
 	 *  @param  int		$loanid		Loan id
 	 *  @param  int		$datemax	Date max
 	 *  @return int[]				Array of id

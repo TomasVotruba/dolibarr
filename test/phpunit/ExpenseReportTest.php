@@ -51,8 +51,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class ExpenseReportTest extends CommonClassTest
 {
 	/**
-	 * testExpenseReportCreate
-	 *
 	 * @return	void
 	 */
 	public function testExpenseReportCreate()
@@ -92,8 +90,6 @@ class ExpenseReportTest extends CommonClassTest
 
 
 	/**
-	 * testExpenseReportFetch
-	 *
 	 * @param   int $id     Id of expense report
 	 * @return  void
 	 *
@@ -117,8 +113,6 @@ class ExpenseReportTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpenseReportValid
-	 *
 	 * @param   ExpenseReport $localobject     ExpenseReport
 	 * @return  void
 	 *
@@ -141,8 +135,6 @@ class ExpenseReportTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpenseReportApprove
-	 *
 	 * @param   ExpenseReport $localobject ExpenseReport
 	 * @return  void
 	 *
@@ -165,8 +157,6 @@ class ExpenseReportTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpenseReportCancel
-	 *
 	 * @param   ExpenseReport  $localobject        ExpenseReport
 	 * @return  void
 	 *
@@ -189,8 +179,6 @@ class ExpenseReportTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpenseReportOther
-	 *
 	 * @param   ExpenseReport $localobject     ExpenseReport
 	 * @return  void
 	 *
@@ -213,8 +201,6 @@ class ExpenseReportTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpenseReportDelete
-	 *
 	 * @param   int $id     Id of order
 	 * @return  void
 	 *
@@ -239,8 +225,6 @@ class ExpenseReportTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpenseReportLineFetch
-	 *
 	 * @return	void
 	 */
 	public function testExpenseReportLineFetch()
@@ -275,8 +259,6 @@ class ExpenseReportTest extends CommonClassTest
 	}
 
 	/**
-	 * testPaymentExpenseReportFetchNotFound
-	 *
 	 * @return	void
 	 */
 	public function testPaymentExpenseReportFetchNotFound()

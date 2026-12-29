@@ -62,8 +62,6 @@ class TraceableDB extends DoliDB
 	const VERSIONMIN = ''; // TODO: the same thing here, $this->db::VERSIONMIN is the right value
 
 	/**
-	 * Constructor
-	 *
 	 * @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

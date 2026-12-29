@@ -67,8 +67,6 @@ class ActionsQuickMemo extends CommonHookActions
 
 
 	/**
-	 * Constructor
-	 *
 	 *  @param	DoliDB	$db      Database handler
 	 */
 	public function __construct($db)

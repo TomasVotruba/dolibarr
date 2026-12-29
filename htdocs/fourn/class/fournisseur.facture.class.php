@@ -390,8 +390,6 @@ class FactureFournisseur extends CommonInvoice
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -2883,8 +2881,6 @@ class FactureFournisseur extends CommonInvoice
 	}
 
 	/**
-	 * getTooltipContentArray
-	 *
 	 * @param array{moretitle?:string} $params ex option, infologin
 	 * @since v18
 	 * @return array{picto:string,ref?:string,refsupplier?:string,label?:string,date?:string,date_echeance?:string,amountht?:string,total_ht?:string,totaltva?:string,amountlt1?:string,amountlt2?:string,amountrevenustamp?:string,totalttc?:string}
@@ -3542,8 +3538,6 @@ class FactureFournisseur extends CommonInvoice
 	}
 
 	/**
-	 * Is credit note used
-	 *
 	 * @return bool
 	 */
 	public function isCreditNoteUsed()

@@ -60,8 +60,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class EmailCollectorTest extends CommonClassTest
 {
 	/**
-	 * testEmailCollectorCreate
-	 *
 	 * @return	void
 	 */
 	public function testEmailCollectorCreate()
@@ -91,8 +89,6 @@ class EmailCollectorTest extends CommonClassTest
 
 
 	/**
-	 * testEmailCollectorFetch
-	 *
 	 * @param   int $id     Id of supplier order
 	 * @return  void
 	 *
@@ -162,8 +158,6 @@ class EmailCollectorTest extends CommonClassTest
 	}
 
 	/**
-	 * testEmailCollectorExtractBodyKeepsUtf8
-	 *
 	 * @return  void
 	 */
 	public function testEmailCollectorExtractBodyKeepsUtf8()
@@ -190,8 +184,6 @@ class EmailCollectorTest extends CommonClassTest
 	}
 
 	/**
-	 * testEmailCollectorDelete
-	 *
 	 * @param   int $id     Id of order
 	 * @return  void
 	 *

@@ -48,8 +48,6 @@ class doc_generic_loan_odt extends ModelePDFLoan
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

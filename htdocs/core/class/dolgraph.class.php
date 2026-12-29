@@ -212,8 +212,6 @@ class DolGraph
 
 
 	/**
-	 * Constructor
-	 *
 	 * @param	string	$library		'auto' (default)
 	 */
 	public function __construct($library = 'auto')
@@ -350,8 +348,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Set y label
-	 *
 	 * @param 	string			$label		Y label
 	 * @return	void
 	 */
@@ -363,8 +359,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Set width
-	 *
 	 * @param 	int|string		$w			Width (Example: 320 or '100%' or '10px')
 	 * @return	void
 	 */
@@ -376,8 +370,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Set title
-	 *
 	 * @param 	string	$title		Title
 	 * @return	void
 	 */
@@ -389,8 +381,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Set data
-	 *
 	 * @param 	array<array{0:string|int,1:float,2?:float}>	$data		Data
 	 * @return	void
 	 * @see draw_jflot() for syntax of data array
@@ -403,8 +393,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Set data color
-	 *
 	 * @param 	array<int<0,2>,array<int<0,2>,int>|string>	$datacolor		Data color array(array(R,G,B),array(R,G,B)...) or array('#......','#......'...)
 	 * @return	void
 	 */
@@ -415,8 +403,6 @@ class DolGraph
 	}
 
 	/**
-	 * Set border color
-	 *
 	 * @param 	array<int<0,2>,array<int<0,2>,int>|string>	$bordercolor	Color array(array(R,G,B),array(R,G,B)...) or array('#FFFFFF','#......'...)
 	 * @return	void
 	 */
@@ -426,8 +412,6 @@ class DolGraph
 	}
 
 	/**
-	 * Set border width
-	 *
 	 * @param 	int     $borderwidth 	Border Width
 	 * @return	void
 	 */
@@ -437,8 +421,6 @@ class DolGraph
 	}
 
 	/**
-	 * Set border skip
-	 *
 	 * @param 	'start'|'end'|'middle'|'false'|'true'     $borderskip     Can be 'start' to skip start border, 'end' to skip end border, 'middle' to skip middle border,
 	 *                                                                    'false' to not skip any border, 'true' to skip all border
 	 * @return	void
@@ -472,8 +454,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Set type
-	 *
 	 * @param 	string[]	$type		Array with type for each series. Example: array('type1', 'type2', ...) where type can be:
 	 *                                  'pie', 'piesemicircle', 'polar', 'lines', 'linesnopoint', 'bars', 'horizontalbars'...
 	 * @return	void
@@ -486,8 +466,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Set legend
-	 *
 	 * @param 	string[]	$legend		Legend. Example: array('seriename1','seriname2',...)
 	 * @return	void
 	 */
@@ -512,8 +490,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Set max value
-	 *
 	 * @param 	int		$max			Max value
 	 * @return	void
 	 */
@@ -525,8 +501,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Get max value
-	 *
 	 * @return	int		Max value
 	 */
 	public function GetMaxValue()
@@ -537,8 +511,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Set min value
-	 *
 	 * @param 	int		$min			Min value
 	 * @return	void
 	 */
@@ -550,8 +522,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Get min value
-	 *
 	 * @return	int		Max value
 	 */
 	public function GetMinValue()
@@ -575,8 +545,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Set height
-	 *
 	 * @param 	int|string		$h		Height int or '90%' or '10px'
 	 * @return	void
 	 */
@@ -588,8 +556,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Set shading
-	 *
 	 * @param 	int		$s				Shading
 	 * @return	void
 	 */
@@ -614,8 +580,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Reset bg color
-	 *
 	 * @return	void
 	 */
 	public function ResetBgColor()
@@ -626,8 +590,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Reset bgcolorgrid
-	 *
 	 * @return	void
 	 */
 	public function ResetBgColorGrid()
@@ -648,8 +610,6 @@ class DolGraph
 	}
 
 	/**
-	 * Is graph ko
-	 *
 	 * @return	string		Error
 	 */
 	public function isGraphKo()
@@ -742,8 +702,6 @@ class DolGraph
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * Reset data color
-	 *
 	 * @return	void
 	 */
 	public function ResetDataColor()
@@ -1739,8 +1697,6 @@ class DolGraph
 
 
 	/**
-	 * getDefaultGraphSizeForStats
-	 *
 	 * @param	string	$direction		'width' or 'height'
 	 * @param	string	$defaultsize	Value we want as default size
 	 * @return	int						Value of width or height to use by default

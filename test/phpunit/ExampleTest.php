@@ -76,8 +76,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class ExampleTest extends CommonClassTest
 {
 	/**
-	 * testExample
-	 *
 	 * @return string
 	 */
 	public function testExample()

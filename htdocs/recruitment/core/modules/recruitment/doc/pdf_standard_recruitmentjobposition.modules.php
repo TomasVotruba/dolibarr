@@ -115,8 +115,6 @@ class pdf_standard_recruitmentjobposition extends ModelePDFRecruitmentJobPositio
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

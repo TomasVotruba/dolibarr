@@ -35,8 +35,6 @@ require_once __DIR__."/AbstractRestAPITest.php";
 class RestAPIWebsiteTest extends AbstractRestAPITest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -109,8 +107,6 @@ class RestAPIWebsiteTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestWebsitePageByIdZeroIsSpecimen
-	 *
 	 * @return void
 	 */
 	public function testRestWebsitePageByIdZeroIsSpecimen()
@@ -124,8 +120,6 @@ class RestAPIWebsiteTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestWebsitePageCreate
-	 *
 	 * @return array{websiteid:int,pageid:int,title:string}	Ids of the website and of the page created, title of the page
 	 */
 	public function testRestWebsitePageCreate()
@@ -164,8 +158,6 @@ class RestAPIWebsiteTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestWebsitePageByNegativeIdIsNotFound
-	 *
 	 * @depends testRestWebsitePageCreate
 	 *
 	 * @param array{websiteid:int,pageid:int,title:string} $page Website and page created
@@ -179,8 +171,6 @@ class RestAPIWebsiteTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestWebsitePageOfWebsiteByIdZeroOrNegativeIsNotFound
-	 *
 	 * @depends testRestWebsitePageCreate
 	 *
 	 * @param array{websiteid:int,pageid:int,title:string} $page Website and page created
@@ -196,8 +186,6 @@ class RestAPIWebsiteTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestWebsitePutPageByIdZeroOrNegativeIsNotFound
-	 *
 	 * @depends testRestWebsitePageCreate
 	 *
 	 * @param array{websiteid:int,pageid:int,title:string} $page Website and page created

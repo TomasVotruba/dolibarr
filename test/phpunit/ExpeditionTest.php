@@ -213,8 +213,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpeditionCreate
-	 *
 	 * @return int
 	 */
 	public function testExpeditionCreate()
@@ -244,8 +242,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpeditionFetch
-	 *
 	 * Check that a Expedition object can be fetched from database.
 	 *
 	 * @param 	int			$id 		The id of an existing Expedition object to fetch.
@@ -266,8 +262,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpeditionUpdate
-	 *
 	 * Check that an Expedition object can be updated.
 	 *
 	 * @param 	Expedition	$localobject 	An existing Expedition object to update.
@@ -289,8 +283,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpeditionValid
-	 *
 	 * Check that an Expedition with status == Expedition::STATUS_DRAFT can be
 	 * re-opened with the Expedition::reOpen() function.
 	 *
@@ -329,8 +321,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpeditionSetClosed
-	 *
 	 * Check that a Expedition can be closed with the Reception::setClosed()
 	 * function, after it has been validated.
 	 *
@@ -382,8 +372,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpeditionReOpen
-	 *
 	 * Check that a Expedition with status == Reception::STATUS_CLOSED can be
 	 * re-opened with the Expedition::reOpen() function.
 	 *
@@ -418,8 +406,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpeditionSetDraft
-	 *
 	 * Check that a Expedition with status == Reception::STATUS_CLOSED can be
 	 * re-opened with the Expedition::reOpen() function.
 	 *
@@ -456,8 +442,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentLineStoresWarehouse
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentLineStoresWarehouse()
@@ -482,8 +466,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentDecreasesStockOnValidation
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentDecreasesStockOnValidation()
@@ -506,8 +488,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentDecreasesStockOnClose
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentDecreasesStockOnClose()
@@ -534,8 +514,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentRestoresStockOnReopen
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentRestoresStockOnReopen()
@@ -570,8 +548,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentRestoresStockOnSetDraft
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentRestoresStockOnSetDraft()
@@ -603,8 +579,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentRestoresStockOnCancel
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentRestoresStockOnCancel()
@@ -631,8 +605,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentRestoresStockOnDelete
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentRestoresStockOnDelete()
@@ -661,8 +633,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentDeliveryReceiptHasLines
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentDeliveryReceiptHasLines()
@@ -742,8 +712,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentLineGetsSellPriceForInvoice
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentLineGetsSellPriceForInvoice()
@@ -786,8 +754,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentAcceptsMissingWarehouse
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentAcceptsMissingWarehouse()
@@ -805,8 +771,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentWithoutWarehouseMovesNoStock
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentWithoutWarehouseMovesNoStock()
@@ -833,8 +797,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentAllowsMissingWarehouseWhenConfigured
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentAllowsMissingWarehouseWhenConfigured()
@@ -854,8 +816,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentSupportsServicesWithoutStock
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentSupportsServicesWithoutStock()
@@ -873,8 +833,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentSupportsServicesWithStock
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentSupportsServicesWithStock()
@@ -894,8 +852,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentRejectsBatchProduct
-	 *
 	 * @return	void
 	 */
 	public function testStandaloneShipmentRejectsBatchProduct()
@@ -1110,8 +1066,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testExpeditionDelete
-	 *
 	 * Check that an Expedition object can be deleted.
 	 *
 	 * @param 	Expedition 	$localobject 	An existing Expedition object to delete.
@@ -1135,8 +1089,6 @@ class ExpeditionTest extends CommonClassTest
 	}
 
 	/**
-	 * testStandaloneShipmentPdfReadsItsOwnContacts
-	 *
 	 * @return void
 	 */
 	public function testStandaloneShipmentPdfReadsItsOwnContacts()

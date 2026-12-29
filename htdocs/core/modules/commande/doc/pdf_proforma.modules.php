@@ -54,8 +54,6 @@ class pdf_proforma extends pdf_eratosthene
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

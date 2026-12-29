@@ -51,8 +51,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class LoanTest extends CommonClassTest
 {
 	/**
-	 * testLoanCreate
-	 *
 	 * @return	void
 	 */
 	public function testLoanCreate()
@@ -73,8 +71,6 @@ class LoanTest extends CommonClassTest
 	}
 
 	/**
-	 * testLoanFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	void
 	 *
@@ -98,8 +94,6 @@ class LoanTest extends CommonClassTest
 	}
 
 	/**
-	 * testLoanBalloonGreaterThanCapital
-	 *
 	 * @param	int		$id		Id of loan
 	 * @return	void
 	 *
@@ -130,8 +124,6 @@ class LoanTest extends CommonClassTest
 	}
 
 	/**
-	 * testLoanOther
-	 *
 	 * @param	Loan	$localobject	Loan
 	 * @return	int
 	 *
@@ -154,8 +146,6 @@ class LoanTest extends CommonClassTest
 	}
 
 	/**
-	 * testLoanDelete
-	 *
 	 * @param	int		$id		Id of loan
 	 * @return	void
 	 *

@@ -22,8 +22,6 @@
  */
 
 /**
- * Class AiWriteConfirmation
- *
  * A write tool does not execute on the first call: it answers with a preview and
  * an opaque requestState, and executes only when the caller comes back with that
  * state. The state is signed with an instance secret, expires, is single use and
@@ -48,8 +46,6 @@ class AiWriteConfirmation
 	public $error = '';
 
 	/**
-	 * Constructor.
-	 *
 	 * @param DoliDB $db Database handler.
 	 */
 	public function __construct($db)

@@ -49,8 +49,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class BookKeepingTest extends CommonClassTest
 {
 	/**
-	 * testBookKeepingCreate
-	 *
 	 * @return	int
 	 */
 	public function testBookKeepingCreate()
@@ -77,8 +75,6 @@ class BookKeepingTest extends CommonClassTest
 	}
 
 	/**
-	 * testBookKeepingFetch
-	 *
 	 * @param	int		$id    Id of bookkeeping entry
 	 * @return	BookKeeping    BookKeeping record object
 	 *
@@ -101,8 +97,6 @@ class BookKeepingTest extends CommonClassTest
 	}
 
 	/**
-	 * testBookKeepingUpdate
-	 *
 	 * @param	BookKeeping	$localobject	BookKeeping record object
 	 * @return	int
 	 *
@@ -127,8 +121,6 @@ class BookKeepingTest extends CommonClassTest
 	}
 
 	/**
-	 * testBookKeepingDelete
-	 *
 	 * @param	BookKeeping	$localobject	BookKeeping record object
 	 * @return	int
 	 *

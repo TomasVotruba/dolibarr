@@ -37,8 +37,6 @@ require_once __DIR__."/AbstractRestAPITest.php";
 class RestAPIContactTest extends AbstractRestAPITest
 {
 	/**
-	 * testRestContactCategories
-	 *
 	 * Link a contact category to a contact, link it again, unlink it, then check the errors
 	 * for an unknown category, an unknown contact and a category that is not of type contact.
 	 *
@@ -124,8 +122,6 @@ class RestAPIContactTest extends AbstractRestAPITest
 	protected $api_key;
 
 	/**
-	 * testRestCreateContactWithCountryCode
-	 *
 	 * Create contacts with a 2 or 3 letters country code, then with an unknown country code.
 	 *
 	 * @return void
@@ -184,8 +180,6 @@ class RestAPIContactTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestGetContact
-	 *
 	 * @return int
 	 */
 	public function testRestGetContact()
@@ -217,8 +211,6 @@ class RestAPIContactTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestGetContactByEmail
-	 *
 	 * Get a contact by a unique email, an unknown email, then an email shared by two contacts.
 	 *
 	 * @return	void
@@ -284,8 +276,6 @@ class RestAPIContactTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCreateContact
-	 *
 	 * @return int
 	 *
 	 * @depends testRestGetContact
@@ -338,8 +328,6 @@ class RestAPIContactTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestListContacts
-	 *
 	 * @return void
 	 */
 	public function testRestListContacts()
@@ -418,8 +406,6 @@ class RestAPIContactTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestUpdateContact
-	 *
 	 * @param	int		$objid		Id of object created at previous test
 	 * @return 	int
 	 *
@@ -503,8 +489,6 @@ class RestAPIContactTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestUpdateContactThirdparty
-	 *
 	 * Update a contact, link it to a thirdparty, check an empty socid keeps the link, then detach it with socid=-1.
 	 *
 	 * @return	void
@@ -559,8 +543,6 @@ class RestAPIContactTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestUpdateContactNoEmail
-	 *
 	 * Set no_email on a contact with PUT, check it is saved with a GET, then unset it.
 	 *
 	 * @return	void
@@ -601,8 +583,6 @@ class RestAPIContactTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCreateUserFromContact
-	 *
 	 * Create a user from a contact, and one without password, then check the errors for a missing or empty login,
 	 * an unknown contact, a contact that already has a user and a login that is already used.
 	 *
@@ -691,8 +671,6 @@ class RestAPIContactTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCreateUserFromContactWeakPassword
-	 *
 	 * A password rejected by the password policy must return 500 and leave no user behind.
 	 * Skipped when the database of the test sets the 'none' password policy, like the demo database used by CI.
 	 *
@@ -738,8 +716,6 @@ class RestAPIContactTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestDeleteContact
-	 *
 	 * Delete a contact, then check the errors for a deleted contact, a nonexistent contact and the id 0.
 	 *
 	 * @return	void

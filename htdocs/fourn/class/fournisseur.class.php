@@ -39,8 +39,6 @@ class Fournisseur extends Societe
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param	DoliDB	$db		Database handler
 	 */
 	public function __construct($db)

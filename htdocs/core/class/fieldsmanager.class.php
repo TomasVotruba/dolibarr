@@ -121,8 +121,6 @@ class FieldsManager
 
 
 	/**
-	 *    Constructor
-	 *
 	 * @param DoliDB		$db 		Database handler
 	 * @param Form|null		$form		Specific form handler
 	 */
@@ -199,8 +197,6 @@ class FieldsManager
 	}
 
 	/**
-	 * clear errors
-	 *
 	 * @return	void
 	 */
 	public function clearErrors()
@@ -264,8 +260,6 @@ class FieldsManager
 	}
 
 	/**
-	 * get field error icon
-	 *
 	 * @param  string  $fieldValidationErrorMsg	message to add in tooltip
 	 * @return string							html output
 	 */
@@ -629,8 +623,6 @@ class FieldsManager
 	}
 
 	/**
-	 * Set common field infos
-	 *
 	 * @param	FieldInfos				$fieldInfos		Field infos to set with common infos
 	 * @param	CommonObject			$object			Object handler
 	 * @param	ExtraFields				$extrafields	Extrafields handler

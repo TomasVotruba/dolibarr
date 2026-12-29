@@ -45,8 +45,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class DonTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -72,8 +70,6 @@ class DonTest extends CommonClassTest
 	}
 
 	/**
-	 * testDonCreate
-	 *
 	 * @return int
 	 */
 	public function testDonCreate()
@@ -94,8 +90,6 @@ class DonTest extends CommonClassTest
 	}
 
 	/**
-	 * testDonFetch
-	 *
 	 * create() does not persist $this->status (initAsSpecimen() sets it to 1 in memory, but the
 	 * fk_statut column defaults to 0/draft and is never written by create()) - fetch() is needed to
 	 * see the real status.
@@ -128,8 +122,6 @@ class DonTest extends CommonClassTest
 	}
 
 	/**
-	 * testDonUpdate
-	 *
 	 * @param	Don	$localobject	Donation
 	 * @return	Don
 	 *
@@ -159,8 +151,6 @@ class DonTest extends CommonClassTest
 	}
 
 	/**
-	 * testDonValidateAndPay
-	 *
 	 * @param	Don	$localobject	Donation
 	 * @return	Don
 	 *
@@ -190,8 +180,6 @@ class DonTest extends CommonClassTest
 	}
 
 	/**
-	 * testDonDelete
-	 *
 	 * @param	Don	$localobject	Donation
 	 * @return	int
 	 *
@@ -215,8 +203,6 @@ class DonTest extends CommonClassTest
 	}
 
 	/**
-	 * testDonCancel
-	 *
 	 * Self-contained (not chained via @depends): set_cancel() has no status precondition, unlike
 	 * setValid()/setPaid() which each require the previous status.
 	 *
@@ -246,8 +232,6 @@ class DonTest extends CommonClassTest
 	}
 
 	/**
-	 * testDonFetchWithoutCriteriaOrNotFound
-	 *
 	 * fetch() without id nor ref must not load the first donation, and fetch() of an unknown id must return 0.
 	 *
 	 * @return void

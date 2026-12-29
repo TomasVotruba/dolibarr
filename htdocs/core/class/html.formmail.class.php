@@ -284,8 +284,6 @@ class FormMail extends Form
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param	DoliDB	$db      Database handler
 	 */
 	public function __construct($db)
@@ -1339,8 +1337,6 @@ class FormMail extends Form
 	}
 
 	/**
-	 * get html For To
-	 *
 	 * @return string html
 	 */
 	public function getHtmlForTo()
@@ -1487,8 +1483,6 @@ class FormMail extends Form
 	}
 
 	/**
-	 * get html For CC
-	 *
 	 * @return string html
 	 */
 	public function getHtmlForCc()
@@ -1568,7 +1562,6 @@ class FormMail extends Form
 	}
 
 	/**
-	 * get html For WithCCC
 	 * This information is show when MAIN_EMAIL_USECCC is set.
 	 *
 	 * @return string html
@@ -1714,8 +1707,6 @@ class FormMail extends Form
 	}
 
 	/**
-	 * get Html For WithErrorsTo
-	 *
 	 * @return string html
 	 */
 	public function getHtmlForWithErrorsTo()

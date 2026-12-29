@@ -78,8 +78,6 @@ class pdf_vinci extends ModelePDFMo
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param	DoliDB		$db      	Database handler
 	 */
 	public function __construct($db)

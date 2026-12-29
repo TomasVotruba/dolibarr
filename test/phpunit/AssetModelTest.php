@@ -51,8 +51,6 @@ $langs->load("main");
 class AssetModelTest extends CommonClassTest
 {
 	/**
-	 * testAssetModelCreate
-	 *
 	 * @return int
 	 */
 	public function testAssetModelCreate()
@@ -74,8 +72,6 @@ class AssetModelTest extends CommonClassTest
 	}
 
 	/**
-	 * testAssetModelFetch
-	 *
 	 * @param   int	$id Id of object
 	 * @return  AssetModel
 	 *
@@ -99,7 +95,6 @@ class AssetModelTest extends CommonClassTest
 	}
 
 	/**
-	 * testAssetModelUpdate
 	 * @param  AssetModel $localobject AssetModel
 	 * @return int
 	 *
@@ -124,8 +119,6 @@ class AssetModelTest extends CommonClassTest
 	}
 
 	/**
-	 * testAssetModelDelete
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	int
 	 *

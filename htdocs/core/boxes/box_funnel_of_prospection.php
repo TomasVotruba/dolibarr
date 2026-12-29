@@ -41,8 +41,6 @@ class box_funnel_of_prospection extends ModeleBoxes
 	public $version = 'dolibarr';
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

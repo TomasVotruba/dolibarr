@@ -92,8 +92,6 @@ abstract class ModelePdfAccountancy extends CommonDocGenerator
 	// phpcs:enable
 
 	/**
-	 * Add dash line
-	 *
 	 * @param TCPDF 	$pdf 	TCPDF object
 	 * @param int 		$page 	Page number
 	 * @param int|float $y		Y position

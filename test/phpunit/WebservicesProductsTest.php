@@ -58,8 +58,6 @@ if (!isModEnabled('service')) {
 class WebservicesProductsTest extends CommonClassTest
 {
 	/**
-	 * testWSProductsCreateProductOrService
-	 *
 	 * @return int
 	 */
 	public function testWSProductsCreateProductOrService()
@@ -135,8 +133,6 @@ class WebservicesProductsTest extends CommonClassTest
 	}
 
 	/**
-	 * testWSProductsGetProductOrService
-	 *
 	 * @param   int $id     Id of product or service
 	 * @return  int         Id of product or service
 	 *
@@ -198,8 +194,6 @@ class WebservicesProductsTest extends CommonClassTest
 	}
 
 	/**
-	 * testWSProductsDeleteProductOrService
-	 *
 	 * @param   int $id     Id of product or service
 	 * @return  int         0
 	 *

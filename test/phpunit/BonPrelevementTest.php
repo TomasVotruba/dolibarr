@@ -102,8 +102,6 @@ class BonPrelevementTest extends CommonClassTest
 	protected static $savmysoccountryid;
 
 	/**
-	 * setUpBeforeClass
-	 *
 	 * Creates shared fixtures for all tests in this class:
 	 *   - COMPANY_A and COMPANY_B (French customer third parties)
 	 *   - Two bank accounts per company (one default, one specific)
@@ -229,8 +227,6 @@ class BonPrelevementTest extends CommonClassTest
 	}
 
 	/**
-	 * tearDownAfterClass
-	 *
 	 * Restores the global $mysoc forced in setUpBeforeClass() before rolling back
 	 * the parent transaction, so this class does not leak state to test classes
 	 * that run after it in the same PHPUnit process.
@@ -247,8 +243,6 @@ class BonPrelevementTest extends CommonClassTest
 	}
 
 	/**
-	 * testBonPrelevementCreate
-	 *
 	 * Non-regression test: verifies that create() in simulation mode
 	 * with no pending payment requests returns 0 (no requests processed, no error).
 	 *
@@ -378,8 +372,6 @@ class BonPrelevementTest extends CommonClassTest
 	}
 
 	/**
-	 * testTwoCompaniesSimpleRib
-	 *
 	 * Verifies that when two different companies each have one invoice with a
 	 * specific bank account forced in the direct debit request, the generated
 	 * SEPA file contains the forced IBAN for each transaction (not the
@@ -435,8 +427,6 @@ class BonPrelevementTest extends CommonClassTest
 	}
 
 	/**
-	 * testTwoCompaniesDefaultRib
-	 *
 	 * Verifies that when two different companies each have one invoice with no
 	 * forced bank account in the direct debit request (fk_societe_rib IS NULL),
 	 * the generated SEPA file contains each company's default IBAN (default_rib=1).
@@ -494,8 +484,6 @@ class BonPrelevementTest extends CommonClassTest
 	}
 
 	/**
-	 * testTwoCompaniesDefaultRibFilteredToFirst
-	 *
 	 * Verifies that when $dids is limited to only the first payment request,
 	 * only COMPANY_A's invoice appears in the SEPA file (even though a second
 	 * request exists in the database for COMPANY_B.)
@@ -547,8 +535,6 @@ class BonPrelevementTest extends CommonClassTest
 	}
 
 	/**
-	 * testOneCompanyTwoRibs
-	 *
 	 * Verifies that for the same company with two invoices, the bank account
 	 * selection is correct based on whether a specific account is forced:
 	 *   - A request with a forced bank account uses that specific IBAN.
@@ -605,8 +591,6 @@ class BonPrelevementTest extends CommonClassTest
 	}
 
 	/**
-	 * testOneCompanyTwoRibsSpecificOnly
-	 *
 	 * Verifies that when $dids contains only the request with the specific bank
 	 * account, only that invoice appears in the SEPA file (even though a second
 	 * request using the default RIB exists in the database.)
@@ -659,8 +643,6 @@ class BonPrelevementTest extends CommonClassTest
 	}
 
 	/**
-	 * testSequenceIsTheOneOfTheForcedRib
-	 *
 	 * Verifies that the filter on the SEPA sequence (FRST or RCUR) uses the bank account
 	 * selected on the request, and not the default bank account of the third party.
 	 *
@@ -714,8 +696,6 @@ class BonPrelevementTest extends CommonClassTest
 	}
 
 	/**
-	 * testMixedOrderFourInvoices
-	 *
 	 * Verifies that bank account assignment remains correct when direct debit
 	 * requests from two companies are interleaved (A1, B1, A2, B2).
 	 * The test guards against cross-contamination between companies or between
@@ -901,8 +881,6 @@ class BonPrelevementTest extends CommonClassTest
 	}
 
 	/**
-	 * testLoadBoardLateOrders
-	 *
 	 * load_board() counts as late the pending orders older than the warning delay: transmitted more than the delay ago, or,
 	 * when not transmitted yet, created more than the delay ago. The delay is in seconds; the board once compared the dates
 	 * with the delay converted in days, so every pending order was late. Synthetic orders inserted in a transaction that is

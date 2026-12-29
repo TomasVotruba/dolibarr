@@ -40,8 +40,6 @@ require_once __DIR__."/AbstractRestAPITest.php";
 class RestAPIUserTest extends AbstractRestAPITest
 {
 	/**
-	 * testRestGetUser
-	 *
 	 * @return int
 	 */
 	public function testRestGetUser()
@@ -75,8 +73,6 @@ class RestAPIUserTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestCreateUser
-	 *
 	 * @return void
 	 *
 	 * @depends testRestGetUser

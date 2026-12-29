@@ -21,8 +21,6 @@ class Bbb
 	const BBB='bbb';
 
 	/**
-	 * do
-	 *
 	 * @return void
 	 */
 	public function do()

@@ -46,8 +46,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class FactureSituationProgressTest extends CommonClassTest
 {
 	/**
-	 * setUp
-	 *
 	 * @return void
 	 */
 	protected function setUp(): void

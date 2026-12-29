@@ -59,8 +59,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class CommandeFournisseurTest extends CommonClassTest
 {
 	/**
-	 * testCommandeFournisseurCreate
-	 *
 	 * @return	int		ID of purchase order
 	 */
 	public function testCommandeFournisseurCreate()
@@ -180,8 +178,6 @@ class CommandeFournisseurTest extends CommonClassTest
 
 
 	/**
-	 * testCommandeFournisseurFetch
-	 *
 	 * @param   int 		$id     			Id of purchase order
 	 * @return  CommandeFournisseur				Purchase order
 	 *
@@ -205,8 +201,6 @@ class CommandeFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeFournisseurValid
-	 *
 	 * @param   CommandeFournisseur $localobject     Supplier order
 	 * @return  CommandeFournisseur		Supplier order
 	 *
@@ -229,8 +223,6 @@ class CommandeFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeFournisseurApprove
-	 *
 	 * @param   CommandeFournisseur $localobject 	Supplier order
 	 * @return  CommandeFournisseur		Supplier order
 	 *
@@ -253,8 +245,6 @@ class CommandeFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeFournisseurCancel
-	 *
 	 * @param   CommandeFournisseur  $localobject    Supplier order
 	 * @return  CommandeFournisseur		Supplier order
 	 *
@@ -277,8 +267,6 @@ class CommandeFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeFournisseurOther
-	 *
 	 * @param   CommandeFournisseur $localobject     Supplier order
 	 * @return  int						Id of purchase order
 	 *
@@ -308,8 +296,6 @@ class CommandeFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testCommandeFournisseurDelete
-	 *
 	 * @param   int $id     Id of order
 	 * @return  int			Result of delete
 	 *
@@ -334,8 +320,6 @@ class CommandeFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testSupplierOrderLineInsertMulticurrencySubpriceTtc
-	 *
 	 * @return	void
 	 */
 	public function testSupplierOrderLineInsertMulticurrencySubpriceTtc()
@@ -390,8 +374,6 @@ class CommandeFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testUpdateProductBuyPrices
-	 *
 	 * @return	void
 	 */
 	public function testUpdateProductBuyPrices()
@@ -486,8 +468,6 @@ class CommandeFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testCreateMissingSupplierPrice
-	 *
 	 * The supplier price of a product is created when the supplier has none, and never replaces the price of another product.
 	 *
 	 * @return	void
@@ -585,8 +565,6 @@ class CommandeFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testUpdateLinkedBuyPrice
-	 *
 	 * @return	void
 	 */
 	public function testUpdateLinkedBuyPrice()
@@ -671,8 +649,6 @@ class CommandeFournisseurTest extends CommonClassTest
 	}
 
 	/**
-	 * testUpdateLinkedBuyPriceSeveralPurchaseOrders
-	 *
 	 * The cost price proposed on a customer order is the average net unit price of the ordered purchase orders linked to it, weighted by the quantities.
 	 *
 	 * @return	void

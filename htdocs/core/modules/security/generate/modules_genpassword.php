@@ -143,7 +143,6 @@ abstract class ModeleGenPassword
 	}
 
 	/**
-	 * 	Validate a password.
 	 * 	This function is called by User->setPassword() and internally to validate that the password matches the constraints.
 	 *
 	 *	@param		string	$password	Password to check

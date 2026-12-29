@@ -130,8 +130,6 @@ abstract class CommonClassTest extends TestCase
 	public $logSizeAtSetup = 0;
 
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -196,8 +194,6 @@ abstract class CommonClassTest extends TestCase
 	}
 
 	/**
-	 * tearDownAfterClass
-	 *
 	 * @return	void
 	 */
 	public static function tearDownAfterClass(): void

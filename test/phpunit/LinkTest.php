@@ -47,8 +47,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class LinkTest extends CommonClassTest
 {
 	/**
-	 * testLinkCreate
-	 *
 	 * @return int
 	 */
 	public function testLinkCreate()
@@ -73,8 +71,6 @@ class LinkTest extends CommonClassTest
 	}
 
 	/**
-	 * testLinkCreateWithoutUrl
-	 *
 	 * A link with no url must be rejected.
 	 *
 	 * @return void
@@ -100,8 +96,6 @@ class LinkTest extends CommonClassTest
 	}
 
 	/**
-	 * testLinkFetch
-	 *
 	 * @param   int $id     Id of link
 	 * @return  Link
 	 *
@@ -128,8 +122,6 @@ class LinkTest extends CommonClassTest
 	}
 
 	/**
-	 * testLinkFetchWithoutParameters
-	 *
 	 * A fetch() with neither rowid nor hashforshare must fail instead of
 	 * returning an arbitrary record.
 	 *
@@ -154,8 +146,6 @@ class LinkTest extends CommonClassTest
 	}
 
 	/**
-	 * testLinkUpdate
-	 *
 	 * @param   Link    $localobject    Link
 	 * @return  Link
 	 *
@@ -183,8 +173,6 @@ class LinkTest extends CommonClassTest
 	}
 
 	/**
-	 * testLinkFetchAll
-	 *
 	 * @param   Link    $localobject    Link
 	 * @return  Link
 	 *
@@ -211,8 +199,6 @@ class LinkTest extends CommonClassTest
 	}
 
 	/**
-	 * testLinkCount
-	 *
 	 * @param   Link    $localobject    Link
 	 * @return  Link
 	 *
@@ -236,8 +222,6 @@ class LinkTest extends CommonClassTest
 	}
 
 	/**
-	 * testLinkDelete
-	 *
 	 * @param   Link    $localobject    Link
 	 * @return  int
 	 *

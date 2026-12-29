@@ -88,8 +88,6 @@ class pdf_ledger extends ModelePdfAccountancy
 	public $ledgerType;
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param	DoliDB	$db		Database handler
 	 */
 	public function __construct(DoliDB $db)

@@ -274,8 +274,6 @@ class ProductFournisseur extends Product
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -1104,8 +1102,6 @@ class ProductFournisseur extends Product
 	}
 
 	/**
-	 *  Sets the supplier price expression
-	 *
 	 *  @param  int     $expression_id	Expression
 	 *  @return int                 	Return integer <0 if KO, >0 if OK
 	 */

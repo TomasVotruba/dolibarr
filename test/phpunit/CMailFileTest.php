@@ -83,8 +83,6 @@ class CMailFileTest extends CommonClassTest
 	}
 
 	/**
-	 * testCMailFileText
-	 *
 	 * @return void
 	 */
 	public function testCMailFileText()
@@ -105,8 +103,6 @@ class CMailFileTest extends CommonClassTest
 	}
 
 	/**
-	 * testCMailFileStatic
-	 *
 	 * @return string
 	 */
 	public function testCMailFileStatic()
@@ -163,8 +159,6 @@ class CMailFileTest extends CommonClassTest
 	}
 
 	/**
-	 * testCMailFileHTMLWithImage
-	 *
 	 * @return 	int
 	 */
 	public function testCMailFileHTMLWithImage()
@@ -226,7 +220,6 @@ class CMailFileTest extends CommonClassTest
 	}
 
 	/**
-	 * testCMailFileHTMLWithDataImageMimeParameters
 	 * A pasted screenshot may have MIME parameters (like ;filename=) before ;base64. It must be converted into a cid image too.
 	 *
 	 * @return 	int

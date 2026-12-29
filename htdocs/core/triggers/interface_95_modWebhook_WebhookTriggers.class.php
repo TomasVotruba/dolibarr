@@ -36,8 +36,6 @@ require_once DOL_DOCUMENT_ROOT.'/webhook/class/triggerhistory.class.php';
 class InterfaceWebhookTriggers extends DolibarrTriggers
 {
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct($db)

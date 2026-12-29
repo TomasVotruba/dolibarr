@@ -88,8 +88,6 @@ class printing_printipp extends PrintingDriver
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB      $db      Database handler
 	 */
 	public function __construct($db)
@@ -277,8 +275,6 @@ class printing_printipp extends PrintingDriver
 	}
 
 	/**
-	 *  Get printer detail
-	 *
 	 *  @param  string  $uri    URI
 	 *  @return stdClass        List of attributes
 	 */

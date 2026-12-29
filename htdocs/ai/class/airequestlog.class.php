@@ -92,8 +92,6 @@ class AiRequestLog extends CommonObject
 	public $error_msg;
 
 	/**
-	 * Constructor
-	 *
 	 * @param DoliDB $db Database handler
 	 */
 	public function __construct(DoliDB $db)

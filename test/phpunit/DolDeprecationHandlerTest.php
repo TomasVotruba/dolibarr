@@ -111,8 +111,6 @@ class DolDeprecationHandlerTest extends CommonClassTest
 			 */
 			public $newProperty;
 			/**
-			 * New method
-			 *
 			 * @return string Test value
 			 */
 			public function newMethod()
@@ -166,8 +164,6 @@ class DolDeprecationHandlerTest extends CommonClassTest
 			 */
 			public $newProperty;
 			/**
-			 * New method
-			 *
 			 * @return string Test value
 			 */
 			public function newMethod()

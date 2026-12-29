@@ -146,8 +146,6 @@ class ExternalModules
 	public $numberOfProducts;
 
 	/**
-	 * Constructor
-	 *
 	 * @param	boolean		$debug		Enable debug of request on screen
 	 */
 	public function __construct($debug = false)
@@ -245,8 +243,6 @@ class ExternalModules
 	}
 
 	/**
-	 * loadRemoteSources
-	 *
 	 * @param	boolean		$debug		Enable debug of request on screen
 	 * @return	void
 	 */
@@ -956,8 +952,6 @@ class ExternalModules
 	}
 
 	/**
-	 * version compare
-	 *
 	 * @param   string  $v1     version 1
 	 * @param   string  $v2     version 2
 	 * @return int              result of compare
@@ -997,8 +991,6 @@ class ExternalModules
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * get previous link
-	 *
 	 * @param   string    $text     symbol previous
 	 * @return  string              html previous link
 	 */
@@ -1010,8 +1002,6 @@ class ExternalModules
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * get next link
-	 *
 	 * @param   string    $text     symbol next
 	 * @return  string              html next link
 	 */
@@ -1023,8 +1013,6 @@ class ExternalModules
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * get previous url
-	 *
 	 * @return string    previous url
 	 */
 	public function get_previous_url()
@@ -1050,8 +1038,6 @@ class ExternalModules
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * get next url
-	 *
 	 * @return string    next url
 	 */
 	public function get_next_url()

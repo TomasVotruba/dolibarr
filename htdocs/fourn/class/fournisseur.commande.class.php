@@ -495,8 +495,6 @@ class CommandeFournisseur extends CommonOrder
 	const SOURCE_ID_REPLENISHMENT = 42;
 
 	/**
-	 * 	Constructor
-	 *
 	 *  @param      DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
@@ -1016,7 +1014,6 @@ class CommandeFournisseur extends CommonOrder
 	}
 
 	/**
-	 * getTooltipContentArray
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @since v18
 	 * @return array{picto?:string,ref?:string,refsupplier?:string,label?:string,date?:string,date_echeance?:string,amountht?:string,total_ht?:string,totaltva?:string,amountlt1?:string,amountlt2?:string,amountrevenustamp?:string,totalttc?:string}|array{optimize:string}
@@ -2585,8 +2582,6 @@ class CommandeFournisseur extends CommonOrder
 	}
 
 	/**
-	 * 	Delete line
-	 *
 	 *	@param	int		$idline		Id of line to delete
 	 *	@param	int		$notrigger	1=Disable call to triggers
 	 *	@return	int					Return integer <0 if KO, >0 if OK
@@ -3086,8 +3081,6 @@ class CommandeFournisseur extends CommonOrder
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 *	Set the id projet
-	 *
 	 *	@param      User			$user        		Object User who makes the update
 	 *	@param      int				$id_projet    	 	Delivery date
 	 *  @param     	int				$notrigger			1=Does not execute triggers, 0= execute triggers
@@ -3256,8 +3249,6 @@ class CommandeFournisseur extends CommonOrder
 	}
 
 	/**
-	 *	Update line
-	 *
 	 *	@param     	int					$rowid           	Invoice Line ID
 	 *	@param     	string				$desc            	Line description
 	 *	@param     	int|float			$pu              	Unit price

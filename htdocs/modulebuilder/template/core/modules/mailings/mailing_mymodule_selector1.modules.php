@@ -48,8 +48,6 @@ class mailing_mailing_mymodule_selector1 extends MailingTargets
 
 
 	/**
-	 *	Constructor
-	 *
 	 *	@param	DoliDB	$db		Database handler
 	 */
 	public function __construct($db)

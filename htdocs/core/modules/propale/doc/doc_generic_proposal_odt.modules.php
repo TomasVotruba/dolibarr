@@ -59,8 +59,6 @@ class doc_generic_proposal_odt extends ModelePDFPropales
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

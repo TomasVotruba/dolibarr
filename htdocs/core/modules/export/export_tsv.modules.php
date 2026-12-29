@@ -71,8 +71,6 @@ class ExportTsv extends ModeleExports
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB	$db      Database handler
 	 */
 	public function __construct($db)
@@ -93,8 +91,6 @@ class ExportTsv extends ModeleExports
 	}
 
 	/**
-	 * getDriverId
-	 *
 	 * @return string
 	 */
 	public function getDriverId()
@@ -103,8 +99,6 @@ class ExportTsv extends ModeleExports
 	}
 
 	/**
-	 * getDriverLabel
-	 *
 	 * @return 	string			Return driver label
 	 */
 	public function getDriverLabel()
@@ -113,8 +107,6 @@ class ExportTsv extends ModeleExports
 	}
 
 	/**
-	 * getDriverDesc
-	 *
 	 * @return string
 	 */
 	public function getDriverDesc()
@@ -123,8 +115,6 @@ class ExportTsv extends ModeleExports
 	}
 
 	/**
-	 * getDriverExtension
-	 *
 	 * @return string
 	 */
 	public function getDriverExtension()
@@ -133,8 +123,6 @@ class ExportTsv extends ModeleExports
 	}
 
 	/**
-	 * getDriverVersion
-	 *
 	 * @return string
 	 */
 	public function getDriverVersion()
@@ -143,8 +131,6 @@ class ExportTsv extends ModeleExports
 	}
 
 	/**
-	 * getLibLabel
-	 *
 	 * @return string
 	 */
 	public function getLibLabel()
@@ -153,8 +139,6 @@ class ExportTsv extends ModeleExports
 	}
 
 	/**
-	 * getLibVersion
-	 *
 	 * @return string
 	 */
 	public function getLibVersion()

@@ -71,8 +71,6 @@ class pdf_standard_salary extends ModelePDFSalary
 	public $emetteur;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct(\DoliDB $db)

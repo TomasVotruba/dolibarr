@@ -81,8 +81,6 @@ class Stripe extends CommonObject
 	public $message;
 
 	/**
-	 * 	Constructor
-	 *
 	 * 	@param	DoliDB		$db			Database handler
 	 */
 	public function __construct($db)
@@ -144,8 +142,6 @@ class Stripe extends CommonObject
 	}
 
 	/**
-	 * getStripeCustomerAccount
-	 *
 	 * @param	int			$id				Id of third party
 	 * @param	int<0,1>	$status			Status
 	 * @param	string		$site_account 	Value to use to identify with account to use on site when site can offer several accounts. For example: 'pk_live_123456' when using Stripe service.

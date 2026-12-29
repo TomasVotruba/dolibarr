@@ -81,8 +81,6 @@ class pdf_cyan extends ModelePDFPropales
 	public $cols;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

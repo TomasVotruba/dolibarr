@@ -87,8 +87,6 @@ class printing_printgcp extends PrintingDriver
 
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param      DoliDB      $db      Database handler
 	 */
 	public function __construct($db)

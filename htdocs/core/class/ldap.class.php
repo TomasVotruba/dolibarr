@@ -309,7 +309,6 @@ class Ldap
 	// Connection handling methods -------------------------------------------
 
 	/**
-	 * Connect and bind
 	 * Use this->server, this->serverPort, this->ldapProtocolVersion, this->serverType, this->searchUser, this->searchPassword
 	 * After return, this->connection and $this->bind are defined
 	 *

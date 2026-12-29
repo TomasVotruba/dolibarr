@@ -161,8 +161,6 @@ class TicketListController extends AbstractListController
 	}
 
 	/**
-	 * Display
-	 *
 	 * @return  void
 	 */
 	public function display()

@@ -55,8 +55,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class PdfDocTest extends CommonClassTest
 {
 	/**
-	 * testPdfDocGetLineDesc
-	 *
 	 * @return void
 	 */
 	public function testPdfDocGetLineDesc()
@@ -97,8 +95,6 @@ class PdfDocTest extends CommonClassTest
 	}
 
 	/**
-	* testPdfGetHeightForLogo
-	*
 	* @return void
 	*/
 	public function testPdfGetHeightForLogo()
@@ -301,8 +297,6 @@ class PdfDocTest extends CommonClassTest
 
 
 	/**
-	 * testPdfGetLinkedObjectsHidesSupplierProposalOfOtherThirdparty
-	 *
 	 * @return void
 	 */
 	public function testPdfGetLinkedObjectsHidesSupplierProposalOfOtherThirdparty()
@@ -870,8 +864,6 @@ class PdfDocTest extends CommonClassTest
 	}
 
 	/**
-	 * testPdfGetLineTotalDiscountAmountIgnoresUnitPriceRounding
-	 *
 	 * @return void
 	 */
 	public function testPdfGetLineTotalDiscountAmountIgnoresUnitPriceRounding()

@@ -48,7 +48,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class FactureTestRounding extends CommonClassTest
 {
 	/**
-	 * testFactureRoundingCreate1
 	 * Test according to page http://wiki.dolibarr.org/index.php/Draft:VAT_calculation_and_rounding#Standard_usage
 	 *
 	 * @return int
@@ -88,8 +87,6 @@ class FactureTestRounding extends CommonClassTest
 
 
 	/**
-	 * testFactureRoundingCreate2
-	 *
 	 * @return int
 	 *
 	 * @depends	testFactureRoundingCreate1
@@ -130,8 +127,6 @@ class FactureTestRounding extends CommonClassTest
 
 
 	/**
-	 * testFactureAddLine1
-	 *
 	 * @return	void
 	 */
 	public function testFactureAddLine1()
@@ -168,8 +163,6 @@ class FactureTestRounding extends CommonClassTest
 	}
 
 	/**
-	 * testFactureAddLine2
-	 *
 	 * @return	void
 	 *
 	 * @depends	testFactureAddLine1
@@ -213,8 +206,6 @@ class FactureTestRounding extends CommonClassTest
 	}
 
 	/**
-	 * testFactureAddLine3
-	 *
 	 * @return	void
 	 *
 	 * @depends	testFactureAddLine2

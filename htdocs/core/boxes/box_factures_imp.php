@@ -41,8 +41,6 @@ class box_factures_imp extends ModeleBoxes
 	public $depends = array("invoice");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

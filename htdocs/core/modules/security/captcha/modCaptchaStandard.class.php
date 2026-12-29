@@ -50,8 +50,6 @@ class modCaptchaStandard extends ModeleCaptcha
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db			Database handler
 	 *	@param		Conf		$conf		Handler de conf
 	 *	@param		Translate	$langs		Handler de langue

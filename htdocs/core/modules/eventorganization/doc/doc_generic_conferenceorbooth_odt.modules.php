@@ -61,8 +61,6 @@ class doc_generic_conferenceorbooth_odt extends ModelePDFConferenceOrBooth
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

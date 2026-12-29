@@ -205,8 +205,6 @@ class DiscountAbsolute extends CommonObject
 	const TYPE_SUPPLIER = 1;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param  	DoliDB		$db		Database handler
 	 */
 	public function __construct($db)

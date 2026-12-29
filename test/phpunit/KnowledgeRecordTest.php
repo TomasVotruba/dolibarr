@@ -44,8 +44,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 
 
 /**
- * Class KnowledgeRecordTest
- *
  * @backupGlobals disabled
  * @backupStaticAttributes enabled
  * @remarks	backupGlobals must be disabled to have db,conf,user and lang not erased.
@@ -70,8 +68,6 @@ class KnowledgeRecordTest extends CommonClassTest
 
 
 	/**
-	 * testKnowledgeRecordCreate
-	 *
 	 * @return int
 	 */
 	public function testKnowledgeRecordCreate()
@@ -93,8 +89,6 @@ class KnowledgeRecordTest extends CommonClassTest
 	}
 
 	/**
-	 * testKnowledgeRecordFetch
-	 *
 	 * @param   int	$id Id order
 	 * @return  KnowledgeRecord
 	 *
@@ -118,7 +112,6 @@ class KnowledgeRecordTest extends CommonClassTest
 	}
 
 	/**
-	 * testKnowledgeRecordUpdate
 	 * @param  KnowledgeRecord $localobject KnowledgeRecord
 	 * @return int
 	 *
@@ -143,8 +136,6 @@ class KnowledgeRecordTest extends CommonClassTest
 	}
 
 	/**
-	 * testKnowledgeRecordDelete
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	int
 	 *

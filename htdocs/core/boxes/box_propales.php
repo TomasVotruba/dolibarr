@@ -40,8 +40,6 @@ class box_propales extends ModeleBoxes
 	public $depends = array("propal");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

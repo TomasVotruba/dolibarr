@@ -158,8 +158,6 @@ class CommandeFournisseurLigne extends CommonOrderLine
 	public $stockable_product;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

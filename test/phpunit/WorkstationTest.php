@@ -45,8 +45,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class WorkstationTest extends CommonClassTest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -72,8 +70,6 @@ class WorkstationTest extends CommonClassTest
 	}
 
 	/**
-	 * testWorkstationCreate
-	 *
 	 * @return int
 	 */
 	public function testWorkstationCreate()
@@ -94,8 +90,6 @@ class WorkstationTest extends CommonClassTest
 	}
 
 	/**
-	 * testWorkstationFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	Workstation
 	 *
@@ -126,8 +120,6 @@ class WorkstationTest extends CommonClassTest
 	}
 
 	/**
-	 * testWorkstationUpdate
-	 *
 	 * @param	Workstation		$localobject	Workstation
 	 * @return	Workstation
 	 *
@@ -157,8 +149,6 @@ class WorkstationTest extends CommonClassTest
 	}
 
 	/**
-	 * testWorkstationSetStatus
-	 *
 	 * @param	Workstation		$localobject	Workstation
 	 * @return	int								Id of object
 	 *
@@ -184,8 +174,6 @@ class WorkstationTest extends CommonClassTest
 	}
 
 	/**
-	 * testWorkstationDelete
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	int
 	 *

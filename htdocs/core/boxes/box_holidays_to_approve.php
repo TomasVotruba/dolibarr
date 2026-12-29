@@ -33,8 +33,6 @@ class box_holidays_to_approve extends ModeleBoxes
 	public $depends  = array("holiday");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

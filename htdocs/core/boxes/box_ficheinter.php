@@ -38,8 +38,6 @@ class box_ficheinter extends ModeleBoxes
 	public $depends = array("intervention");
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

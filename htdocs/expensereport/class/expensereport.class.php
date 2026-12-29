@@ -344,8 +344,6 @@ class ExpenseReport extends CommonObject
 	);
 
 	/**
-	 *  Constructor
-	 *
 	 *  @param  DoliDB  $db     Handler access base de donnees
 	 */
 	public function __construct($db)
@@ -618,8 +616,6 @@ class ExpenseReport extends CommonObject
 
 
 	/**
-	 * update
-	 *
 	 * @param   User    $user                   User making change
 	 * @param   int     $notrigger              Disable triggers
 	 * @param   ?User   $userofexpensereport    New user we want to have the expense report on, null to keep the current one.
@@ -1032,8 +1028,6 @@ class ExpenseReport extends CommonObject
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * fetch_line_by_project
-	 *
 	 * @param   int     $projectid      Project id
 	 * @param   User    $user           User
 	 * @return  int                     Return integer <0 if KO, >0 if OK
@@ -1136,8 +1130,6 @@ class ExpenseReport extends CommonObject
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * fetch_lines
-	 *
 	 * @return  int     Return integer <0 if OK, >0 if KO
 	 */
 	public function fetch_lines()
@@ -1487,8 +1479,6 @@ class ExpenseReport extends CommonObject
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * set_save_from_refuse
-	 *
 	 * @param   User    $fuser      User
 	 * @return  int                 Return integer <0 if KO, >0 if OK
 	 */
@@ -1579,8 +1569,6 @@ class ExpenseReport extends CommonObject
 	}
 
 	/**
-	 * setDeny
-	 *
 	 * @param User      $fuser      User
 	 * @param string    $details    Details
 	 * @param int       $notrigger  Disable triggers
@@ -1638,8 +1626,6 @@ class ExpenseReport extends CommonObject
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * set_unpaid
-	 *
 	 *	@deprecated
 	 *  @see setUnpaid()
 	 * @param   User    $fuser      User
@@ -1654,8 +1640,6 @@ class ExpenseReport extends CommonObject
 	}
 
 	/**
-	 * set_unpaid
-	 *
 	 * @param   User    $fuser      User
 	 * @param   int     $notrigger  Disable triggers
 	 * @return  int                 Return integer <0 if KO, >0 if OK
@@ -1706,8 +1690,6 @@ class ExpenseReport extends CommonObject
 
 	// phpcs:disable PEAR.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
 	/**
-	 * set_cancel
-	 *
 	 * @param   User    $fuser      User
 	 * @param   string  $detail     Detail
 	 * @param   int     $notrigger  Disable triggers
@@ -1808,7 +1790,6 @@ class ExpenseReport extends CommonObject
 	}
 
 	/**
-	 * getTooltipContentArray
 	 * @param array<string,mixed> $params params to construct tooltip data
 	 * @since v18
 	 * @return array{picto?:string,ref?:string,refsupplier?:string,label?:string,date?:string,date_echeance?:string,amountht?:string,total_ht?:string,totaltva?:string,amountlt1?:string,amountlt2?:string,amountrevenustamp?:string,totalttc?:string}|array{optimize:string}
@@ -2392,8 +2373,6 @@ class ExpenseReport extends CommonObject
 	}
 
 	/**
-	 * deleteline
-	 *
 	 * @param   int			$rowid      	Row id
 	 * @param   ?User		$fuser      	User
 	 * @param   int<0,1>	$notrigger      1=No trigger
@@ -2446,8 +2425,6 @@ class ExpenseReport extends CommonObject
 	}
 
 	/**
-	 * periodExists
-	 *
 	 * @param   User       $fuser          User
 	 * @param   integer    $startDate     Start date timestamp
 	 * @param   integer    $endDate       End date timestamp
@@ -2547,8 +2524,6 @@ class ExpenseReport extends CommonObject
 	}
 
 	/**
-	 * List of types
-	 *
 	 * @param   int<0,1>	$active     Active or not
 	 * @return  array<string,string>
 	 */

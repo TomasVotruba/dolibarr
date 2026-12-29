@@ -46,8 +46,6 @@ class FediverseParser
 	private $manager;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		string		$platform      name of social network
 	 */
 	public function __construct($platform)
@@ -93,8 +91,6 @@ class FediverseParser
 	}
 
 	/**
-	 * Get the last fetch date.
-	 *
 	 * @return int|string Timestamp of the last successful fetch.
 	 */
 	public function getLastFetchDate()

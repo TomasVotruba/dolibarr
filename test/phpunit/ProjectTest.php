@@ -50,8 +50,6 @@ $conf->global->MAIN_DISABLE_ALL_MAILS = 1;
 class ProjectTest extends CommonClassTest
 {
 	/**
-	 * testProjectCreate
-	 *
 	 * @return	void
 	 */
 	public function testProjectCreate()
@@ -72,8 +70,6 @@ class ProjectTest extends CommonClassTest
 	}
 
 	/**
-	 * testProjectFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	void
 	 *
@@ -97,8 +93,6 @@ class ProjectTest extends CommonClassTest
 	}
 
 	/**
-	 * testProjectValid
-	 *
 	 * @param	Project	$localobject	Project
 	 * @return	Project
 	 *
@@ -133,8 +127,6 @@ class ProjectTest extends CommonClassTest
 	}
 
 	/**
-	 * testProjectOther
-	 *
 	 * @param	Project	$localobject	Project
 	 * @return	int
 	 *
@@ -158,8 +150,6 @@ class ProjectTest extends CommonClassTest
 
 
 	/**
-	 * testTaskCreate
-	 *
 	 * @param	int		$idproject		ID project
 	 * @return	void
 	 *
@@ -186,8 +176,6 @@ class ProjectTest extends CommonClassTest
 	}
 
 	/**
-	 * testTaskFetch
-	 *
 	 * @param	int		$id		Id of object
 	 * @return	void
 	 *
@@ -212,8 +200,6 @@ class ProjectTest extends CommonClassTest
 	}
 
 	/**
-	 * testTaskOther
-	 *
 	 * @param	Task	$localobject	Task
 	 * @return	int
 	 *
@@ -348,8 +334,6 @@ class ProjectTest extends CommonClassTest
 
 
 	/**
-	 * testProjectDelete
-	 *
 	 * @param	int		$id		Id of project
 	 * @return	void
 	 *

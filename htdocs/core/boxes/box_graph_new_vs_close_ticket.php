@@ -42,7 +42,6 @@ class box_graph_new_vs_close_ticket extends ModeleBoxes
 	public $widgettype = 'graph';
 
 	/**
-	 * Constructor
 	 *  @param  DoliDB  $db         Database handler
 	 *  @param  string  $param      More parameters
 	 */

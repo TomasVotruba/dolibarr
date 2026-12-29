@@ -158,8 +158,6 @@ class Export
 
 
 	/**
-	 *    Constructor
-	 *
 	 *    @param  	DoliDB		$db		Database handler
 	 */
 	public function __construct($db)
@@ -485,8 +483,6 @@ class Export
 	}
 
 	/**
-	 *  conditionDate
-	 *
 	 *  @param 	string	$Field		Field operand 1
 	 *  @param 	string	$Value		Value operand 2
 	 *  @param 	string	$Sens		Comparison operator

@@ -94,8 +94,6 @@ class pdf_strato extends ModelePDFContract
 	public $recipient;
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)

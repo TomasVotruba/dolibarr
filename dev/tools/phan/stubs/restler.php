@@ -1133,8 +1133,6 @@ namespace Luracast\Restler\Data {
 		{
 		}
 		/**
-		 * Time
-		 *
 		 * Check if the given string is a valid time in HH:MM:SS format
 		 *
 		 * @param String         $input
@@ -1521,10 +1519,7 @@ namespace Luracast\Restler {
 		}
 	}
 	/**
-	 * Interface iProvideMultiVersionApi
 	 * @package Luracast\Restler
-	 *
-	 *
 	 */
 	interface iProvideMultiVersionApi
 	{
@@ -1535,8 +1530,6 @@ namespace Luracast\Restler {
 		public static function __getMaximumSupportedVersion();
 	}
 	/**
-	 * Class Explorer
-	 *
 	 * @package Luracast\Restler
 	 *
 	 * @access  hybrid
@@ -1658,7 +1651,6 @@ namespace Luracast\Restler {
 		}
 	}
 	/**
-	 * Class ExplorerInfo
 	 * @package    Luracast\Restler
 	 *
 	 * @version    3.0.0rc6
@@ -3814,8 +3806,6 @@ namespace Luracast\Restler {
 		 */
 		protected $responseData;
 		/**
-		 * Constructor
-		 *
 		 * @param boolean $productionMode    When set to false, it will run in
 		 *                                   debug mode and parse the class files
 		 *                                   every time to map it to the URL
@@ -4187,20 +4177,15 @@ namespace Luracast\Restler {
 		{
 		}
 		/**
-		 * pre call
-		 *
 		 * call _pre_{methodName)_{extension} if exists with the same parameters as
 		 * the api method
 		 *
 		 * @example _pre_get_json
-		 *
 		 */
 		protected function preCall()
 		{
 		}
 		/**
-		 * post call
-		 *
 		 * call _post_{methodName}_{extension} if exists with the composed and
 		 * serialized (applying the repose format) response data
 		 *
@@ -4422,7 +4407,6 @@ namespace Luracast\Restler {
 
 namespace Luracast\Restler\UI {
 	/**
-	 * Class Emmet
 	 * @package Luracast\Restler\UI
 	 *
 	 * @version 3.1.0

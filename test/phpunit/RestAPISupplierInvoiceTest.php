@@ -35,8 +35,6 @@ require_once __DIR__."/AbstractRestAPITest.php";
 class RestAPISupplierInvoiceTest extends AbstractRestAPITest
 {
 	/**
-	 * setUpBeforeClass
-	 *
 	 * @return void
 	 */
 	public static function setUpBeforeClass(): void
@@ -204,8 +202,6 @@ class RestAPISupplierInvoiceTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierInvoiceGetLines
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierInvoiceGetLines()
@@ -255,8 +251,6 @@ class RestAPISupplierInvoiceTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierInvoiceCreateThirdpartyChecks
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierInvoiceCreateThirdpartyChecks()
@@ -281,8 +275,6 @@ class RestAPISupplierInvoiceTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierInvoiceGetLinesNotFound
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierInvoiceGetLinesNotFound()
@@ -293,8 +285,6 @@ class RestAPISupplierInvoiceTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierInvoiceIdZero
-	 *
 	 * Id 0 returns a specimen invoice, as for members, thirdparties or users.
 	 *
 	 * @return void
@@ -308,8 +298,6 @@ class RestAPISupplierInvoiceTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierInvoiceDraftLinesCanBeChanged
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierInvoiceDraftLinesCanBeChanged()
@@ -337,8 +325,6 @@ class RestAPISupplierInvoiceTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierInvoicePartialLineUpdateKeepsOtherFields
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierInvoicePartialLineUpdateKeepsOtherFields()
@@ -403,8 +389,6 @@ class RestAPISupplierInvoiceTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierInvoiceLineUpdateKeepsVatCode
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierInvoiceLineUpdateKeepsVatCode()
@@ -449,8 +433,6 @@ class RestAPISupplierInvoiceTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierInvoiceValidatedLinesCannotBeChanged
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierInvoiceValidatedLinesCannotBeChanged()
@@ -555,8 +537,6 @@ class RestAPISupplierInvoiceTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierInvoiceSetToUnpaidDraftIsRefused
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierInvoiceSetToUnpaidDraftIsRefused()
@@ -573,8 +553,6 @@ class RestAPISupplierInvoiceTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierInvoiceSetToUnpaidPaidInvoice
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierInvoiceSetToUnpaidPaidInvoice()
@@ -593,8 +571,6 @@ class RestAPISupplierInvoiceTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierInvoiceSetToUnpaidDepositWithCreditIsRefused
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierInvoiceSetToUnpaidDepositWithCreditIsRefused()
@@ -623,8 +599,6 @@ class RestAPISupplierInvoiceTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierInvoiceSetToDraft
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierInvoiceSetToDraft()
@@ -641,8 +615,6 @@ class RestAPISupplierInvoiceTest extends AbstractRestAPITest
 	}
 
 	/**
-	 * testRestSupplierInvoiceSetToDraftClosedIsRefused
-	 *
 	 * @return void
 	 */
 	public function testRestSupplierInvoiceSetToDraftClosedIsRefused()

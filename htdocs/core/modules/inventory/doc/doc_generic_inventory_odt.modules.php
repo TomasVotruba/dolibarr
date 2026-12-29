@@ -61,8 +61,6 @@ class doc_generic_inventory_odt extends ModelePDFInventory
 
 
 	/**
-	 *	Constructor
-	 *
 	 *  @param		DoliDB		$db      Database handler
 	 */
 	public function __construct($db)
